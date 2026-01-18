@@ -1,0 +1,370 @@
+{
+  "Genesis": {
+    "bookCode": "GEN",
+    "identity": {
+      "namePT": "Gênesis",
+      "nameEN": "Genesis",
+      "nameOriginal": "בְּרֵאשִׁית (Bereshit)",
+      "abbreviation": "Gn",
+      "testament": "AT",
+      "canonicalCategory": "Pentateuco (Torá)",
+      "primaryGenre": "Narrativa histórica",
+      "secondaryGenres": ["Poesia", "Genealogia", "Bênção profética", "Discurso"],
+      "dominantForm": "Narrativa"
+    },
+    "authorship": {
+      "authorTradition": "Moisés",
+      "authorAcademic": "Tradição mosaica com possíveis edições posteriores. A hipótese documentária (JEDP) propõe múltiplas fontes, mas a autoria mosaica substancial é defendida por estudiosos conservadores.",
+      "internalEvidence": [
+        "Êxodo 17:14 - Moisés escreve por ordem divina",
+        "Êxodo 24:4 - Moisés escreve as palavras do Senhor",
+        "Deuteronômio 31:9 - Moisés escreve a lei",
+        "Conhecimento detalhado do Egito e costumes egípcios",
+        "Perspectiva de alguém fora de Canaã"
+      ],
+      "externalEvidence": [
+        "Jesus atribui a Moisés (Mc 10:3-5; Jo 5:46-47)",
+        "Tradição judaica unânime (Talmude, Filo, Josefo)",
+        "Pais da Igreja (Orígenes, Agostinho)",
+        "Manuscritos do Mar Morto tratam como unidade"
+      ],
+      "placeOfComposition": "Deserto do Sinai ou Moabe",
+      "dateRange": "1446-1406 a.C. (êxodo antigo) ou 1260-1220 a.C. (êxodo tardio)",
+      "dateTradition": "Século XV a.C., durante a peregrinação no deserto",
+      "authorSituation": "Moisés como líder do êxodo, recebendo revelação divina no Sinai",
+      "originalLanguage": "Hebraico",
+      "targetAudience": "Israel no deserto, preparando-se para entrar em Canaã",
+      "purpose": "Estabelecer a identidade de Israel como povo escolhido de Deus, traçando suas origens desde a criação até a formação das doze tribos, fundamentando a aliança com Abraão e preparando para a conquista de Canaã."
+    },
+    "context": {
+      "historicalSetting": "Desde a criação do mundo até a morte de José no Egito (aproximadamente 2000-1800 a.C. para os patriarcas). O livro cobre desde as origens da humanidade até o estabelecimento de Israel no Egito.",
+      "timelineApprox": "Criação → Dilúvio (data incerta) → Abraão (~2166-1991 a.C.) → Isaque (~2066-1886 a.C.) → Jacó (~2006-1859 a.C.) → José (~1915-1805 a.C.)",
+      "politicalContext": "Período patriarcal: cidades-estado cananéias, Egito como potência regional, impérios mesopotâmicos (Ur, Babilônia). Abraão migra de Ur durante período de instabilidade política.",
+      "socialContext": "Sociedade seminômade pastoral. Estrutura patriarcal com o pai como líder religioso e civil da família. Práticas de hospitalidade, dote matrimonial, primogenitura e bênção paterna eram fundamentais.",
+      "religiousContext": "Politeísmo dominante na Mesopotâmia e Canaã. Adoração de El, Baal e deusas da fertilidade. Gênesis apresenta o monoteísmo ético em contraste com as religiões vizinhas.",
+      "culturalPractices": [
+        "Circuncisão como sinal da aliança",
+        "Construção de altares nos lugares de teofania",
+        "Práticas matrimoniais (dote, casamento endogâmico)",
+        "Direito do primogênito",
+        "Bênção paterna como ato profético",
+        "Embalsamamento egípcio (José e Jacó)"
+      ],
+      "keyGeography": [
+        "Mesopotâmia (Ur, Harã)",
+        "Canaã (Siquém, Betel, Hebrom, Berseba)",
+        "Egito (Gósen)",
+        "Deserto do Neguebe"
+      ],
+      "archaeologyNotes": "Tábuas de Nuzi (séc. XV a.C.) confirmam práticas legais patriarcais. Tábuas de Mari revelam nomes e costumes semelhantes. Tábuas de Ebla mencionam cidades bíblicas. Estela de Merneptá (1208 a.C.) é a primeira menção extra-bíblica de Israel."
+    },
+    "structure": {
+      "macroStructure": [
+        {
+          "title": "História Primeva",
+          "reference": "1:1-11:26",
+          "description": "Origens do mundo e da humanidade",
+          "subsections": [
+            {"title": "Criação", "reference": "1:1-2:3"},
+            {"title": "Adão e Eva no Éden", "reference": "2:4-3:24"},
+            {"title": "Caim e Abel", "reference": "4:1-26"},
+            {"title": "Genealogia de Adão a Noé", "reference": "5:1-32"},
+            {"title": "O Dilúvio", "reference": "6:1-9:29"},
+            {"title": "Tabela das Nações", "reference": "10:1-32"},
+            {"title": "Torre de Babel", "reference": "11:1-9"},
+            {"title": "Genealogia de Sem a Abraão", "reference": "11:10-26"}
+          ]
+        },
+        {
+          "title": "História Patriarcal",
+          "reference": "11:27-50:26",
+          "description": "História dos patriarcas de Israel",
+          "subsections": [
+            {"title": "Ciclo de Abraão", "reference": "11:27-25:18"},
+            {"title": "Ciclo de Isaque e Jacó", "reference": "25:19-36:43"},
+            {"title": "Ciclo de José", "reference": "37:1-50:26"}
+          ]
+        }
+      ],
+      "turningPoints": [
+        {"reference": "3:6-7", "description": "A Queda - entrada do pecado no mundo"},
+        {"reference": "6:5-8", "description": "Decisão do Dilúvio - julgamento global"},
+        {"reference": "12:1-3", "description": "Chamado de Abraão - início da história da redenção"},
+        {"reference": "22:1-19", "description": "Sacrifício de Isaque - teste supremo de fé"},
+        {"reference": "28:10-22", "description": "Sonho de Jacó em Betel - confirmação da aliança"},
+        {"reference": "37:28", "description": "Venda de José - início do caminho para o Egito"},
+        {"reference": "45:4-8", "description": "Revelação de José - providência divina revelada"}
+      ],
+      "literaryUnits": [
+        "Relato da Criação (1:1-2:3)",
+        "Narrativa do Éden (2:4-3:24)",
+        "Narrativa do Dilúvio (6:9-9:17)",
+        "Ciclo de Abraão (12:1-25:11)",
+        "Narrativa de José (37-50)"
+      ],
+      "repetitivePatterns": [
+        "Fórmula 'toledot' (estas são as gerações de...) - 10 ocorrências estruturantes",
+        "Padrão pecado-julgamento-graça nos capítulos 3-11",
+        "Ciclo promessa-ameaça-cumprimento nas narrativas patriarcais",
+        "Bênção do primogênito passando ao mais novo (Isaque, Jacó, Efraim)"
+      ],
+      "literaryDevices": [
+        "Quiasmo na narrativa do Dilúvio (6:10-9:19)",
+        "Paralelismo na criação (dias 1-3 correspondem a 4-6)",
+        "Inclusio em 1:1 e 2:4a (céus e terra)",
+        "Tipologia Adão-Cristo implícita"
+      ],
+      "keyWords": [
+        {"word": "Criar (bara)", "hebrewGreek": "בָּרָא", "occurrences": 11, "significance": "Ação exclusiva de Deus, criação ex nihilo"},
+        {"word": "Bênção (berakah)", "hebrewGreek": "בְּרָכָה", "occurrences": 88, "significance": "Tema central da aliança e promessa"},
+        {"word": "Semente/Descendência (zera)", "hebrewGreek": "זֶרַע", "occurrences": 59, "significance": "Linha messiânica e cumprimento da promessa"},
+        {"word": "Aliança (berit)", "hebrewGreek": "בְּרִית", "occurrences": 27, "significance": "Relacionamento formal entre Deus e seu povo"},
+        {"word": "Terra (eretz)", "hebrewGreek": "אֶרֶץ", "occurrences": 310, "significance": "Promessa territorial central"}
+      ],
+      "themesBySection": [
+        {"theme": "Criação e soberania de Deus", "reference": "1:1-2:3"},
+        {"theme": "Queda e consequências do pecado", "reference": "3:1-24"},
+        {"theme": "Julgamento e graça", "reference": "6:1-9:29"},
+        {"theme": "Dispersão das nações", "reference": "10:1-11:9"},
+        {"theme": "Eleição e promessa", "reference": "12:1-25:18"},
+        {"theme": "Providência divina", "reference": "37:1-50:26"}
+      ]
+    },
+    "theology": {
+      "centralThemes": [
+        "Deus como Criador soberano",
+        "Origem e natureza do pecado",
+        "Aliança e eleição",
+        "Promessa de redenção (Proto-evangelho)",
+        "Providência divina na história"
+      ],
+      "secondaryThemes": [
+        "Imagem de Deus no homem",
+        "Casamento e família",
+        "Trabalho e mordomia",
+        "Julgamento divino",
+        "Fé e obediência"
+      ],
+      "emphasizedDoctrines": [
+        "Doutrina da Criação (ex nihilo)",
+        "Doutrina do Pecado Original",
+        "Doutrina da Eleição",
+        "Doutrina da Aliança"
+      ],
+      "portraitOfGod": [
+        "Criador onipotente (Elohim)",
+        "Deus pessoal e relacional (YHWH)",
+        "Juiz justo",
+        "Deus da aliança (El Shaddai)",
+        "Provedor fiel"
+      ],
+      "christology": "Proto-evangelho em 3:15 (semente da mulher). Melquisedeque como tipo de Cristo (14:18-20). Isaque como tipo no sacrifício (22). José como tipo de Cristo (rejeitado, exaltado, salvador). A bênção de Judá aponta para o Messias (49:10).",
+      "pneumatology": "O Espírito de Deus pairando sobre as águas (1:2). O Espírito como dador de vida. José cheio do Espírito de Deus (41:38).",
+      "ethicsEmphases": [
+        "Mordomia da criação",
+        "Santidade do casamento",
+        "Hospitalidade",
+        "Honra aos pais",
+        "Integridade nas relações"
+      ],
+      "sinCovenantRedemption": "O pecado entra pelo primeiro Adão, trazendo morte e separação. Deus inicia alianças (Noé, Abraão) como caminho de restauração. A promessa da 'semente' percorre todo o livro como esperança redentora.",
+      "kingdomOfGod": "Domínio original do homem sobre a criação (1:28). Promessa de que reis sairão de Abraão (17:6). Bênção de Judá menciona o cetro (49:10).",
+      "worshipLiturgy": "Construção de altares (12:7; 13:18; 26:25). Dízimo a Melquisedeque (14:20). Circuncisão como sinal da aliança (17). Sacrifícios de animais."
+    },
+    "characters": {
+      "mainCharacters": [
+        {"name": "Adão", "role": "Primeiro homem, cabeça federal da humanidade", "description": "Criado à imagem de Deus, nomeador dos animais, marido de Eva, pai da humanidade caída", "references": ["1:26-27", "2:7-25", "3:1-24", "5:1-5"]},
+        {"name": "Eva", "role": "Primeira mulher, mãe de todos os viventes", "description": "Criada da costela de Adão, enganada pela serpente, mãe de Caim, Abel e Sete", "references": ["2:21-25", "3:1-24", "4:1-2"]},
+        {"name": "Noé", "role": "Patriarca do dilúvio, segundo Adão", "description": "Homem justo que achou graça, construtor da arca, pai de Sem, Cam e Jafé", "references": ["5:28-32", "6:8-9:29"]},
+        {"name": "Abraão", "role": "Pai da fé, patriarca da aliança", "description": "Chamado de Ur, receptor das promessas, pai de Ismael e Isaque, modelo de fé", "references": ["11:27-25:11"]},
+        {"name": "Isaque", "role": "Filho da promessa", "description": "Nascido miraculosamente, quase sacrificado, pai de Esaú e Jacó", "references": ["21:1-35:29"]},
+        {"name": "Jacó/Israel", "role": "Patriarca das doze tribos", "description": "Suplantador transformado, lutou com Deus, pai das doze tribos", "references": ["25:19-50:14"]},
+        {"name": "José", "role": "Salvador do Egito e de Israel", "description": "Sonhador, vendido como escravo, exaltado a governador, reconciliador", "references": ["37:1-50:26"]}
+      ],
+      "secondaryCharacters": [
+        {"name": "Caim", "role": "Primeiro assassino", "description": "Primogênito de Adão, matou Abel por inveja", "references": ["4:1-24"]},
+        {"name": "Abel", "role": "Primeiro mártir", "description": "Segundo filho de Adão, ofereceu sacrifício aceito", "references": ["4:2-8"]},
+        {"name": "Sara", "role": "Matriarca, esposa de Abraão", "description": "Estéril até os 90 anos, mãe de Isaque", "references": ["11:29-23:20"]},
+        {"name": "Rebeca", "role": "Esposa de Isaque", "description": "Escolhida providencialmente, mãe de Esaú e Jacó", "references": ["24:1-67", "25:20-28:5"]},
+        {"name": "Raquel e Lia", "role": "Esposas de Jacó", "description": "Mães das doze tribos de Israel", "references": ["29:1-35:20"]},
+        {"name": "Judá", "role": "Quarto filho de Jacó", "description": "Ancestral da linha messiânica, história com Tamar", "references": ["38:1-30", "43:3-10", "44:14-34", "49:8-12"]}
+      ],
+      "socialReligiousGroups": [
+        "Patriarcas seminômades",
+        "Egípcios",
+        "Cananeus",
+        "Filisteus (anacrônico)",
+        "Hititas"
+      ],
+      "nationsInvolved": [
+        "Egito",
+        "Canaã",
+        "Mesopotâmia (Ur, Harã)",
+        "Edom",
+        "Moabe e Amom"
+      ],
+      "characterRelationships": [
+        {"character1": "Abraão", "character2": "Ló", "relationship": "Tio e sobrinho"},
+        {"character1": "Jacó", "character2": "Esaú", "relationship": "Irmãos gêmeos rivais"},
+        {"character1": "José", "character2": "Irmãos", "relationship": "Rejeitado e depois reconciliado"},
+        {"character1": "Judá", "character2": "José", "relationship": "De rival a intercessor"}
+      ]
+    },
+    "geography": {
+      "placesmentioned": [
+        {"name": "Éden", "references": ["2:8-15", "3:23-24"], "significance": "Jardim original, presença de Deus"},
+        {"name": "Ur dos Caldeus", "references": ["11:28-31", "15:7"], "significance": "Origem de Abraão"},
+        {"name": "Harã", "references": ["11:31-32", "12:4-5"], "significance": "Parada na jornada de Abraão"},
+        {"name": "Siquém", "references": ["12:6", "33:18-20", "34:1-31"], "significance": "Primeiro altar em Canaã"},
+        {"name": "Betel", "references": ["12:8", "28:10-22", "35:1-15"], "significance": "Casa de Deus, sonho de Jacó"},
+        {"name": "Hebrom/Manre", "references": ["13:18", "18:1", "23:2", "35:27"], "significance": "Residência de Abraão, sepultura dos patriarcas"},
+        {"name": "Sodoma e Gomorra", "references": ["13:10-13", "18:16-19:29"], "significance": "Julgamento divino sobre o pecado"},
+        {"name": "Egito", "references": ["12:10-20", "37:28", "39-50"], "significance": "Refúgio e escravidão"},
+        {"name": "Monte Moriá", "references": ["22:2"], "significance": "Sacrifício de Isaque, futuro templo"}
+      ],
+      "mainPlaces": ["Éden", "Ur", "Canaã", "Egito", "Betel", "Hebrom"],
+      "routes": [
+        {"name": "Jornada de Abraão", "description": "Ur → Harã → Canaã → Egito → Canaã", "references": ["11:31-13:4"]},
+        {"name": "Fuga de Jacó", "description": "Berseba → Betel → Harã → Canaã", "references": ["28:10-33:20"]},
+        {"name": "Descida ao Egito", "description": "Canaã → Egito (via caravana)", "references": ["37:25-28", "46:1-7"]}
+      ],
+      "environments": ["Jardim (Éden)", "Deserto (Neguebe)", "Montanhas (Moriá, Ararate)", "Planícies (Jordão)", "Rios (Eufrates, Nilo)"],
+      "theologicalPlaces": [
+        {"name": "Éden", "theologicalMeaning": "Presença de Deus, estado original, perda pelo pecado", "references": ["2:8-3:24"]},
+        {"name": "Betel", "theologicalMeaning": "Porta do céu, encontro com Deus", "references": ["28:10-22"]},
+        {"name": "Moriá", "theologicalMeaning": "Provisão de Deus, sacrifício substitutivo", "references": ["22:1-19"]},
+        {"name": "Peniel", "theologicalMeaning": "Face de Deus, transformação", "references": ["32:22-32"]}
+      ]
+    },
+    "intertextuality": {
+      "explicitQuotations": [],
+      "probableAllusions": [
+        {"reference": "1:1", "alludedText": "João 1:1", "description": "No princípio - paralelo com o Logos"},
+        {"reference": "2:24", "alludedText": "Mateus 19:5", "description": "Casamento citado por Jesus"},
+        {"reference": "3:15", "alludedText": "Romanos 16:20", "description": "Esmagar a cabeça da serpente"}
+      ],
+      "typology": [
+        {"type": "Adão", "antitype": "Cristo (Rm 5:14)", "description": "Cabeça federal da humanidade"},
+        {"type": "Arca de Noé", "antitype": "Batismo/Igreja (1Pe 3:20-21)", "description": "Salvação através da água"},
+        {"type": "Melquisedeque", "antitype": "Cristo (Hb 7)", "description": "Rei-sacerdote eterno"},
+        {"type": "Isaque", "antitype": "Cristo", "description": "Filho único oferecido em sacrifício"},
+        {"type": "José", "antitype": "Cristo", "description": "Rejeitado, exaltado, salvador"}
+      ],
+      "propheticFulfillments": [
+        {"prophecy": "Semente da mulher esmagará a serpente", "prophecyReference": "3:15", "fulfillment": "Vitória de Cristo na cruz", "fulfillmentReference": "Cl 2:15"},
+        {"prophecy": "Em ti serão benditas todas as famílias", "prophecyReference": "12:3", "fulfillment": "Salvação para os gentios", "fulfillmentReference": "Gl 3:8"},
+        {"prophecy": "O cetro não se arredará de Judá", "prophecyReference": "49:10", "fulfillment": "Cristo da tribo de Judá", "fulfillmentReference": "Ap 5:5"}
+      ],
+      "covenantEchoes": [
+        "Aliança com Noé (9:8-17) - preservação da criação",
+        "Aliança com Abraão (15, 17) - base para todas as alianças posteriores"
+      ],
+      "mirrorPassages": [
+        {"passage1": "12:10-20", "passage2": "20:1-18", "connection": "Abraão mente sobre Sara duas vezes"},
+        {"passage1": "26:1-11", "passage2": "12:10-20", "connection": "Isaque repete o erro do pai"},
+        {"passage1": "27:1-40", "passage2": "48:8-20", "connection": "Bênção do mais novo sobre o mais velho"}
+      ]
+    },
+    "textualCriticism": {
+      "mainManuscripts": [
+        "Manuscritos do Mar Morto (4QGen, fragmentos)",
+        "Pentateuco Samaritano",
+        "Septuaginta (LXX)",
+        "Texto Massorético (TM)"
+      ],
+      "relevantVariants": [
+        {"reference": "4:8", "description": "LXX e Samaritano adicionam 'Vamos ao campo' - TM omite", "significance": "baixa"},
+        {"reference": "5:3-32", "description": "Diferenças nas idades entre TM, LXX e Samaritano", "significance": "média"},
+        {"reference": "49:10", "description": "Shiloh - várias interpretações possíveis", "significance": "alta"}
+      ],
+      "disputedPassages": [
+        "Gênesis 6:1-4 - Identidade dos 'filhos de Deus'",
+        "Gênesis 49:10 - Significado de 'Siló'"
+      ],
+      "translationNotes": [
+        {"word": "Criar (bara)", "originalWord": "בָּרָא", "difficulty": "Exclusivo para ação divina, não 'fazer' comum"},
+        {"word": "Ajudadora (ezer)", "originalWord": "עֵזֶר", "difficulty": "Não implica inferioridade; usado para Deus em Salmos"},
+        {"word": "Conhecer (yada)", "originalWord": "יָדַע", "difficulty": "Pode significar relação sexual (4:1)"}
+      ]
+    },
+    "difficulties": {
+      "difficultTexts": [
+        {
+          "reference": "1:1-2:3 vs 2:4-25",
+          "issue": "Dois relatos da criação aparentemente contraditórios",
+          "interpretations": [
+            {"view": "Complementar", "description": "Cap. 1 é visão geral; cap. 2 foca no homem", "proponents": ["Conservadores"]},
+            {"view": "Fontes diferentes", "description": "J e P combinados por redator", "proponents": ["Crítica das fontes"]}
+          ]
+        },
+        {
+          "reference": "6:1-4",
+          "issue": "Identidade dos 'filhos de Deus' e 'nefilins'",
+          "interpretations": [
+            {"view": "Anjos caídos", "description": "Seres angelicais coabitaram com mulheres", "proponents": ["1 Enoque", "Alguns pais"]},
+            {"view": "Linhagem de Sete", "description": "Descendentes piedosos misturaram-se com ímpios", "proponents": ["Agostinho", "Calvino"]},
+            {"view": "Reis/tiranos", "description": "Governantes polígamos", "proponents": ["Alguns rabinos"]}
+          ]
+        },
+        {
+          "reference": "22:1-19",
+          "issue": "Deus ordenando sacrifício humano",
+          "interpretations": [
+            {"view": "Teste de fé", "description": "Deus nunca pretendeu que Isaque morresse", "proponents": ["Maioria"]},
+            {"view": "Tipologia", "description": "Prefiguração do sacrifício de Cristo", "proponents": ["Cristãos"]},
+            {"view": "Polêmica anti-sacrifício", "description": "Contra práticas cananéias", "proponents": ["Alguns acadêmicos"]}
+          ]
+        }
+      ],
+      "theologicalControversies": [
+        {"topic": "Idade da Terra", "description": "Dias literais vs eras/dias-era", "positions": ["Criacionismo jovem", "Criacionismo antigo", "Evolução teísta"]},
+        {"topic": "Historicidade de Adão", "description": "Adão literal vs figurativo", "positions": ["Histórico literal", "Arquetípico", "Mitológico"]},
+        {"topic": "Extensão do Dilúvio", "description": "Global vs local", "positions": ["Dilúvio global", "Dilúvio regional"]}
+      ],
+      "historicalDebates": [
+        "Datação dos patriarcas",
+        "Historicidade do Dilúvio",
+        "Identificação de Ur dos Caldeus"
+      ],
+      "linguisticDifficulties": [
+        {"word": "Tohu vavohu", "reference": "1:2", "issue": "Sem forma e vazia - estado original ou julgamento?"},
+        {"word": "Nephesh chayyah", "reference": "2:7", "issue": "Alma vivente - natureza da alma humana"},
+        {"word": "Shiloh", "reference": "49:10", "issue": "Nome próprio, título messiânico ou frase?"}
+      ],
+      "literaryDifficulties": [
+        "Gênero dos primeiros capítulos (história, poesia, mito?)",
+        "Natureza da serpente falante",
+        "Longevidade dos patriarcas antediluvianos"
+      ]
+    },
+    "applications": {
+      "centralMessageShort": "Deus é o Criador soberano que, apesar do pecado humano, inicia um plano de redenção através da aliança com Abraão.",
+      "centralMessageLong": "Gênesis revela Deus como o Criador soberano de todas as coisas, que fez o homem à sua imagem para relacionamento e domínio. Quando a humanidade caiu em pecado, trazendo morte e separação, Deus não abandonou sua criação. Em vez disso, prometeu um Redentor (3:15) e escolheu Abraão para ser o pai de uma nação através da qual todas as famílias da terra seriam abençoadas. O livro demonstra que, apesar das falhas humanas, Deus é fiel às suas promessas e conduz a história para seus propósitos redentores.",
+      "mainApplications": [
+        "Adorar a Deus como Criador soberano e sustentador de todas as coisas",
+        "Reconhecer a dignidade humana como portadores da imagem de Deus",
+        "Entender a seriedade do pecado e suas consequências",
+        "Confiar nas promessas de Deus mesmo quando parecem impossíveis",
+        "Viver pela fé como Abraão, obedecendo mesmo sem ver o cumprimento",
+        "Reconhecer a providência de Deus nas circunstâncias difíceis (José)",
+        "Valorizar a família e o casamento como instituições divinas",
+        "Praticar hospitalidade e generosidade"
+      ],
+      "misreadingWarnings": [
+        "Não usar Gênesis 1-2 como manual científico detalhado",
+        "Não justificar poligamia com base nos patriarcas",
+        "Não ignorar o contexto cultural das práticas patriarcais",
+        "Não ler as promessas a Israel como aplicáveis diretamente à igreja sem mediação cristológica"
+      ],
+      "comfortEncouragement": "Mesmo quando tudo parece perdido - no Éden, no Dilúvio, na esterilidade de Sara, na cisterna de José - Deus está trabalhando. Ele transforma maldição em bênção, morte em vida, rejeição em exaltação. O Deus de Gênesis é o Deus que faz promessas e as cumpre, não importa quanto tempo leve ou quão impossível pareça.",
+      "ethicalCalls": [
+        "Mordomia responsável da criação",
+        "Fidelidade no casamento",
+        "Honestidade nas relações (contra as mentiras de Abraão e Jacó)",
+        "Perdão e reconciliação (José e seus irmãos)",
+        "Hospitalidade aos estrangeiros",
+        "Confiança em Deus acima das circunstâncias"
+      ]
+    }
+  }
+}

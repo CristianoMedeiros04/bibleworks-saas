@@ -1,0 +1,112 @@
+{
+  "livro": "Gênesis",
+  "genealogias": [
+    {
+      "id": "gn_25_12-18",
+      "titulo": "Descendentes de Ismael",
+      "referencia": "Gn 25:12-18",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Ismael",
+        "sexo": "M",
+        "pai": "Abraão",
+        "mae": "Agar (egípcia)",
+        "idade_total": 137,
+        "nota": "Doze príncipes segundo suas tribos",
+        "filhos": [
+          {"nome": "Nebaiote", "sexo": "M", "nota": "Primogênito"},
+          {"nome": "Quedar", "sexo": "M"},
+          {"nome": "Adbeel", "sexo": "M"},
+          {"nome": "Mibsão", "sexo": "M"},
+          {"nome": "Misma", "sexo": "M"},
+          {"nome": "Dumá", "sexo": "M"},
+          {"nome": "Massá", "sexo": "M"},
+          {"nome": "Hadade", "sexo": "M"},
+          {"nome": "Tema", "sexo": "M"},
+          {"nome": "Jetur", "sexo": "M"},
+          {"nome": "Nafis", "sexo": "M"},
+          {"nome": "Quedemá", "sexo": "M"}
+        ]
+      }
+    },
+    {
+      "id": "gn_25_1-4",
+      "titulo": "Filhos de Quetura",
+      "referencia": "Gn 25:1-4",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Abraão",
+        "sexo": "M",
+        "esposa": "Quetura",
+        "nota": "Segunda esposa de Abraão após a morte de Sara",
+        "filhos": [
+          {
+            "nome": "Zinrã",
+            "sexo": "M",
+            "mae": "Quetura"
+          },
+          {
+            "nome": "Jocsã",
+            "sexo": "M",
+            "mae": "Quetura",
+            "filhos": [
+              {"nome": "Sabá", "sexo": "M"},
+              {"nome": "Dedã", "sexo": "M", "filhos": [
+                {"nome": "Assurim", "sexo": "M"},
+                {"nome": "Letusim", "sexo": "M"},
+                {"nome": "Leumim", "sexo": "M"}
+              ]}
+            ]
+          },
+          {"nome": "Medã", "sexo": "M", "mae": "Quetura"},
+          {
+            "nome": "Midiã",
+            "sexo": "M",
+            "mae": "Quetura",
+            "filhos": [
+              {"nome": "Efá", "sexo": "M"},
+              {"nome": "Efer", "sexo": "M"},
+              {"nome": "Enoque", "sexo": "M"},
+              {"nome": "Abida", "sexo": "M"},
+              {"nome": "Elda", "sexo": "M"}
+            ]
+          },
+          {"nome": "Isbaque", "sexo": "M", "mae": "Quetura"},
+          {"nome": "Suá", "sexo": "M", "mae": "Quetura"}
+        ]
+      }
+    },
+    {
+      "id": "gn_25_19-26",
+      "titulo": "Descendentes de Isaque - Esaú e Jacó",
+      "referencia": "Gn 25:19-26",
+      "tipo": "linear",
+      "arvore": {
+        "nome": "Abraão",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Isaque",
+            "sexo": "M",
+            "esposa": "Rebeca",
+            "nota": "Rebeca era filha de Betuel, o arameu de Padã-Arã, e irmã de Labão",
+            "idade_ao_casar": 40,
+            "idade_ao_gerar": 60,
+            "filhos": [
+              {
+                "nome": "Esaú",
+                "sexo": "M",
+                "nota": "Primogênito, também chamado Edom; nasceu vermelho e peludo"
+              },
+              {
+                "nome": "Jacó",
+                "sexo": "M",
+                "nota": "Gêmeo de Esaú; nasceu segurando o calcanhar do irmão; também chamado Israel"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

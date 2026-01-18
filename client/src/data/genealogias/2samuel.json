@@ -1,0 +1,150 @@
+{
+  "livro": "2 Samuel",
+  "genealogias": [
+    {
+      "id": "2sm_3_2-5",
+      "titulo": "Filhos de Davi nascidos em Hebrom",
+      "referencia": "2Sm 3:2-5",
+      "tipo": "segmentada",
+      "local": "Hebrom",
+      "periodo": "Durante os 7 anos e 6 meses de reinado em Hebrom",
+      "arvore": {
+        "nome": "Davi",
+        "sexo": "M",
+        "nota": "Rei de Judá em Hebrom",
+        "filhos": [
+          {
+            "nome": "Amnom",
+            "sexo": "M",
+            "mae": "Ainoã, a jezreelita",
+            "ordem": 1,
+            "nota": "Primogênito; violentou Tamar e foi morto por Absalão"
+          },
+          {
+            "nome": "Quileabe/Daniel",
+            "sexo": "M",
+            "mae": "Abigail, viúva de Nabal, o carmelita",
+            "ordem": 2
+          },
+          {
+            "nome": "Absalão",
+            "sexo": "M",
+            "mae": "Maaca, filha de Talmai, rei de Gesur",
+            "ordem": 3,
+            "nota": "Rebelou-se contra Davi; morto por Joabe"
+          },
+          {
+            "nome": "Adonias",
+            "sexo": "M",
+            "mae": "Hagite",
+            "ordem": 4,
+            "nota": "Tentou usurpar o trono; executado por Salomão"
+          },
+          {
+            "nome": "Sefatias",
+            "sexo": "M",
+            "mae": "Abital",
+            "ordem": 5
+          },
+          {
+            "nome": "Itreão",
+            "sexo": "M",
+            "mae": "Eglá, esposa de Davi",
+            "ordem": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "2sm_5_13-16",
+      "titulo": "Filhos de Davi nascidos em Jerusalém",
+      "referencia": "2Sm 5:13-16",
+      "tipo": "segmentada",
+      "local": "Jerusalém",
+      "periodo": "Durante os 33 anos de reinado em Jerusalém",
+      "arvore": {
+        "nome": "Davi",
+        "sexo": "M",
+        "nota": "Rei de todo Israel em Jerusalém",
+        "esposas_concubinas": "Tomou mais concubinas e mulheres de Jerusalém",
+        "filhos": [
+          {"nome": "Samua", "sexo": "M"},
+          {"nome": "Sobabe", "sexo": "M"},
+          {"nome": "Natã", "sexo": "M", "nota": "Ancestral de Jesus pela linhagem de Maria (Lc 3:31)"},
+          {"nome": "Salomão", "sexo": "M", "mae": "Bate-Seba", "nota": "Sucessor de Davi; construiu o templo"},
+          {"nome": "Ibar", "sexo": "M"},
+          {"nome": "Elisua", "sexo": "M"},
+          {"nome": "Nefegue", "sexo": "M"},
+          {"nome": "Jafia", "sexo": "M"},
+          {"nome": "Elisama", "sexo": "M"},
+          {"nome": "Eliada", "sexo": "M"},
+          {"nome": "Elifelete", "sexo": "M"}
+        ]
+      }
+    },
+    {
+      "id": "2sm_23_8-39",
+      "titulo": "Genealogia dos valentes de Davi",
+      "referencia": "2Sm 23:8-39",
+      "tipo": "lista",
+      "nota": "Os trinta e sete valentes de Davi",
+      "os_tres_principais": [
+        {
+          "nome": "Josebe-Bassebete",
+          "sexo": "M",
+          "titulo": "Taquemonita, chefe dos três",
+          "feito": "Matou 800 homens de uma só vez"
+        },
+        {
+          "nome": "Eleazar",
+          "sexo": "M",
+          "pai": "Dodó",
+          "avo": "Aoí",
+          "feito": "Lutou contra os filisteus até sua mão ficar grudada na espada"
+        },
+        {
+          "nome": "Samá",
+          "sexo": "M",
+          "pai": "Agé, o hararita",
+          "feito": "Defendeu um campo de lentilhas contra os filisteus"
+        }
+      ],
+      "os_trinta": [
+        {"nome": "Abisai", "pai": "Zeruia", "nota": "Irmão de Joabe; chefe dos trinta"},
+        {"nome": "Benaia", "pai": "Joiada", "origem": "Cabzeel", "nota": "Matou dois heróis de Moabe e um leão; matou um egípcio gigante"},
+        {"nome": "Asael", "nota": "Irmão de Joabe"},
+        {"nome": "Elanã", "pai": "Dodó", "origem": "Belém"},
+        {"nome": "Samá", "origem": "Harode"},
+        {"nome": "Elica", "origem": "Harode"},
+        {"nome": "Helez", "origem": "Paltita"},
+        {"nome": "Ira", "pai": "Iques", "origem": "Tecoíta"},
+        {"nome": "Abiezer", "origem": "Anatote"},
+        {"nome": "Mebunai", "origem": "Husatita"},
+        {"nome": "Zalmom", "origem": "Aoíta"},
+        {"nome": "Maarai", "origem": "Netofatita"},
+        {"nome": "Helebe", "pai": "Baaná", "origem": "Netofatita"},
+        {"nome": "Itai", "pai": "Ribai", "origem": "Gibeá de Benjamim"},
+        {"nome": "Benaia", "origem": "Piratonita"},
+        {"nome": "Hidai", "origem": "Ribeiros de Gaás"},
+        {"nome": "Abi-Albom", "origem": "Arbatita"},
+        {"nome": "Azmavete", "origem": "Barumita"},
+        {"nome": "Eliaba", "origem": "Saalbonita"},
+        {"nome": "Filhos de Jasém", "origem": "Gizonita"},
+        {"nome": "Jônatas", "pai": "Samá", "origem": "Hararita"},
+        {"nome": "Aião", "pai": "Sarar", "origem": "Hararita"},
+        {"nome": "Elifelete", "pai": "Aasbai", "origem": "Maacatita"},
+        {"nome": "Eliã", "pai": "Aitofel", "origem": "Gilonita"},
+        {"nome": "Hezrai", "origem": "Carmelita"},
+        {"nome": "Paarai", "origem": "Arbita"},
+        {"nome": "Igal", "pai": "Natã", "origem": "Zobá"},
+        {"nome": "Bani", "origem": "Gadita"},
+        {"nome": "Zeleque", "origem": "Amonita"},
+        {"nome": "Naarai", "origem": "Beerotita", "nota": "Escudeiro de Joabe"},
+        {"nome": "Ira", "origem": "Itrita"},
+        {"nome": "Garebe", "origem": "Itrita"},
+        {"nome": "Urias", "origem": "Heteu", "nota": "Marido de Bate-Seba"}
+      ],
+      "total": 37
+    }
+  ]
+}

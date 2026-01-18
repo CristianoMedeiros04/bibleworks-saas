@@ -1,0 +1,184 @@
+{
+  "livro": "Gênesis",
+  "genealogias": [
+    {
+      "id": "gn_4_17-24",
+      "titulo": "Genealogia de Caim",
+      "referencia": "Gn 4:17-24",
+      "tipo": "linear",
+      "arvore": {
+        "nome": "Caim",
+        "sexo": "M",
+        "esposa": "Esposa de Caim (não nomeada)",
+        "filhos": [
+          {
+            "nome": "Enoque",
+            "sexo": "M",
+            "nota": "Caim edificou uma cidade e a chamou pelo nome de seu filho",
+            "filhos": [
+              {
+                "nome": "Irade",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Meujael",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Metusael",
+                        "sexo": "M",
+                        "filhos": [
+                          {
+                            "nome": "Lameque",
+                            "sexo": "M",
+                            "esposas": ["Ada", "Zilá"],
+                            "filhos": [
+                              {
+                                "nome": "Jabal",
+                                "sexo": "M",
+                                "mae": "Ada",
+                                "nota": "Pai dos que habitam em tendas e têm gado"
+                              },
+                              {
+                                "nome": "Jubal",
+                                "sexo": "M",
+                                "mae": "Ada",
+                                "nota": "Pai de todos os que tocam harpa e flauta"
+                              },
+                              {
+                                "nome": "Tubalcaim",
+                                "sexo": "M",
+                                "mae": "Zilá",
+                                "nota": "Artífice de todo instrumento cortante de bronze e de ferro"
+                              },
+                              {
+                                "nome": "Naamá",
+                                "sexo": "F",
+                                "mae": "Zilá"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gn_5_1-32",
+      "titulo": "Genealogia de Sete - De Adão a Noé",
+      "referencia": "Gn 5:1-32",
+      "tipo": "linear",
+      "arvore": {
+        "nome": "Adão",
+        "sexo": "M",
+        "esposa": "Eva",
+        "idade_ao_gerar": 130,
+        "anos_apos_gerar": 800,
+        "idade_total": 930,
+        "filhos": [
+          {
+            "nome": "Sete",
+            "sexo": "M",
+            "idade_ao_gerar": 105,
+            "anos_apos_gerar": 807,
+            "idade_total": 912,
+            "filhos": [
+              {
+                "nome": "Enos",
+                "sexo": "M",
+                "idade_ao_gerar": 90,
+                "anos_apos_gerar": 815,
+                "idade_total": 905,
+                "filhos": [
+                  {
+                    "nome": "Cainã",
+                    "sexo": "M",
+                    "idade_ao_gerar": 70,
+                    "anos_apos_gerar": 840,
+                    "idade_total": 910,
+                    "filhos": [
+                      {
+                        "nome": "Maalalel",
+                        "sexo": "M",
+                        "idade_ao_gerar": 65,
+                        "anos_apos_gerar": 830,
+                        "idade_total": 895,
+                        "filhos": [
+                          {
+                            "nome": "Jarede",
+                            "sexo": "M",
+                            "idade_ao_gerar": 162,
+                            "anos_apos_gerar": 800,
+                            "idade_total": 962,
+                            "filhos": [
+                              {
+                                "nome": "Enoque",
+                                "sexo": "M",
+                                "idade_ao_gerar": 65,
+                                "anos_apos_gerar": 300,
+                                "idade_total": 365,
+                                "nota": "Andou com Deus e Deus o tomou para si",
+                                "filhos": [
+                                  {
+                                    "nome": "Metusalém",
+                                    "sexo": "M",
+                                    "idade_ao_gerar": 187,
+                                    "anos_apos_gerar": 782,
+                                    "idade_total": 969,
+                                    "nota": "Homem mais longevo da Bíblia",
+                                    "filhos": [
+                                      {
+                                        "nome": "Lameque",
+                                        "sexo": "M",
+                                        "idade_ao_gerar": 182,
+                                        "anos_apos_gerar": 595,
+                                        "idade_total": 777,
+                                        "filhos": [
+                                          {
+                                            "nome": "Noé",
+                                            "sexo": "M",
+                                            "idade_ao_gerar": 500,
+                                            "idade_total": 950,
+                                            "nota": "Construiu a arca",
+                                            "filhos": [
+                                              {
+                                                "nome": "Sem",
+                                                "sexo": "M"
+                                              },
+                                              {
+                                                "nome": "Cam",
+                                                "sexo": "M"
+                                              },
+                                              {
+                                                "nome": "Jafé",
+                                                "sexo": "M"
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

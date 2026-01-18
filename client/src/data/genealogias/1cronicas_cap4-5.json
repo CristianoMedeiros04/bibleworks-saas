@@ -1,0 +1,383 @@
+{
+  "livro": "1 Crônicas",
+  "capitulos": "4-5",
+  "genealogias": [
+    {
+      "id": "1cr_4_1-4",
+      "titulo": "Descendentes de Judá por Calebe",
+      "referencia": "1Cr 4:1-4",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Judá",
+        "sexo": "M",
+        "filhos": [
+          {"nome": "Perez", "sexo": "M"},
+          {"nome": "Hezrom", "sexo": "M"},
+          {"nome": "Carmi", "sexo": "M"},
+          {"nome": "Hur", "sexo": "M"},
+          {"nome": "Sobal", "sexo": "M", "filhos": [
+            {"nome": "Reaia", "sexo": "M", "filhos": [
+              {"nome": "Jaate", "sexo": "M", "filhos": [
+                {"nome": "Aumai", "sexo": "M"},
+                {"nome": "Laade", "sexo": "M"}
+              ]}
+            ]}
+          ]}
+        ]
+      },
+      "familias_zoritas": ["Jezreel", "Ismá", "Idbás"],
+      "penuel": {"nota": "Pai de Gedor"},
+      "ezer": {"nota": "Pai de Husa"},
+      "hur": {"nota": "Primogênito de Efrata, pai de Belém"}
+    },
+    {
+      "id": "1cr_4_5-8",
+      "titulo": "Descendentes de Asur",
+      "referencia": "1Cr 4:5-8",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Asur",
+        "sexo": "M",
+        "nota": "Pai de Tecoa",
+        "esposas": ["Helá", "Naará"],
+        "filhos": [
+          {"nome": "Auzão", "sexo": "M", "mae": "Naará"},
+          {"nome": "Hefer", "sexo": "M", "mae": "Naará"},
+          {"nome": "Temeni", "sexo": "M", "mae": "Naará"},
+          {"nome": "Haastari", "sexo": "M", "mae": "Naará"},
+          {"nome": "Zerete", "sexo": "M", "mae": "Helá"},
+          {"nome": "Jezoar", "sexo": "M", "mae": "Helá"},
+          {"nome": "Etnã", "sexo": "M", "mae": "Helá"}
+        ]
+      },
+      "coz": {
+        "nome": "Coz",
+        "filhos": [
+          {"nome": "Anube", "sexo": "M"},
+          {"nome": "Zobeba", "sexo": "M"},
+          {"nome": "Famílias de Aarel, filho de Harum", "tipo": "grupo"}
+        ]
+      }
+    },
+    {
+      "id": "1cr_4_9-10",
+      "titulo": "Oração de Jabez",
+      "referencia": "1Cr 4:9-10",
+      "tipo": "nota",
+      "arvore": {
+        "nome": "Jabez",
+        "sexo": "M",
+        "nota": "Mais ilustre que seus irmãos; sua mãe o chamou Jabez (dor) porque o deu à luz com dores",
+        "oracao": "Jabez invocou o Deus de Israel: Oh! Tomara que me abençoes e alargues as minhas fronteiras, e que a tua mão seja comigo, e me preserves do mal!"
+      }
+    },
+    {
+      "id": "1cr_4_11-20",
+      "titulo": "Outras famílias de Judá",
+      "referencia": "1Cr 4:11-20",
+      "tipo": "segmentada",
+      "familias": [
+        {
+          "nome": "Quelube",
+          "irmao_de": "Suá",
+          "filhos": [
+            {"nome": "Meir", "sexo": "M", "nota": "Pai de Estom", "filhos": [
+              {"nome": "Bete-Rafa", "sexo": "M"},
+              {"nome": "Paséia", "sexo": "M"},
+              {"nome": "Teina", "sexo": "M", "nota": "Pai de Ir-Naás"}
+            ]}
+          ]
+        },
+        {
+          "nome": "Quenaz",
+          "filhos": [
+            {"nome": "Otniel", "sexo": "M", "filhos": [
+              {"nome": "Hatate", "sexo": "M"}
+            ]},
+            {"nome": "Seraías", "sexo": "M", "filhos": [
+              {"nome": "Joabe", "sexo": "M", "nota": "Pai do vale dos Artífices"}
+            ]}
+          ]
+        },
+        {
+          "nome": "Calebe, filho de Jefoné",
+          "filhos": [
+            {"nome": "Iru", "sexo": "M"},
+            {"nome": "Elá", "sexo": "M", "filhos": [{"nome": "Quenaz", "sexo": "M"}]},
+            {"nome": "Naã", "sexo": "M"}
+          ]
+        },
+        {
+          "nome": "Jealelel",
+          "filhos": [
+            {"nome": "Zife", "sexo": "M"},
+            {"nome": "Zifa", "sexo": "M"},
+            {"nome": "Tiria", "sexo": "M"},
+            {"nome": "Asareel", "sexo": "M"}
+          ]
+        },
+        {
+          "nome": "Ezra",
+          "filhos": [
+            {"nome": "Jéter", "sexo": "M"},
+            {"nome": "Merede", "sexo": "M", "esposas": ["Bitia, filha de Faraó", "Judia"], "filhos": [
+              {"nome": "Miriã", "sexo": "F", "mae": "Bitia"},
+              {"nome": "Samai", "sexo": "M", "mae": "Bitia"},
+              {"nome": "Isbá", "sexo": "M", "mae": "Bitia", "nota": "Pai de Estemoa"},
+              {"nome": "Jerede", "sexo": "M", "mae": "Judia", "nota": "Pai de Gedor"},
+              {"nome": "Héber", "sexo": "M", "mae": "Judia", "nota": "Pai de Soco"},
+              {"nome": "Jecutiel", "sexo": "M", "mae": "Judia", "nota": "Pai de Zanoa"}
+            ]},
+            {"nome": "Efer", "sexo": "M"},
+            {"nome": "Jalom", "sexo": "M"}
+          ]
+        },
+        {
+          "nome": "Hodias (esposa)",
+          "nota": "Irmã de Naã",
+          "filhos": [
+            {"nome": "Pai de Queila, o garmita", "tipo": "grupo"},
+            {"nome": "Estemoa, o maacatita", "tipo": "grupo"}
+          ]
+        },
+        {
+          "nome": "Simão",
+          "filhos": [
+            {"nome": "Amnom", "sexo": "M"},
+            {"nome": "Rina", "sexo": "M"},
+            {"nome": "Ben-Hanã", "sexo": "M"},
+            {"nome": "Tilom", "sexo": "M"}
+          ]
+        },
+        {
+          "nome": "Isi",
+          "filhos": [
+            {"nome": "Zoete", "sexo": "M", "filhos": [
+              {"nome": "Ben-Zoete", "sexo": "M"}
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1cr_4_21-23",
+      "titulo": "Filhos de Selá",
+      "referencia": "1Cr 4:21-23",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Selá",
+        "sexo": "M",
+        "pai": "Judá",
+        "filhos": [
+          {"nome": "Er", "sexo": "M", "nota": "Pai de Leca"},
+          {"nome": "Laada", "sexo": "M", "nota": "Pai de Maressa"},
+          {"nome": "Famílias dos que trabalhavam em linho fino em Bete-Asbéia", "tipo": "grupo"},
+          {"nome": "Joquim", "sexo": "M"},
+          {"nome": "Homens de Cozeba", "tipo": "grupo"},
+          {"nome": "Joás", "sexo": "M"},
+          {"nome": "Sarafe", "sexo": "M", "nota": "Dominaram em Moabe e voltaram a Belém"}
+        ]
+      },
+      "nota": "Estes eram oleiros e moravam em Netaim e Gederá; ali moravam com o rei em seu serviço"
+    },
+    {
+      "id": "1cr_4_24-43",
+      "titulo": "Descendentes e cidades de Simeão",
+      "referencia": "1Cr 4:24-43",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Simeão",
+        "sexo": "M",
+        "filhos": [
+          {"nome": "Nemuel", "sexo": "M"},
+          {"nome": "Jamim", "sexo": "M"},
+          {"nome": "Jaribe", "sexo": "M"},
+          {"nome": "Zerá", "sexo": "M"},
+          {
+            "nome": "Saul",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Salum",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Mibsão",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Misma",
+                        "sexo": "M",
+                        "filhos": [
+                          {
+                            "nome": "Hamuel",
+                            "sexo": "M",
+                            "filhos": [
+                              {
+                                "nome": "Zacur",
+                                "sexo": "M",
+                                "filhos": [
+                                  {"nome": "Simei", "sexo": "M", "nota": "Teve 16 filhos e 6 filhas"}
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "cidades": ["Berseba", "Molada", "Hazar-Sual", "Bilá", "Ezém", "Tolad", "Betuel", "Hormá", "Ziclague", "Bete-Marcabote", "Hazar-Susim", "Bete-Biri", "Saaraim"],
+      "lideres_simeonitas": [
+        {"nome": "Mesobabe"},
+        {"nome": "Jamlec"},
+        {"nome": "Josá, filho de Amazias"},
+        {"nome": "Joel"},
+        {"nome": "Jeú, filho de Josibias, filho de Seraías, filho de Asiel"},
+        {"nome": "Elioenai"},
+        {"nome": "Jaacobá"},
+        {"nome": "Jesoaías"},
+        {"nome": "Asaías"},
+        {"nome": "Adiel"},
+        {"nome": "Jesimiel"},
+        {"nome": "Benaías"},
+        {"nome": "Ziza, filho de Sifi, filho de Alom, filho de Jedaías, filho de Sinri, filho de Semaías"}
+      ],
+      "nota_expansao": "Nos dias de Ezequias, atacaram os meunitas e os simeonitas destruíram os amalequitas no monte Seir"
+    },
+    {
+      "id": "1cr_5_1-10",
+      "titulo": "Descendentes de Rúben",
+      "referencia": "1Cr 5:1-10",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Rúben",
+        "sexo": "M",
+        "nota": "Primogênito de Israel, mas perdeu a primogenitura por ter profanado o leito de seu pai",
+        "filhos": [
+          {"nome": "Enoque", "sexo": "M"},
+          {"nome": "Palu", "sexo": "M"},
+          {"nome": "Hezrom", "sexo": "M"},
+          {"nome": "Carmi", "sexo": "M"}
+        ]
+      },
+      "linhagem_joel": {
+        "nome": "Joel",
+        "filhos": [
+          {
+            "nome": "Semaías",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Gogue",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Simei",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Mica",
+                        "sexo": "M",
+                        "filhos": [
+                          {
+                            "nome": "Reaías",
+                            "sexo": "M",
+                            "filhos": [
+                              {
+                                "nome": "Baal",
+                                "sexo": "M",
+                                "filhos": [
+                                  {
+                                    "nome": "Beera",
+                                    "sexo": "M",
+                                    "nota": "Príncipe dos rubenitas, levado cativo por Tiglate-Pileser"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "outros_chefes": [
+        {"nome": "Jeiel", "nota": "Chefe"},
+        {"nome": "Zacarias"},
+        {"nome": "Belá, filho de Azaz, filho de Sema, filho de Joel", "nota": "Habitou em Aroer até Nebo e Baal-Meom"}
+      ]
+    },
+    {
+      "id": "1cr_5_11-17",
+      "titulo": "Chefes de Gade",
+      "referencia": "1Cr 5:11-17",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Gade",
+        "sexo": "M",
+        "territorio": "Basã até Salca",
+        "chefes": [
+          {"nome": "Joel", "nota": "Chefe"},
+          {"nome": "Safã", "nota": "Segundo"},
+          {"nome": "Janai"},
+          {"nome": "Safate"}
+        ]
+      },
+      "irmaos_por_familias": [
+        {"nome": "Micael"},
+        {"nome": "Mesulão"},
+        {"nome": "Seba"},
+        {"nome": "Jorai"},
+        {"nome": "Jacã"},
+        {"nome": "Zia"},
+        {"nome": "Éber"}
+      ],
+      "linhagem_abiel": {
+        "nome": "Abiel",
+        "filhos": [
+          {
+            "nome": "Guni",
+            "filhos": [
+              {
+                "nome": "Abdiel",
+                "filhos": [
+                  {"nome": "Aí", "nota": "Chefe da casa paterna"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "nota": "Todos foram registrados nos dias de Jotão, rei de Judá, e de Jeroboão, rei de Israel"
+    },
+    {
+      "id": "1cr_5_23-24",
+      "titulo": "Meia tribo de Manassés",
+      "referencia": "1Cr 5:23-24",
+      "tipo": "lista",
+      "territorio": "De Basã até Baal-Hermom, Senir e monte Hermom",
+      "nota": "Eram numerosos",
+      "chefes": [
+        {"nome": "Efer"},
+        {"nome": "Isi"},
+        {"nome": "Eliel"},
+        {"nome": "Azriel"},
+        {"nome": "Jeremias"},
+        {"nome": "Hodavias"},
+        {"nome": "Jadiel"}
+      ],
+      "caracteristica": "Homens valentes, homens de nome, chefes das casas paternas"
+    }
+  ]
+}

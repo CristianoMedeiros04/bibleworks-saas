@@ -1,0 +1,158 @@
+{
+  "livro": "Gênesis",
+  "genealogias": [
+    {
+      "id": "gn_10_1-32",
+      "titulo": "Tabela das Nações - Descendentes de Noé",
+      "referencia": "Gn 10:1-32",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Noé",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Jafé",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Gomer",
+                "sexo": "M",
+                "filhos": [
+                  {"nome": "Asquenaz", "sexo": "M"},
+                  {"nome": "Rifate", "sexo": "M"},
+                  {"nome": "Togarma", "sexo": "M"}
+                ]
+              },
+              {"nome": "Magogue", "sexo": "M"},
+              {"nome": "Madai", "sexo": "M"},
+              {
+                "nome": "Javã",
+                "sexo": "M",
+                "filhos": [
+                  {"nome": "Elisá", "sexo": "M"},
+                  {"nome": "Társis", "sexo": "M"},
+                  {"nome": "Quitim", "sexo": "M"},
+                  {"nome": "Dodanim", "sexo": "M"}
+                ]
+              },
+              {"nome": "Tubal", "sexo": "M"},
+              {"nome": "Meseque", "sexo": "M"},
+              {"nome": "Tirás", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Cam",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Cuxe",
+                "sexo": "M",
+                "filhos": [
+                  {"nome": "Sebá", "sexo": "M"},
+                  {"nome": "Havilá", "sexo": "M"},
+                  {"nome": "Sabtá", "sexo": "M"},
+                  {"nome": "Raamá", "sexo": "M", "filhos": [
+                    {"nome": "Sabá", "sexo": "M"},
+                    {"nome": "Dedã", "sexo": "M"}
+                  ]},
+                  {"nome": "Sabtecá", "sexo": "M"},
+                  {"nome": "Ninrode", "sexo": "M", "nota": "Poderoso caçador diante do Senhor; fundou Babel, Ereque, Acade e Calné na terra de Sinar"}
+                ]
+              },
+              {
+                "nome": "Mizraim",
+                "sexo": "M",
+                "nota": "Egito",
+                "filhos": [
+                  {"nome": "Ludim", "sexo": "M"},
+                  {"nome": "Anamim", "sexo": "M"},
+                  {"nome": "Leabim", "sexo": "M"},
+                  {"nome": "Naftuim", "sexo": "M"},
+                  {"nome": "Patrusim", "sexo": "M"},
+                  {"nome": "Casluim", "sexo": "M", "nota": "De onde procederam os filisteus"},
+                  {"nome": "Caftorim", "sexo": "M"}
+                ]
+              },
+              {"nome": "Pute", "sexo": "M"},
+              {
+                "nome": "Canaã",
+                "sexo": "M",
+                "filhos": [
+                  {"nome": "Sidom", "sexo": "M", "nota": "Primogênito"},
+                  {"nome": "Hete", "sexo": "M"},
+                  {"nome": "Jebuseu", "sexo": "M"},
+                  {"nome": "Amorreu", "sexo": "M"},
+                  {"nome": "Girgaseu", "sexo": "M"},
+                  {"nome": "Heveu", "sexo": "M"},
+                  {"nome": "Arqueu", "sexo": "M"},
+                  {"nome": "Sineu", "sexo": "M"},
+                  {"nome": "Arvadeu", "sexo": "M"},
+                  {"nome": "Zemareu", "sexo": "M"},
+                  {"nome": "Hamateu", "sexo": "M"}
+                ]
+              }
+            ]
+          },
+          {
+            "nome": "Sem",
+            "sexo": "M",
+            "nota": "Pai de todos os filhos de Éber",
+            "filhos": [
+              {"nome": "Elão", "sexo": "M"},
+              {"nome": "Assur", "sexo": "M"},
+              {
+                "nome": "Arfaxade",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Salá",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Éber",
+                        "sexo": "M",
+                        "filhos": [
+                          {"nome": "Pelegue", "sexo": "M", "nota": "Em seus dias foi dividida a terra"},
+                          {
+                            "nome": "Joctã",
+                            "sexo": "M",
+                            "filhos": [
+                              {"nome": "Almodá", "sexo": "M"},
+                              {"nome": "Selefe", "sexo": "M"},
+                              {"nome": "Hazarmavé", "sexo": "M"},
+                              {"nome": "Jerá", "sexo": "M"},
+                              {"nome": "Hadorão", "sexo": "M"},
+                              {"nome": "Uzal", "sexo": "M"},
+                              {"nome": "Dicla", "sexo": "M"},
+                              {"nome": "Obal", "sexo": "M"},
+                              {"nome": "Abimael", "sexo": "M"},
+                              {"nome": "Sabá", "sexo": "M"},
+                              {"nome": "Ofir", "sexo": "M"},
+                              {"nome": "Havilá", "sexo": "M"},
+                              {"nome": "Jobabe", "sexo": "M"}
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"nome": "Lude", "sexo": "M"},
+              {
+                "nome": "Arã",
+                "sexo": "M",
+                "filhos": [
+                  {"nome": "Uz", "sexo": "M"},
+                  {"nome": "Hul", "sexo": "M"},
+                  {"nome": "Geter", "sexo": "M"},
+                  {"nome": "Más", "sexo": "M"}
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "livro": "Gênesis",
+  "genealogias": [
+    {
+      "id": "gn_46_8-27",
+      "titulo": "Família de Jacó que desceu ao Egito",
+      "referencia": "Gn 46:8-27",
+      "tipo": "segmentada",
+      "total_pessoas": 70,
+      "arvore": {
+        "nome": "Jacó/Israel",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Rúben",
+            "sexo": "M",
+            "mae": "Lia",
+            "nota": "Primogênito de Jacó",
+            "filhos": [
+              {"nome": "Enoque", "sexo": "M"},
+              {"nome": "Palu", "sexo": "M"},
+              {"nome": "Hezrom", "sexo": "M"},
+              {"nome": "Carmi", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Simeão",
+            "sexo": "M",
+            "mae": "Lia",
+            "filhos": [
+              {"nome": "Jemuel", "sexo": "M"},
+              {"nome": "Jamim", "sexo": "M"},
+              {"nome": "Oade", "sexo": "M"},
+              {"nome": "Jaquim", "sexo": "M"},
+              {"nome": "Zoar", "sexo": "M"},
+              {"nome": "Saul", "sexo": "M", "nota": "Filho de uma cananeia"}
+            ]
+          },
+          {
+            "nome": "Levi",
+            "sexo": "M",
+            "mae": "Lia",
+            "filhos": [
+              {"nome": "Gérson", "sexo": "M"},
+              {"nome": "Coate", "sexo": "M"},
+              {"nome": "Merari", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Judá",
+            "sexo": "M",
+            "mae": "Lia",
+            "filhos": [
+              {"nome": "Er", "sexo": "M", "nota": "Morreu em Canaã"},
+              {"nome": "Onã", "sexo": "M", "nota": "Morreu em Canaã"},
+              {"nome": "Selá", "sexo": "M"},
+              {
+                "nome": "Perez",
+                "sexo": "M",
+                "mae": "Tamar",
+                "filhos": [
+                  {"nome": "Hezrom", "sexo": "M"},
+                  {"nome": "Hamul", "sexo": "M"}
+                ]
+              },
+              {"nome": "Zerá", "sexo": "M", "mae": "Tamar"}
+            ]
+          },
+          {
+            "nome": "Issacar",
+            "sexo": "M",
+            "mae": "Lia",
+            "filhos": [
+              {"nome": "Tola", "sexo": "M"},
+              {"nome": "Puva", "sexo": "M"},
+              {"nome": "Jó", "sexo": "M"},
+              {"nome": "Sinrom", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Zebulom",
+            "sexo": "M",
+            "mae": "Lia",
+            "filhos": [
+              {"nome": "Serede", "sexo": "M"},
+              {"nome": "Elom", "sexo": "M"},
+              {"nome": "Jaleel", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Diná",
+            "sexo": "F",
+            "mae": "Lia"
+          },
+          {
+            "nome": "Gade",
+            "sexo": "M",
+            "mae": "Zilpa",
+            "filhos": [
+              {"nome": "Zifiom", "sexo": "M"},
+              {"nome": "Hagi", "sexo": "M"},
+              {"nome": "Suni", "sexo": "M"},
+              {"nome": "Esbom", "sexo": "M"},
+              {"nome": "Eri", "sexo": "M"},
+              {"nome": "Arodi", "sexo": "M"},
+              {"nome": "Areli", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Aser",
+            "sexo": "M",
+            "mae": "Zilpa",
+            "filhos": [
+              {"nome": "Imná", "sexo": "M"},
+              {"nome": "Isvá", "sexo": "M"},
+              {"nome": "Isvi", "sexo": "M"},
+              {"nome": "Berias", "sexo": "M", "filhos": [
+                {"nome": "Héber", "sexo": "M"},
+                {"nome": "Malquiel", "sexo": "M"}
+              ]},
+              {"nome": "Sera", "sexo": "F", "nota": "Irmã deles"}
+            ]
+          },
+          {
+            "nome": "José",
+            "sexo": "M",
+            "mae": "Raquel",
+            "nota": "Nascidos no Egito",
+            "esposa": "Asenate",
+            "filhos": [
+              {"nome": "Manassés", "sexo": "M"},
+              {"nome": "Efraim", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Benjamim",
+            "sexo": "M",
+            "mae": "Raquel",
+            "filhos": [
+              {"nome": "Belá", "sexo": "M"},
+              {"nome": "Bequer", "sexo": "M"},
+              {"nome": "Asbel", "sexo": "M"},
+              {"nome": "Gera", "sexo": "M"},
+              {"nome": "Naamã", "sexo": "M"},
+              {"nome": "Eí", "sexo": "M"},
+              {"nome": "Rôs", "sexo": "M"},
+              {"nome": "Mupim", "sexo": "M"},
+              {"nome": "Hupim", "sexo": "M"},
+              {"nome": "Arde", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Dã",
+            "sexo": "M",
+            "mae": "Bila",
+            "filhos": [
+              {"nome": "Husim", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Naftali",
+            "sexo": "M",
+            "mae": "Bila",
+            "filhos": [
+              {"nome": "Jazeel", "sexo": "M"},
+              {"nome": "Guni", "sexo": "M"},
+              {"nome": "Jezer", "sexo": "M"},
+              {"nome": "Silém", "sexo": "M"}
+            ]
+          }
+        ]
+      },
+      "resumo": {
+        "filhos_de_lia": 33,
+        "filhos_de_zilpa": 16,
+        "filhos_de_raquel": 14,
+        "filhos_de_bila": 7,
+        "total": 70
+      }
+    }
+  ]
+}

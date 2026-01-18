@@ -1,0 +1,435 @@
+{
+  "solar_months": [
+    { "id": "jan", "label": "Janeiro", "order": 1 },
+    { "id": "fev", "label": "Fevereiro", "order": 2 },
+    { "id": "mar", "label": "Março", "order": 3 },
+    { "id": "abr", "label": "Abril", "order": 4 },
+    { "id": "mai", "label": "Maio", "order": 5 },
+    { "id": "jun", "label": "Junho", "order": 6 },
+    { "id": "jul", "label": "Julho", "order": 7 },
+    { "id": "ago", "label": "Agosto", "order": 8 },
+    { "id": "set", "label": "Setembro", "order": 9 },
+    { "id": "out", "label": "Outubro", "order": 10 },
+    { "id": "nov", "label": "Novembro", "order": 11 },
+    { "id": "dez", "label": "Dezembro", "order": 12 }
+  ],
+  "lunar_months": [
+    {
+      "id": "tisri",
+      "label": "Tisri",
+      "alt_name": "Etanim",
+      "order": 1,
+      "solar_range_label": "set–out",
+      "approx_segment": { "start_solar_month": 9, "start_fraction": 0.5, "end_solar_month": 10, "end_fraction": 0.5 },
+      "season_phase": { "season": "Verão", "phase": "final" },
+      "agriculture": ["Colheita de frutos de verão: uvas, tâmaras, romãs"],
+      "rains": ["Chuvas temporãs"],
+      "feasts": ["trombetas", "expiacao", "tabernaculos"],
+      "description": "Primeiro mês do ano civil judaico. Marca o início das chuvas temporãs e o fim da colheita de verão.",
+      "references": ["Êxodo 23:16", "Êxodo 34:22", "Levítico 23:24-44", "1 Reis 8:2", "Neemias 8:14"]
+    },
+    {
+      "id": "marquesva",
+      "label": "Marquesvã",
+      "alt_name": "Bul",
+      "order": 2,
+      "solar_range_label": "out–nov",
+      "approx_segment": { "start_solar_month": 10, "start_fraction": 0.5, "end_solar_month": 11, "end_fraction": 0.5 },
+      "season_phase": { "season": "Inverno", "phase": "início" },
+      "agriculture": ["Colheita de azeitonas", "Plantio de cereais"],
+      "rains": ["Chuvas temporãs"],
+      "feasts": [],
+      "description": "Mês de transição para o inverno. Início do plantio de cereais e colheita de azeitonas.",
+      "references": ["1 Reis 6:38", "Deuteronômio 11:14"]
+    },
+    {
+      "id": "quisleu",
+      "label": "Quisleu",
+      "alt_name": null,
+      "order": 3,
+      "solar_range_label": "nov–dez",
+      "approx_segment": { "start_solar_month": 11, "start_fraction": 0.5, "end_solar_month": 12, "end_fraction": 0.5 },
+      "season_phase": { "season": "Inverno", "phase": "início" },
+      "agriculture": ["Plantio de cereais"],
+      "rains": ["Chuvas de inverno"],
+      "feasts": ["hanuca"],
+      "description": "Mês de Hanucá, a Festa da Dedicação. Período de chuvas de inverno e plantio.",
+      "references": ["Neemias 1:1", "Zacarias 7:1", "João 10:22"]
+    },
+    {
+      "id": "tebete",
+      "label": "Tebete",
+      "alt_name": null,
+      "order": 4,
+      "solar_range_label": "dez–jan",
+      "approx_segment": { "start_solar_month": 12, "start_fraction": 0.5, "end_solar_month": 1, "end_fraction": 0.5 },
+      "season_phase": { "season": "Inverno", "phase": "meio" },
+      "agriculture": ["Plantio de cereais", "Colheita de cítricos", "Neve nos altos"],
+      "rains": ["Chuvas de inverno"],
+      "feasts": [],
+      "description": "Mês mais frio do ano. Neve nas montanhas e chuvas intensas de inverno.",
+      "references": ["Ester 2:16", "Jeremias 36:22"]
+    },
+    {
+      "id": "sebate",
+      "label": "Sebate",
+      "alt_name": null,
+      "order": 5,
+      "solar_range_label": "jan–fev",
+      "approx_segment": { "start_solar_month": 1, "start_fraction": 0.5, "end_solar_month": 2, "end_fraction": 0.5 },
+      "season_phase": { "season": "Inverno", "phase": "meio" },
+      "agriculture": ["Plantio tardio", "Colheita de cítricos"],
+      "rains": ["Chuvas de inverno"],
+      "feasts": [],
+      "description": "Mês de plantio tardio. As amendoeiras começam a florescer.",
+      "references": ["Zacarias 1:7"]
+    },
+    {
+      "id": "adar",
+      "label": "Adar",
+      "alt_name": null,
+      "order": 6,
+      "solar_range_label": "fev–mar",
+      "approx_segment": { "start_solar_month": 2, "start_fraction": 0.5, "end_solar_month": 3, "end_fraction": 0.5 },
+      "season_phase": { "season": "Inverno", "phase": "final" },
+      "agriculture": ["Plantio tardio", "Colheita do linho"],
+      "rains": ["Chuvas seródias"],
+      "feasts": ["purim"],
+      "description": "Mês de Purim. Início das chuvas seródias, essenciais para a colheita.",
+      "references": ["Ester 3:7", "Ester 9:1-32", "Esdras 6:15"]
+    },
+    {
+      "id": "nisa",
+      "label": "Nisã",
+      "alt_name": "Abibe",
+      "order": 7,
+      "solar_range_label": "mar–abr",
+      "approx_segment": { "start_solar_month": 3, "start_fraction": 0.5, "end_solar_month": 4, "end_fraction": 0.5 },
+      "season_phase": { "season": "Verão", "phase": "início" },
+      "agriculture": ["Colheita do linho", "Colheita da cevada"],
+      "rains": ["Chuvas seródias"],
+      "feasts": ["pascoa", "azimos", "primicias"],
+      "description": "Primeiro mês do ano religioso. Mês da Páscoa e do Êxodo. Início da colheita de cevada.",
+      "references": ["Êxodo 12:2", "Êxodo 13:4", "Êxodo 23:15", "Levítico 23:5-14", "Neemias 2:1", "Ester 3:7"]
+    },
+    {
+      "id": "zive",
+      "label": "Zive",
+      "alt_name": "Liar",
+      "order": 8,
+      "solar_range_label": "abr–mai",
+      "approx_segment": { "start_solar_month": 4, "start_fraction": 0.5, "end_solar_month": 5, "end_fraction": 0.5 },
+      "season_phase": { "season": "Verão", "phase": "início" },
+      "agriculture": ["Colheita da cevada", "Colheita do trigo"],
+      "rains": [],
+      "feasts": [],
+      "description": "Mês de transição entre a colheita de cevada e trigo. Tempo de esplendor das flores.",
+      "references": ["1 Reis 6:1", "1 Reis 6:37"]
+    },
+    {
+      "id": "siva",
+      "label": "Sivã",
+      "alt_name": null,
+      "order": 9,
+      "solar_range_label": "mai–jun",
+      "approx_segment": { "start_solar_month": 5, "start_fraction": 0.5, "end_solar_month": 6, "end_fraction": 0.5 },
+      "season_phase": { "season": "Verão", "phase": "meio" },
+      "agriculture": ["Colheita do trigo"],
+      "rains": [],
+      "feasts": ["pentecostes"],
+      "description": "Mês de Pentecostes (Shavuot). Fim da colheita de trigo e celebração das primícias.",
+      "references": ["Ester 8:9", "Atos 2:1", "Levítico 23:15-21"]
+    },
+    {
+      "id": "tamuz",
+      "label": "Tamuz",
+      "alt_name": null,
+      "order": 10,
+      "solar_range_label": "jun–jul",
+      "approx_segment": { "start_solar_month": 6, "start_fraction": 0.5, "end_solar_month": 7, "end_fraction": 0.5 },
+      "season_phase": { "season": "Verão", "phase": "meio" },
+      "agriculture": ["Poda das vinhas", "Colheita de frutos de verão"],
+      "rains": [],
+      "feasts": [],
+      "description": "Mês mais quente. Início da colheita de uvas e poda das vinhas.",
+      "references": ["Ezequiel 8:14", "Jeremias 52:6"]
+    },
+    {
+      "id": "abe",
+      "label": "Abe",
+      "alt_name": null,
+      "order": 11,
+      "solar_range_label": "jul–ago",
+      "approx_segment": { "start_solar_month": 7, "start_fraction": 0.5, "end_solar_month": 8, "end_fraction": 0.5 },
+      "season_phase": { "season": "Verão", "phase": "meio" },
+      "agriculture": ["Poda das vinhas", "Colheita de frutos de verão: uvas, tâmaras, romãs"],
+      "rains": [],
+      "feasts": [],
+      "description": "Mês de luto pela destruição do Templo. Continuação da colheita de uvas e figos.",
+      "references": ["Números 33:38", "Esdras 7:9"]
+    },
+    {
+      "id": "elul",
+      "label": "Elul",
+      "alt_name": null,
+      "order": 12,
+      "solar_range_label": "ago–set",
+      "approx_segment": { "start_solar_month": 8, "start_fraction": 0.5, "end_solar_month": 9, "end_fraction": 0.5 },
+      "season_phase": { "season": "Verão", "phase": "final" },
+      "agriculture": ["Colheita de frutos de verão: uvas, tâmaras, romãs"],
+      "rains": [],
+      "feasts": [],
+      "description": "Mês de preparação para o Ano Novo. Fim da colheita de verão.",
+      "references": ["Neemias 6:15"]
+    }
+  ],
+  "rains": [
+    {
+      "id": "early_rains",
+      "label": "Chuvas temporãs",
+      "hebrew": "יוֹרֶה (Yoreh)",
+      "months_hint": ["tisri", "marquesva"],
+      "description": "As primeiras chuvas do outono, essenciais para amolecer o solo e permitir o plantio. Marcam o início da estação chuvosa.",
+      "references": ["Deuteronômio 11:14", "Jeremias 5:24", "Joel 2:23", "Tiago 5:7", "Oséias 6:3"]
+    },
+    {
+      "id": "winter_rains",
+      "label": "Chuvas de inverno",
+      "hebrew": null,
+      "months_hint": ["quisleu", "tebete", "sebate"],
+      "description": "As chuvas mais intensas do ano, que enchem os reservatórios e cisternas. Período de neve nas montanhas.",
+      "references": ["Esdras 10:9", "Cânticos 2:11", "Jeremias 36:22"]
+    },
+    {
+      "id": "latter_rains",
+      "label": "Chuvas seródias",
+      "hebrew": "מַלְקוֹשׁ (Malqosh)",
+      "months_hint": ["adar", "nisa"],
+      "description": "As últimas chuvas da primavera, cruciais para o amadurecimento das colheitas. Sua ausência significava fome.",
+      "references": ["Deuteronômio 11:14", "Jeremias 3:3", "Jeremias 5:24", "Joel 2:23", "Zacarias 10:1", "Oséias 6:3", "Provérbios 16:15"]
+    }
+  ],
+  "agriculture_events": [
+    {
+      "id": "flax_harvest",
+      "label": "Colheita do linho",
+      "months_hint": ["adar", "nisa"],
+      "description": "O linho era colhido no início da primavera, antes da cevada. Era usado para fazer tecidos e cordas.",
+      "references": ["Josué 2:6", "Provérbios 31:13", "Isaías 19:9", "Oséias 2:5", "Oséias 2:9"]
+    },
+    {
+      "id": "barley_harvest",
+      "label": "Colheita da cevada",
+      "months_hint": ["nisa", "zive"],
+      "description": "A cevada amadurecia primeiro, cerca de duas semanas antes do trigo. A Festa das Primícias marcava o início desta colheita.",
+      "references": ["Rute 1:22", "Rute 2:23", "2 Samuel 21:9", "Levítico 23:10-11", "Êxodo 9:31"]
+    },
+    {
+      "id": "wheat_harvest",
+      "label": "Colheita do trigo",
+      "months_hint": ["zive", "siva"],
+      "description": "A colheita do trigo ocorria após a cevada e culminava em Pentecostes. Era a principal colheita de grãos.",
+      "references": ["Gênesis 30:14", "Êxodo 34:22", "Rute 2:23", "Juízes 15:1", "1 Samuel 6:13", "1 Samuel 12:17"]
+    },
+    {
+      "id": "vine_pruning",
+      "label": "Poda das vinhas",
+      "months_hint": ["tamuz", "abe"],
+      "description": "A poda das vinhas era feita no verão para maximizar a produção de uvas. Simboliza purificação espiritual.",
+      "references": ["Levítico 25:3-4", "Isaías 5:6", "João 15:2", "Cânticos 2:12-13"]
+    },
+    {
+      "id": "summer_fruits",
+      "label": "Colheita de frutos de verão",
+      "subtitle": "uvas, tâmaras, romãs",
+      "months_hint": ["tamuz", "abe", "elul", "tisri"],
+      "description": "O verão era tempo de abundância: uvas para vinho, figos, tâmaras e romãs. A Festa dos Tabernáculos celebrava esta colheita.",
+      "references": ["Números 13:23", "Deuteronômio 8:8", "Amós 8:1-2", "Miquéias 7:1", "Jeremias 8:20", "Isaías 16:9"]
+    },
+    {
+      "id": "olive_harvest",
+      "label": "Colheita de azeitonas",
+      "months_hint": ["marquesva", "quisleu"],
+      "description": "As azeitonas eram colhidas no outono, batendo-se nos galhos. O azeite era essencial para alimentação, iluminação e unção.",
+      "references": ["Deuteronômio 24:20", "Isaías 17:6", "Isaías 24:13", "Miquéias 6:15", "Habacuque 3:17"]
+    },
+    {
+      "id": "citrus_harvest",
+      "label": "Colheita de cítricos",
+      "months_hint": ["tebete", "sebate"],
+      "description": "Frutas cítricas eram colhidas no inverno. O etrog (cidra) era usado na Festa dos Tabernáculos.",
+      "references": ["Levítico 23:40"]
+    },
+    {
+      "id": "cereal_planting",
+      "label": "Plantio de cereais",
+      "months_hint": ["marquesva", "quisleu", "tebete"],
+      "description": "O plantio de trigo e cevada ocorria após as primeiras chuvas, quando o solo estava macio.",
+      "references": ["Eclesiastes 11:6", "Isaías 28:24-25", "Jeremias 4:3", "Oséias 10:12", "Marcos 4:3-8"]
+    },
+    {
+      "id": "late_planting",
+      "label": "Plantio tardio",
+      "months_hint": ["sebate", "adar"],
+      "description": "Plantio tardio de legumes e hortaliças, aproveitando as últimas chuvas.",
+      "references": ["Provérbios 20:4", "Eclesiastes 11:4"]
+    },
+    {
+      "id": "snow_highlands",
+      "label": "Neve nos altos",
+      "months_hint": ["tebete"],
+      "description": "Neve nas montanhas da Judeia e no Monte Hermom durante o inverno.",
+      "references": ["2 Samuel 23:20", "Provérbios 25:13", "Provérbios 31:21", "Jeremias 18:14"]
+    }
+  ],
+  "feasts": [
+    {
+      "id": "pascoa",
+      "number": 1,
+      "label": "Páscoa",
+      "hebrew": "פֶּסַח (Pesach)",
+      "category": "Torá",
+      "primary_refs": ["Levítico 23:5"],
+      "lunar_date": "14 de Nisã",
+      "months_hint": ["nisa"],
+      "duration": "1 dia",
+      "description": "Comemora a libertação de Israel do Egito. O cordeiro pascal era sacrificado ao entardecer do dia 14 de Nisã.",
+      "significance": "Tipifica Cristo, o Cordeiro de Deus que tira o pecado do mundo (João 1:29). Cumprida na crucificação de Jesus.",
+      "references": ["Êxodo 12:1-14", "Êxodo 12:21-28", "Levítico 23:5", "Números 9:1-14", "Números 28:16", "Deuteronômio 16:1-8", "Josué 5:10-11", "2 Crônicas 30:1-27", "2 Crônicas 35:1-19", "Esdras 6:19-22", "Ezequiel 45:21-24", "Mateus 26:17-30", "Marcos 14:12-26", "Lucas 22:7-20", "João 13:1-30", "1 Coríntios 5:7"]
+    },
+    {
+      "id": "azimos",
+      "number": 2,
+      "label": "Ázimos",
+      "hebrew": "מַצּוֹת (Matzot)",
+      "category": "Torá",
+      "primary_refs": ["Levítico 23:6"],
+      "lunar_date": "15–21 de Nisã",
+      "months_hint": ["nisa"],
+      "duration": "7 dias",
+      "description": "Sete dias comendo pão sem fermento, lembrando a pressa da saída do Egito. O fermento simboliza o pecado.",
+      "significance": "Representa a santificação e separação do pecado. Cristo é o pão sem fermento, sem pecado.",
+      "references": ["Êxodo 12:15-20", "Êxodo 13:3-10", "Êxodo 23:15", "Êxodo 34:18", "Levítico 23:6-8", "Números 28:17-25", "Deuteronômio 16:3-4", "Deuteronômio 16:8", "Marcos 14:1", "Marcos 14:12", "Lucas 22:1", "Lucas 22:7", "Atos 12:3", "Atos 20:6", "1 Coríntios 5:6-8"]
+    },
+    {
+      "id": "primicias",
+      "number": 3,
+      "label": "Primícias",
+      "hebrew": "בִּכּוּרִים (Bikkurim)",
+      "category": "Torá",
+      "primary_refs": ["Levítico 23:10"],
+      "lunar_date": "Um dia após o sábado dos Ázimos",
+      "months_hint": ["nisa"],
+      "duration": "1 dia",
+      "description": "Oferta do primeiro feixe de cevada ao Senhor. Marcava o início oficial da colheita.",
+      "significance": "Cristo é as primícias dos que dormem (1 Coríntios 15:20). Sua ressurreição ocorreu neste dia.",
+      "references": ["Levítico 23:9-14", "Levítico 2:14", "Números 28:26", "Josué 5:11-12", "Romanos 8:23", "1 Coríntios 15:20-23", "Tiago 1:18"]
+    },
+    {
+      "id": "pentecostes",
+      "number": 4,
+      "label": "Pentecostes",
+      "hebrew": "שָׁבוּעוֹת (Shavuot)",
+      "alt_name": "Semanas",
+      "category": "Torá",
+      "primary_refs": ["Levítico 23:16"],
+      "lunar_date": "50 dias após as Primícias (6 de Sivã)",
+      "months_hint": ["siva"],
+      "duration": "1 dia",
+      "description": "Festa das Semanas, 50 dias após Primícias. Celebra a colheita do trigo e a entrega da Lei no Sinai.",
+      "significance": "Cumprida com a descida do Espírito Santo em Atos 2. A Lei escrita em tábuas de pedra agora é escrita nos corações.",
+      "references": ["Êxodo 23:16", "Êxodo 34:22", "Levítico 23:15-22", "Números 28:26-31", "Deuteronômio 16:9-12", "2 Crônicas 8:13", "Atos 2:1-41", "Atos 20:16", "1 Coríntios 16:8"]
+    },
+    {
+      "id": "trombetas",
+      "number": 5,
+      "label": "Trombetas",
+      "hebrew": "רֹאשׁ הַשָּׁנָה (Rosh Hashaná)",
+      "alt_name": "Ano Novo",
+      "category": "Torá",
+      "primary_refs": ["Levítico 23:24"],
+      "lunar_date": "1º de Tisri",
+      "months_hint": ["tisri"],
+      "duration": "1 dia",
+      "description": "Dia de tocar o shofar (trombeta). Marca o início do ano civil judaico e os Dez Dias de Temor.",
+      "significance": "Aponta para o arrebatamento da Igreja (1 Tessalonicenses 4:16-17) e a reunião de Israel.",
+      "references": ["Levítico 23:23-25", "Números 29:1-6", "Neemias 8:1-12", "Salmos 81:3", "Isaías 27:13", "Mateus 24:31", "1 Coríntios 15:52", "1 Tessalonicenses 4:16"]
+    },
+    {
+      "id": "expiacao",
+      "number": 6,
+      "label": "Dia da Expiação",
+      "hebrew": "יוֹם כִּפּוּר (Yom Kippur)",
+      "category": "Torá",
+      "primary_refs": ["Levítico 23:27"],
+      "lunar_date": "10 de Tisri",
+      "months_hint": ["tisri"],
+      "duration": "1 dia",
+      "description": "O dia mais santo do ano. O sumo sacerdote entrava no Santo dos Santos para fazer expiação pelo povo.",
+      "significance": "Cristo é nosso Sumo Sacerdote que entrou no santuário celestial com Seu próprio sangue (Hebreus 9:11-12).",
+      "references": ["Levítico 16:1-34", "Levítico 23:26-32", "Levítico 25:9", "Números 29:7-11", "Hebreus 9:7", "Hebreus 9:11-14", "Hebreus 9:24-28", "Hebreus 10:1-22"]
+    },
+    {
+      "id": "tabernaculos",
+      "number": 7,
+      "label": "Tabernáculos",
+      "hebrew": "סֻכּוֹת (Sukkot)",
+      "alt_name": "Cabanas",
+      "category": "Torá",
+      "primary_refs": ["Levítico 23:34"],
+      "lunar_date": "15–21 de Tisri",
+      "months_hint": ["tisri"],
+      "duration": "7 dias (+ 8º dia)",
+      "description": "Festa das Cabanas, lembrando os 40 anos no deserto. O povo habitava em tendas temporárias.",
+      "significance": "Aponta para o Reino Milenar quando Deus habitará com Seu povo. Será celebrada por todas as nações (Zacarias 14:16).",
+      "references": ["Êxodo 23:16", "Êxodo 34:22", "Levítico 23:33-44", "Números 29:12-40", "Deuteronômio 16:13-17", "Deuteronômio 31:10-13", "1 Reis 8:2", "1 Reis 8:65", "2 Crônicas 7:8-10", "Esdras 3:4", "Neemias 8:13-18", "Zacarias 14:16-19", "João 7:2", "João 7:37-39"]
+    },
+    {
+      "id": "hanuca",
+      "number": 8,
+      "label": "Hanucá",
+      "hebrew": "חֲנֻכָּה",
+      "alt_name": "Festa da Dedicação",
+      "category": "Pós-Torá",
+      "primary_refs": ["1 Macabeus 4:52-56"],
+      "lunar_date": "25 de Quisleu",
+      "months_hint": ["quisleu"],
+      "duration": "8 dias",
+      "description": "Comemora a rededicação do Templo após a revolta dos Macabeus contra os gregos (165 a.C.). O milagre do azeite.",
+      "significance": "Jesus estava no Templo durante esta festa (João 10:22). Celebra a fidelidade de Deus e a luz que vence as trevas.",
+      "references": ["1 Macabeus 4:36-59", "2 Macabeus 1:9", "2 Macabeus 1:18", "2 Macabeus 10:1-8", "João 10:22-23", "Daniel 8:9-14", "Daniel 11:31-35"]
+    },
+    {
+      "id": "purim",
+      "number": 9,
+      "label": "Purim",
+      "hebrew": "פּוּרִים",
+      "category": "Pós-Torá",
+      "primary_refs": ["Ester 9:20-22"],
+      "lunar_date": "14–15 de Adar",
+      "months_hint": ["adar"],
+      "duration": "2 dias",
+      "description": "Comemora o livramento dos judeus na Pérsia através de Ester. 'Purim' significa 'sortes', referindo-se ao sorteio de Hamã.",
+      "significance": "Demonstra a providência de Deus na preservação de Seu povo, mesmo quando Seu nome não é mencionado (livro de Ester).",
+      "references": ["Ester 3:7", "Ester 9:1-32", "Ester 9:20-32"]
+    }
+  ],
+  "seasons": [
+    {
+      "id": "summer",
+      "label": "Verão",
+      "hebrew": "קַיִץ (Qayits)",
+      "months": ["nisa", "zive", "siva", "tamuz", "abe", "elul", "tisri"],
+      "description": "Estação seca e quente. Tempo de colheitas abundantes.",
+      "references": ["Gênesis 8:22", "Salmos 32:4", "Provérbios 6:8", "Provérbios 10:5", "Provérbios 26:1", "Jeremias 8:20", "Amós 8:1-2", "Mateus 24:32"]
+    },
+    {
+      "id": "winter",
+      "label": "Inverno",
+      "hebrew": "חֹרֶף (Choref)",
+      "months": ["marquesva", "quisleu", "tebete", "sebate", "adar"],
+      "description": "Estação chuvosa e fria. Tempo de plantio e preparação.",
+      "references": ["Gênesis 8:22", "Cânticos 2:11", "Mateus 24:20", "João 10:22", "Atos 27:12", "2 Timóteo 4:21"]
+    }
+  ]
+}

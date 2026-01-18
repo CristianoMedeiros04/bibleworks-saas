@@ -1,0 +1,144 @@
+{
+  "livro": "1 Samuel",
+  "genealogias": [
+    {
+      "id": "1sm_1_1",
+      "titulo": "Genealogia de Samuel",
+      "referencia": "1Sm 1:1",
+      "tipo": "linear",
+      "arvore": {
+        "nome": "Zufe",
+        "sexo": "M",
+        "nota": "Efrateu",
+        "filhos": [
+          {
+            "nome": "Toú",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Eliú",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Jeroão",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Elcana",
+                        "sexo": "M",
+                        "origem": "Ramataim-Zofim, região montanhosa de Efraim",
+                        "esposas": ["Ana", "Penina"],
+                        "filhos": [
+                          {
+                            "nome": "Samuel",
+                            "sexo": "M",
+                            "mae": "Ana",
+                            "nota": "Profeta e último juiz de Israel; consagrado ao Senhor desde o nascimento",
+                            "filhos": [
+                              {
+                                "nome": "Joel",
+                                "sexo": "M",
+                                "nota": "Juiz em Berseba"
+                              },
+                              {
+                                "nome": "Abias",
+                                "sexo": "M",
+                                "nota": "Juiz em Berseba"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1sm_9_1-2_14_49-51",
+      "titulo": "Genealogia de Saul",
+      "referencia": "1Sm 9:1-2; 14:49-51",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Abiel",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Zeror",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Becorate",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Afias",
+                    "sexo": "M",
+                    "nota": "Benjamita",
+                    "filhos": [
+                      {
+                        "nome": "Quis",
+                        "sexo": "M",
+                        "nota": "Homem de posses",
+                        "filhos": [
+                          {
+                            "nome": "Saul",
+                            "sexo": "M",
+                            "nota": "Primeiro rei de Israel; alto e formoso",
+                            "esposa": "Ainoã, filha de Aimaás",
+                            "filhos": [
+                              {
+                                "nome": "Jônatas",
+                                "sexo": "M",
+                                "nota": "Amigo de Davi; morreu com Saul no monte Gilboa"
+                              },
+                              {
+                                "nome": "Isvi",
+                                "sexo": "M"
+                              },
+                              {
+                                "nome": "Malquisua",
+                                "sexo": "M",
+                                "nota": "Morreu com Saul no monte Gilboa"
+                              },
+                              {
+                                "nome": "Merabe",
+                                "sexo": "F",
+                                "nota": "Prometida a Davi, mas dada a Adriel"
+                              },
+                              {
+                                "nome": "Mical",
+                                "sexo": "F",
+                                "nota": "Esposa de Davi"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "nome": "Ner",
+                        "sexo": "M",
+                        "filhos": [
+                          {
+                            "nome": "Abner",
+                            "sexo": "M",
+                            "nota": "Comandante do exército de Saul"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "nota_adicional": "Ner era pai de Abner e tio de Saul (1Sm 14:50-51)"
+    }
+  ]
+}

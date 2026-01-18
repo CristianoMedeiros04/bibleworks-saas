@@ -1,0 +1,406 @@
+{
+  "livro": "1 Crônicas",
+  "capitulo": 6,
+  "genealogias": [
+    {
+      "id": "1cr_6_1-3",
+      "titulo": "Filhos de Levi",
+      "referencia": "1Cr 6:1-3",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Levi",
+        "sexo": "M",
+        "filhos": [
+          {"nome": "Gérson", "sexo": "M"},
+          {
+            "nome": "Coate",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Anrão", "sexo": "M", "filhos": [
+                {"nome": "Arão", "sexo": "M"},
+                {"nome": "Moisés", "sexo": "M"},
+                {"nome": "Miriã", "sexo": "F"}
+              ]},
+              {"nome": "Izar", "sexo": "M"},
+              {"nome": "Hebrom", "sexo": "M"},
+              {"nome": "Uziel", "sexo": "M"}
+            ]
+          },
+          {"nome": "Merari", "sexo": "M"}
+        ]
+      }
+    },
+    {
+      "id": "1cr_6_4-15",
+      "titulo": "Linhagem de Eleazar até o cativeiro",
+      "referencia": "1Cr 6:4-15",
+      "tipo": "linear",
+      "nota": "Linhagem dos sumos sacerdotes",
+      "arvore": {
+        "nome": "Arão",
+        "sexo": "M",
+        "filhos": [
+          {"nome": "Nadabe", "sexo": "M"},
+          {"nome": "Abiú", "sexo": "M"},
+          {
+            "nome": "Eleazar",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Finéias",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Abisua",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Buqui",
+                        "sexo": "M",
+                        "filhos": [
+                          {
+                            "nome": "Uzi",
+                            "sexo": "M",
+                            "filhos": [
+                              {
+                                "nome": "Zeraías",
+                                "sexo": "M",
+                                "filhos": [
+                                  {
+                                    "nome": "Meraiote",
+                                    "sexo": "M",
+                                    "filhos": [
+                                      {
+                                        "nome": "Amarias",
+                                        "sexo": "M",
+                                        "filhos": [
+                                          {
+                                            "nome": "Aitube",
+                                            "sexo": "M",
+                                            "filhos": [
+                                              {
+                                                "nome": "Zadoque",
+                                                "sexo": "M",
+                                                "filhos": [
+                                                  {
+                                                    "nome": "Aimaás",
+                                                    "sexo": "M",
+                                                    "filhos": [
+                                                      {
+                                                        "nome": "Azarias",
+                                                        "sexo": "M",
+                                                        "filhos": [
+                                                          {
+                                                            "nome": "Joanã",
+                                                            "sexo": "M",
+                                                            "nota": "Exerceu o sacerdócio no templo de Salomão",
+                                                            "filhos": [
+                                                              {
+                                                                "nome": "Azarias",
+                                                                "sexo": "M",
+                                                                "filhos": [
+                                                                  {
+                                                                    "nome": "Amarias",
+                                                                    "sexo": "M",
+                                                                    "filhos": [
+                                                                      {
+                                                                        "nome": "Aitube",
+                                                                        "sexo": "M",
+                                                                        "filhos": [
+                                                                          {
+                                                                            "nome": "Zadoque",
+                                                                            "sexo": "M",
+                                                                            "filhos": [
+                                                                              {
+                                                                                "nome": "Salum",
+                                                                                "sexo": "M",
+                                                                                "filhos": [
+                                                                                  {
+                                                                                    "nome": "Hilquias",
+                                                                                    "sexo": "M",
+                                                                                    "filhos": [
+                                                                                      {
+                                                                                        "nome": "Azarias",
+                                                                                        "sexo": "M",
+                                                                                        "filhos": [
+                                                                                          {
+                                                                                            "nome": "Seraías",
+                                                                                            "sexo": "M",
+                                                                                            "filhos": [
+                                                                                              {
+                                                                                                "nome": "Jeozadaque",
+                                                                                                "sexo": "M",
+                                                                                                "nota": "Foi para o cativeiro quando o Senhor levou Judá e Jerusalém por mãos de Nabucodonosor"
+                                                                                              }
+                                                                                            ]
+                                                                                          }
+                                                                                        ]
+                                                                                      }
+                                                                                    ]
+                                                                                  }
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {"nome": "Itamar", "sexo": "M"}
+        ]
+      }
+    },
+    {
+      "id": "1cr_6_16-48",
+      "titulo": "Famílias de Gérson, Coate e Merari",
+      "referencia": "1Cr 6:16-48",
+      "tipo": "segmentada",
+      "familias": [
+        {
+          "nome": "Gérson",
+          "sexo": "M",
+          "filhos": [
+            {
+              "nome": "Libni",
+              "sexo": "M",
+              "filhos": [
+                {"nome": "Jaate", "sexo": "M", "filhos": [
+                  {"nome": "Zima", "sexo": "M", "filhos": [
+                    {"nome": "Joá", "sexo": "M", "filhos": [
+                      {"nome": "Ido", "sexo": "M", "filhos": [
+                        {"nome": "Zerá", "sexo": "M", "filhos": [
+                          {"nome": "Jeaterai", "sexo": "M"}
+                        ]}
+                      ]}
+                    ]}
+                  ]}
+                ]}
+              ]
+            },
+            {"nome": "Simei", "sexo": "M"}
+          ]
+        },
+        {
+          "nome": "Coate",
+          "sexo": "M",
+          "filhos": [
+            {
+              "nome": "Aminadabe",
+              "sexo": "M",
+              "filhos": [
+                {"nome": "Corá", "sexo": "M", "filhos": [
+                  {"nome": "Assir", "sexo": "M", "filhos": [
+                    {"nome": "Elcana", "sexo": "M", "filhos": [
+                      {"nome": "Ebiasafe", "sexo": "M", "filhos": [
+                        {"nome": "Assir", "sexo": "M", "filhos": [
+                          {"nome": "Taate", "sexo": "M", "filhos": [
+                            {"nome": "Uriel", "sexo": "M", "filhos": [
+                              {"nome": "Uzias", "sexo": "M", "filhos": [
+                                {"nome": "Saul", "sexo": "M"}
+                              ]}
+                            ]}
+                          ]}
+                        ]}
+                      ]}
+                    ]}
+                  ]}
+                ]}
+              ]
+            },
+            {"nome": "Izar", "sexo": "M"},
+            {"nome": "Hebrom", "sexo": "M"},
+            {"nome": "Uziel", "sexo": "M"}
+          ]
+        },
+        {
+          "nome": "Merari",
+          "sexo": "M",
+          "filhos": [
+            {
+              "nome": "Mali",
+              "sexo": "M",
+              "filhos": [
+                {"nome": "Libni", "sexo": "M", "filhos": [
+                  {"nome": "Simei", "sexo": "M", "filhos": [
+                    {"nome": "Uzá", "sexo": "M", "filhos": [
+                      {"nome": "Siméia", "sexo": "M", "filhos": [
+                        {"nome": "Hagias", "sexo": "M", "filhos": [
+                          {"nome": "Asaías", "sexo": "M"}
+                        ]}
+                      ]}
+                    ]}
+                  ]}
+                ]}
+              ]
+            },
+            {"nome": "Musi", "sexo": "M"}
+          ]
+        }
+      ],
+      "cantores_do_templo": {
+        "nota": "Davi constituiu os seguintes para dirigir o canto na casa do Senhor",
+        "hemã_coatita": {
+          "nome": "Hemã",
+          "sexo": "M",
+          "funcao": "Cantor",
+          "linhagem_ascendente": ["Joel", "Samuel", "Elcana", "Jeroão", "Eliel", "Toá", "Zufe", "Elcana", "Maate", "Amasai", "Elcana", "Joel", "Azarias", "Sofonias", "Taate", "Assir", "Ebiasafe", "Corá", "Izar", "Coate", "Levi", "Israel"]
+        },
+        "asafe_gersonita": {
+          "nome": "Asafe",
+          "sexo": "M",
+          "funcao": "Cantor, à direita de Hemã",
+          "linhagem_ascendente": ["Berequias", "Siméia", "Micael", "Baaseías", "Malquias", "Etni", "Zerá", "Adaías", "Etã", "Zima", "Simei", "Jaate", "Gérson", "Levi"]
+        },
+        "eta_merarita": {
+          "nome": "Etã",
+          "sexo": "M",
+          "funcao": "Cantor, à esquerda",
+          "linhagem_ascendente": ["Quisi", "Abdi", "Maluque", "Hasabias", "Amazias", "Hilquias", "Anzi", "Bani", "Semer", "Mali", "Musi", "Merari", "Levi"]
+        }
+      }
+    },
+    {
+      "id": "1cr_6_49-53",
+      "titulo": "Linhagem de Arão até Aimaás",
+      "referencia": "1Cr 6:49-53",
+      "tipo": "linear",
+      "nota": "Arão e seus filhos ofereciam sobre o altar do holocausto e sobre o altar do incenso",
+      "arvore": {
+        "nome": "Arão",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Eleazar",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Finéias",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Abisua",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Buqui",
+                        "sexo": "M",
+                        "filhos": [
+                          {
+                            "nome": "Uzi",
+                            "sexo": "M",
+                            "filhos": [
+                              {
+                                "nome": "Zeraías",
+                                "sexo": "M",
+                                "filhos": [
+                                  {
+                                    "nome": "Meraiote",
+                                    "sexo": "M",
+                                    "filhos": [
+                                      {
+                                        "nome": "Amarias",
+                                        "sexo": "M",
+                                        "filhos": [
+                                          {
+                                            "nome": "Aitube",
+                                            "sexo": "M",
+                                            "filhos": [
+                                              {
+                                                "nome": "Zadoque",
+                                                "sexo": "M",
+                                                "filhos": [
+                                                  {"nome": "Aimaás", "sexo": "M"}
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1cr_6_54-81",
+      "titulo": "Cidades dos sacerdotes e levitas",
+      "referencia": "1Cr 6:54-81",
+      "tipo": "distribuicao_territorial",
+      "distribuicao": [
+        {
+          "familia": "Filhos de Arão (Coatitas)",
+          "nota": "Primeira sorte",
+          "cidades": [
+            {"nome": "Hebrom", "tribo": "Judá", "nota": "Cidade de refúgio"},
+            {"nome": "Libna", "tribo": "Judá"},
+            {"nome": "Jatir", "tribo": "Judá"},
+            {"nome": "Estemoa", "tribo": "Judá"},
+            {"nome": "Hilém", "tribo": "Judá"},
+            {"nome": "Debir", "tribo": "Judá"},
+            {"nome": "Asã", "tribo": "Judá"},
+            {"nome": "Bete-Semes", "tribo": "Judá"},
+            {"nome": "Geba", "tribo": "Benjamim"},
+            {"nome": "Alemete", "tribo": "Benjamim"},
+            {"nome": "Anatote", "tribo": "Benjamim"}
+          ],
+          "total": 13
+        },
+        {
+          "familia": "Demais Coatitas",
+          "cidades_efraim_da_manaasses": 10
+        },
+        {
+          "familia": "Gersonitas",
+          "cidades": 13,
+          "tribos": ["Issacar", "Aser", "Naftali", "Manassés em Basã"]
+        },
+        {
+          "familia": "Meraritas",
+          "cidades": 12,
+          "tribos": ["Rúben", "Gade", "Zebulom"]
+        }
+      ],
+      "total_cidades": 48
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+ALTER TABLE `chapter_info` MODIFY COLUMN `summary` json;

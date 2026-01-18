@@ -1,0 +1,194 @@
+{
+  "livro": "Números",
+  "genealogias": [
+    {
+      "id": "nm_26_1-65",
+      "titulo": "Segundo censo das tribos de Israel",
+      "referencia": "Nm 26:1-65",
+      "tipo": "censo",
+      "local": "Campinas de Moabe, junto ao Jordão, na altura de Jericó",
+      "criterio": "Homens de 20 anos para cima, aptos para a guerra",
+      "tribos": [
+        {
+          "tribo": "Rúben",
+          "total": 43730,
+          "familias": [
+            {"familia": "Enoquitas", "ancestral": "Enoque"},
+            {"familia": "Paluítas", "ancestral": "Palu"},
+            {"familia": "Hezronitas", "ancestral": "Hezrom"},
+            {"familia": "Carmitas", "ancestral": "Carmi"}
+          ],
+          "nota": "Datã e Abirão, filhos de Eliabe, filho de Palu, foram engolidos pela terra"
+        },
+        {
+          "tribo": "Simeão",
+          "total": 22200,
+          "familias": [
+            {"familia": "Nemuelitas", "ancestral": "Nemuel"},
+            {"familia": "Jaminitas", "ancestral": "Jamim"},
+            {"familia": "Jaquinitas", "ancestral": "Jaquim"},
+            {"familia": "Zeraítas", "ancestral": "Zerá"},
+            {"familia": "Saulitas", "ancestral": "Saul"}
+          ]
+        },
+        {
+          "tribo": "Gade",
+          "total": 40500,
+          "familias": [
+            {"familia": "Zefonitas", "ancestral": "Zefom"},
+            {"familia": "Hagitas", "ancestral": "Hagi"},
+            {"familia": "Sunitas", "ancestral": "Suni"},
+            {"familia": "Oznitas", "ancestral": "Ozni"},
+            {"familia": "Eritas", "ancestral": "Eri"},
+            {"familia": "Aroditas", "ancestral": "Arode"},
+            {"familia": "Arelitas", "ancestral": "Areli"}
+          ]
+        },
+        {
+          "tribo": "Judá",
+          "total": 76500,
+          "familias": [
+            {"familia": "Selanitas", "ancestral": "Selá"},
+            {"familia": "Perezitas", "ancestral": "Perez"},
+            {"familia": "Zeraítas", "ancestral": "Zerá"},
+            {"familia": "Hezronitas", "ancestral": "Hezrom", "pai": "Perez"},
+            {"familia": "Hamulitas", "ancestral": "Hamul", "pai": "Perez"}
+          ],
+          "nota": "Er e Onã morreram na terra de Canaã"
+        },
+        {
+          "tribo": "Issacar",
+          "total": 64300,
+          "familias": [
+            {"familia": "Tolaítas", "ancestral": "Tola"},
+            {"familia": "Punitas", "ancestral": "Puva"},
+            {"familia": "Jasubitas", "ancestral": "Jasube"},
+            {"familia": "Sinronitas", "ancestral": "Sinrom"}
+          ]
+        },
+        {
+          "tribo": "Zebulom",
+          "total": 60500,
+          "familias": [
+            {"familia": "Sereditas", "ancestral": "Serede"},
+            {"familia": "Elonitas", "ancestral": "Elom"},
+            {"familia": "Jallelitas", "ancestral": "Jaleel"}
+          ]
+        },
+        {
+          "tribo": "Manassés",
+          "total": 52700,
+          "familias": [
+            {"familia": "Maquiritas", "ancestral": "Maquir"},
+            {"familia": "Gileaditas", "ancestral": "Gileade", "pai": "Maquir"},
+            {"familia": "Iezeritas", "ancestral": "Iezer"},
+            {"familia": "Helequitas", "ancestral": "Heleque"},
+            {"familia": "Asrielitas", "ancestral": "Asriel"},
+            {"familia": "Siquemitas", "ancestral": "Siquém"},
+            {"familia": "Semidaítas", "ancestral": "Semida"},
+            {"familia": "Heferitas", "ancestral": "Héfer"}
+          ],
+          "nota": "Zelofeade, filho de Héfer, não teve filhos, mas filhas: Maalá, Noa, Hogla, Milca e Tirza"
+        },
+        {
+          "tribo": "Efraim",
+          "total": 32500,
+          "familias": [
+            {"familia": "Sutelaítas", "ancestral": "Sutela"},
+            {"familia": "Bequeritas", "ancestral": "Bequer"},
+            {"familia": "Taanitas", "ancestral": "Taã"},
+            {"familia": "Eranitas", "ancestral": "Erã", "pai": "Sutela"}
+          ]
+        },
+        {
+          "tribo": "Benjamim",
+          "total": 45600,
+          "familias": [
+            {"familia": "Belaítas", "ancestral": "Belá"},
+            {"familia": "Asbelitas", "ancestral": "Asbel"},
+            {"familia": "Airamitas", "ancestral": "Airã"},
+            {"familia": "Sufamitas", "ancestral": "Sufã"},
+            {"familia": "Hufamitas", "ancestral": "Hufã"},
+            {"familia": "Arditas", "ancestral": "Arde", "pai": "Belá"},
+            {"familia": "Naamitas", "ancestral": "Naamã", "pai": "Belá"}
+          ]
+        },
+        {
+          "tribo": "Dã",
+          "total": 64400,
+          "familias": [
+            {"familia": "Suamitas", "ancestral": "Suã"}
+          ]
+        },
+        {
+          "tribo": "Aser",
+          "total": 53400,
+          "familias": [
+            {"familia": "Imnitas", "ancestral": "Imna"},
+            {"familia": "Isvitas", "ancestral": "Isvi"},
+            {"familia": "Beriítas", "ancestral": "Berias"},
+            {"familia": "Heberitas", "ancestral": "Héber", "pai": "Berias"},
+            {"familia": "Malquielitas", "ancestral": "Malquiel", "pai": "Berias"}
+          ],
+          "nota": "Sera era filha de Aser"
+        },
+        {
+          "tribo": "Naftali",
+          "total": 45400,
+          "familias": [
+            {"familia": "Jazeelitas", "ancestral": "Jazeel"},
+            {"familia": "Gunitas", "ancestral": "Guni"},
+            {"familia": "Jezeritas", "ancestral": "Jezer"},
+            {"familia": "Silemitas", "ancestral": "Silém"}
+          ]
+        }
+      ],
+      "total_geral": 601730
+    },
+    {
+      "id": "nm_26_57-62",
+      "titulo": "Genealogia de Moisés e Arão",
+      "referencia": "Nm 26:57-62",
+      "tipo": "censo_levitas",
+      "criterio": "Todo macho de um mês para cima",
+      "total_levitas": 23000,
+      "familias": [
+        {"familia": "Gersonitas", "ancestral": "Gérson"},
+        {"familia": "Coatitas", "ancestral": "Coate"},
+        {"familia": "Meraritas", "ancestral": "Merari"}
+      ],
+      "arvore": {
+        "nome": "Levi",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Coate",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Anrão",
+                "sexo": "M",
+                "esposa": "Joquebede",
+                "nota_esposa": "Filha de Levi, nascida no Egito",
+                "filhos": [
+                  {
+                    "nome": "Arão",
+                    "sexo": "M",
+                    "filhos": [
+                      {"nome": "Nadabe", "sexo": "M", "nota": "Morreu ao oferecer fogo estranho"},
+                      {"nome": "Abiú", "sexo": "M", "nota": "Morreu ao oferecer fogo estranho"},
+                      {"nome": "Eleazar", "sexo": "M"},
+                      {"nome": "Itamar", "sexo": "M"}
+                    ]
+                  },
+                  {"nome": "Moisés", "sexo": "M"},
+                  {"nome": "Miriã", "sexo": "F"}
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

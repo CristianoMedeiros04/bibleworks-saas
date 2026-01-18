@@ -1,0 +1,479 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Negações da Fé",
+      "description": "Desafios filosóficos e ideológicos que negam ou questionam a existência de Deus e a validade da fé cristã",
+      "order_index": 1,
+      "subcategories": [
+        {
+          "name": "Ateísmo",
+          "description": "Negação da existência de Deus e argumentos contra o teísmo",
+          "order_index": 1
+        },
+        {
+          "name": "Agnosticismo",
+          "description": "Posição de que a existência de Deus é desconhecida ou incognoscível",
+          "order_index": 2
+        },
+        {
+          "name": "Secularismo",
+          "description": "Separação entre religião e vida pública, marginalização da fé",
+          "order_index": 3
+        },
+        {
+          "name": "Humanismo Secular",
+          "description": "Sistema de valores centrado no ser humano sem referência ao divino",
+          "order_index": 4
+        },
+        {
+          "name": "Materialismo",
+          "description": "Visão de que apenas a matéria física existe, negando o espiritual",
+          "order_index": 5
+        },
+        {
+          "name": "Naturalismo",
+          "description": "Crença de que tudo pode ser explicado por causas naturais",
+          "order_index": 6
+        },
+        {
+          "name": "Relativismo Moral",
+          "description": "Negação de verdades morais absolutas e objetivas",
+          "order_index": 7
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Heresias Históricas",
+      "description": "Desvios doutrinários que distorcem ensinos fundamentais do cristianismo",
+      "order_index": 2,
+      "subcategories": [
+        {
+          "name": "Arianismo",
+          "description": "Negação da divindade plena de Cristo (Cristo como criatura)",
+          "order_index": 1
+        },
+        {
+          "name": "Gnosticismo",
+          "description": "Dualismo matéria-espírito e salvação por conhecimento secreto",
+          "order_index": 2
+        },
+        {
+          "name": "Pelagianismo",
+          "description": "Negação do pecado original e da necessidade da graça",
+          "order_index": 3
+        },
+        {
+          "name": "Modalismo",
+          "description": "Negação da Trindade (Deus como três modos, não três pessoas)",
+          "order_index": 4
+        },
+        {
+          "name": "Nestorianismo",
+          "description": "Separação das naturezas divina e humana de Cristo",
+          "order_index": 5
+        },
+        {
+          "name": "Monofisismo",
+          "description": "Cristo teria apenas natureza divina (negação da humanidade)",
+          "order_index": 6
+        },
+        {
+          "name": "Docetismo",
+          "description": "Cristo apenas aparentava ter corpo físico",
+          "order_index": 7
+        },
+        {
+          "name": "Marcionismo",
+          "description": "Rejeição do Antigo Testamento e do Deus do AT",
+          "order_index": 8
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Ciência e Fé",
+      "description": "Diálogo entre descobertas científicas e doutrina cristã",
+      "order_index": 3,
+      "subcategories": [
+        {
+          "name": "Criação e Evolução",
+          "description": "Relação entre relato bíblico da criação e teoria evolutiva",
+          "order_index": 1
+        },
+        {
+          "name": "Big Bang e Cosmologia",
+          "description": "Origem do universo e compatibilidade com Gênesis",
+          "order_index": 2
+        },
+        {
+          "name": "Design Inteligente",
+          "description": "Evidências de propósito e design na natureza",
+          "order_index": 3
+        },
+        {
+          "name": "Milagres e Leis Naturais",
+          "description": "Possibilidade de intervenção divina no mundo natural",
+          "order_index": 4
+        },
+        {
+          "name": "Neurociência e Alma",
+          "description": "Relação entre mente, cérebro e existência da alma",
+          "order_index": 5
+        },
+        {
+          "name": "Bioética Cristã",
+          "description": "Questões éticas em biotecnologia e medicina",
+          "order_index": 6
+        },
+        {
+          "name": "Ecologia e Mordomia",
+          "description": "Responsabilidade cristã pela criação",
+          "order_index": 7
+        },
+        {
+          "name": "Idade da Terra",
+          "description": "Terra jovem vs. Terra antiga e interpretação de Gênesis",
+          "order_index": 8
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Filosofia e Teologia",
+      "description": "Questões filosóficas fundamentais sobre Deus, existência e realidade",
+      "order_index": 4,
+      "subcategories": [
+        {
+          "name": "Existência de Deus",
+          "description": "Argumentos filosóficos para a existência de Deus",
+          "order_index": 1
+        },
+        {
+          "name": "Problema do Mal",
+          "description": "Compatibilidade entre Deus bom e existência do mal",
+          "order_index": 2
+        },
+        {
+          "name": "Livre Arbítrio",
+          "description": "Liberdade humana e responsabilidade moral",
+          "order_index": 3
+        },
+        {
+          "name": "Predestinação e Soberania",
+          "description": "Eleição divina e liberdade humana",
+          "order_index": 4
+        },
+        {
+          "name": "Natureza de Deus",
+          "description": "Atributos divinos (onipotência, onisciência, bondade)",
+          "order_index": 5
+        },
+        {
+          "name": "Doutrina da Trindade",
+          "description": "Um Deus em três pessoas - coerência lógica",
+          "order_index": 6
+        },
+        {
+          "name": "Encarnação",
+          "description": "União das naturezas divina e humana em Cristo",
+          "order_index": 7
+        },
+        {
+          "name": "Imortalidade da Alma",
+          "description": "Existência após a morte e ressurreição",
+          "order_index": 8
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Religiões Comparadas",
+      "description": "Diálogo inter-religioso e exclusividade de Cristo",
+      "order_index": 5,
+      "subcategories": [
+        {
+          "name": "Islamismo",
+          "description": "Diferenças fundamentais entre cristianismo e islã",
+          "order_index": 1
+        },
+        {
+          "name": "Judaísmo",
+          "description": "Messianidade de Jesus e continuidade/descontinuidade",
+          "order_index": 2
+        },
+        {
+          "name": "Hinduísmo",
+          "description": "Monoteísmo vs. politeísmo, reencarnação vs. ressurreição",
+          "order_index": 3
+        },
+        {
+          "name": "Budismo",
+          "description": "Nirvana vs. salvação, negação do eu vs. identidade pessoal",
+          "order_index": 4
+        },
+        {
+          "name": "Mormonismo",
+          "description": "Desvios doutrinários da Igreja SUD",
+          "order_index": 5
+        },
+        {
+          "name": "Testemunhas de Jeová",
+          "description": "Negação da Trindade e divindade de Cristo",
+          "order_index": 6
+        },
+        {
+          "name": "Espiritismo",
+          "description": "Comunicação com mortos e reencarnação",
+          "order_index": 7
+        },
+        {
+          "name": "Nova Era",
+          "description": "Sincretismo religioso e panteísmo",
+          "order_index": 8
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Ética e Moralidade",
+      "description": "Fundamentos da ética cristã e questões morais contemporâneas",
+      "order_index": 6,
+      "subcategories": [
+        {
+          "name": "Aborto",
+          "description": "Santidade da vida desde a concepção",
+          "order_index": 1
+        },
+        {
+          "name": "Eutanásia",
+          "description": "Dignidade da vida até a morte natural",
+          "order_index": 2
+        },
+        {
+          "name": "Pena de Morte",
+          "description": "Justiça retributiva vs. misericórdia",
+          "order_index": 3
+        },
+        {
+          "name": "Guerra Justa",
+          "description": "Condições éticas para conflito armado",
+          "order_index": 4
+        },
+        {
+          "name": "Sexualidade",
+          "description": "Ética sexual cristã e castidade",
+          "order_index": 5
+        },
+        {
+          "name": "Casamento e Divórcio",
+          "description": "Indissolubilidade do matrimônio",
+          "order_index": 6
+        },
+        {
+          "name": "Justiça Social",
+          "description": "Responsabilidade cristã pelos pobres e oprimidos",
+          "order_index": 7
+        },
+        {
+          "name": "Identidade de Gênero",
+          "description": "Antropologia bíblica e sexualidade humana",
+          "order_index": 8
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Crítica Bíblica",
+      "description": "Defesa da confiabilidade e autoridade das Escrituras",
+      "order_index": 7,
+      "subcategories": [
+        {
+          "name": "Contradições Aparentes",
+          "description": "Harmonização de passagens aparentemente conflitantes",
+          "order_index": 1
+        },
+        {
+          "name": "Confiabilidade dos Manuscritos",
+          "description": "Transmissão textual e preservação das Escrituras",
+          "order_index": 2
+        },
+        {
+          "name": "Autoria dos Livros",
+          "description": "Autoria tradicional vs. crítica histórica",
+          "order_index": 3
+        },
+        {
+          "name": "Datação dos Textos",
+          "description": "Quando os livros bíblicos foram escritos",
+          "order_index": 4
+        },
+        {
+          "name": "Canonicidade",
+          "description": "Formação do cânon bíblico",
+          "order_index": 5
+        },
+        {
+          "name": "Inspiração",
+          "description": "Natureza da inspiração divina das Escrituras",
+          "order_index": 6
+        },
+        {
+          "name": "Inerrância",
+          "description": "Ausência de erros nas Escrituras originais",
+          "order_index": 7
+        },
+        {
+          "name": "Arqueologia Bíblica",
+          "description": "Confirmações arqueológicas da narrativa bíblica",
+          "order_index": 8
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "História da Igreja",
+      "description": "Defesa da Igreja diante de acusações históricas",
+      "order_index": 8,
+      "subcategories": [
+        {
+          "name": "Inquisição",
+          "description": "Contexto histórico e avaliação crítica",
+          "order_index": 1
+        },
+        {
+          "name": "Cruzadas",
+          "description": "Motivações e consequências das guerras santas",
+          "order_index": 2
+        },
+        {
+          "name": "Reforma Protestante",
+          "description": "Legitimidade da ruptura com Roma",
+          "order_index": 3
+        },
+        {
+          "name": "Concílios Ecumênicos",
+          "description": "Autoridade e infalibilidade dos concílios",
+          "order_index": 4
+        },
+        {
+          "name": "Papado",
+          "description": "Primazia de Pedro e sucessão apostólica",
+          "order_index": 5
+        },
+        {
+          "name": "Cisma do Oriente",
+          "description": "Separação entre Ocidente e Oriente",
+          "order_index": 6
+        },
+        {
+          "name": "Perseguições",
+          "description": "Martírio cristão através da história",
+          "order_index": 7
+        },
+        {
+          "name": "Escravidão e Cristianismo",
+          "description": "Papel da Igreja na abolição e perpetuação",
+          "order_index": 8
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Questões Difíceis",
+      "description": "Perguntas desafiadoras frequentemente levantadas por céticos",
+      "order_index": 9,
+      "subcategories": [
+        {
+          "name": "Genocídio Cananeu",
+          "description": "Mandamento divino de destruir nações",
+          "order_index": 1
+        },
+        {
+          "name": "Inferno Eterno",
+          "description": "Justiça de punição eterna",
+          "order_index": 2
+        },
+        {
+          "name": "Sofrimento de Inocentes",
+          "description": "Por que crianças sofrem?",
+          "order_index": 3
+        },
+        {
+          "name": "Exclusividade de Cristo",
+          "description": "Destino dos que nunca ouviram o evangelho",
+          "order_index": 4
+        },
+        {
+          "name": "Violência no Antigo Testamento",
+          "description": "Deus do AT vs. Deus do NT",
+          "order_index": 5
+        },
+        {
+          "name": "Leis Cerimoniais",
+          "description": "Aplicabilidade das leis do AT hoje",
+          "order_index": 6
+        },
+        {
+          "name": "Ressurreição de Jesus",
+          "description": "Evidências históricas da ressurreição",
+          "order_index": 7
+        },
+        {
+          "name": "Milagres Bíblicos",
+          "description": "Credibilidade dos relatos miraculosos",
+          "order_index": 8
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Apologética Prática",
+      "description": "Métodos e estratégias para defesa da fé no dia a dia",
+      "order_index": 10,
+      "subcategories": [
+        {
+          "name": "Evangelismo Apologético",
+          "description": "Integração de apologética na evangelização",
+          "order_index": 1
+        },
+        {
+          "name": "Diálogo Inter-religioso",
+          "description": "Como conversar respeitosamente com outras religiões",
+          "order_index": 2
+        },
+        {
+          "name": "Defesa da Fé",
+          "description": "Técnicas de argumentação e persuasão",
+          "order_index": 3
+        },
+        {
+          "name": "Testemunho Pessoal",
+          "description": "Poder da experiência pessoal com Cristo",
+          "order_index": 4
+        },
+        {
+          "name": "Lógica e Argumentação",
+          "description": "Fundamentos de raciocínio lógico",
+          "order_index": 5
+        },
+        {
+          "name": "Recursos Apologéticos",
+          "description": "Livros, sites e ferramentas úteis",
+          "order_index": 6
+        },
+        {
+          "name": "Formação Apologética",
+          "description": "Como se tornar um apologista",
+          "order_index": 7
+        },
+        {
+          "name": "Apologética na Era Digital",
+          "description": "Defesa da fé em redes sociais e internet",
+          "order_index": 8
+        }
+      ]
+    }
+  ]
+}

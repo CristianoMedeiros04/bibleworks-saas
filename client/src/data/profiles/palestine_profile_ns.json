@@ -1,0 +1,309 @@
+{
+  "section_id": "palestine_profile_ns",
+  "title": "Seção Sul–Norte",
+  "start": {
+    "name": "Sul",
+    "lat": 31.2518,
+    "lon": 34.7913
+  },
+  "end": {
+    "name": "Norte",
+    "lat": 33.4167,
+    "lon": 35.8567
+  },
+  "total_distance_km": 280,
+  "min_elevation_m": -750,
+  "max_elevation_m": 2500,
+  "samples": [
+    {"d_km": 0, "elev_m": 150},
+    {"d_km": 10, "elev_m": 220},
+    {"d_km": 18, "elev_m": 280},
+    {"d_km": 25, "elev_m": 300},
+    {"d_km": 32, "elev_m": 450},
+    {"d_km": 38, "elev_m": 650},
+    {"d_km": 44, "elev_m": 820},
+    {"d_km": 50, "elev_m": 930},
+    {"d_km": 56, "elev_m": 880},
+    {"d_km": 62, "elev_m": 820},
+    {"d_km": 65, "elev_m": 780},
+    {"d_km": 70, "elev_m": 760},
+    {"d_km": 76, "elev_m": 650},
+    {"d_km": 82, "elev_m": 400},
+    {"d_km": 86, "elev_m": 100},
+    {"d_km": 90, "elev_m": -250},
+    {"d_km": 95, "elev_m": -100},
+    {"d_km": 100, "elev_m": 150},
+    {"d_km": 106, "elev_m": 400},
+    {"d_km": 112, "elev_m": 680},
+    {"d_km": 120, "elev_m": 880},
+    {"d_km": 128, "elev_m": 750},
+    {"d_km": 135, "elev_m": 550},
+    {"d_km": 142, "elev_m": 350},
+    {"d_km": 150, "elev_m": 200},
+    {"d_km": 158, "elev_m": 300},
+    {"d_km": 165, "elev_m": 450},
+    {"d_km": 170, "elev_m": 575},
+    {"d_km": 176, "elev_m": 480},
+    {"d_km": 182, "elev_m": 320},
+    {"d_km": 188, "elev_m": 200},
+    {"d_km": 195, "elev_m": 150},
+    {"d_km": 202, "elev_m": 120},
+    {"d_km": 210, "elev_m": 100},
+    {"d_km": 218, "elev_m": 90},
+    {"d_km": 225, "elev_m": 120},
+    {"d_km": 232, "elev_m": 180},
+    {"d_km": 235, "elev_m": 200},
+    {"d_km": 240, "elev_m": 400},
+    {"d_km": 245, "elev_m": 1000},
+    {"d_km": 250, "elev_m": 2300},
+    {"d_km": 256, "elev_m": 2450},
+    {"d_km": 262, "elev_m": 2300},
+    {"d_km": 268, "elev_m": 2100},
+    {"d_km": 274, "elev_m": 1900},
+    {"d_km": 280, "elev_m": 1700}
+  ],
+  "water_samples": [
+    {"d_km": 0, "elev_m": 0},
+    {"d_km": 30, "elev_m": 0},
+    {"d_km": 40, "elev_m": -100},
+    {"d_km": 50, "elev_m": -300},
+    {"d_km": 55, "elev_m": -420},
+    {"d_km": 60, "elev_m": -420},
+    {"d_km": 70, "elev_m": -400},
+    {"d_km": 80, "elev_m": -350},
+    {"d_km": 90, "elev_m": -300},
+    {"d_km": 100, "elev_m": -280},
+    {"d_km": 110, "elev_m": -260},
+    {"d_km": 120, "elev_m": -250},
+    {"d_km": 130, "elev_m": -240},
+    {"d_km": 140, "elev_m": -230},
+    {"d_km": 150, "elev_m": -220},
+    {"d_km": 160, "elev_m": -215},
+    {"d_km": 170, "elev_m": -212},
+    {"d_km": 180, "elev_m": -210},
+    {"d_km": 185, "elev_m": -210},
+    {"d_km": 195, "elev_m": -200},
+    {"d_km": 205, "elev_m": -150},
+    {"d_km": 215, "elev_m": -50},
+    {"d_km": 220, "elev_m": 70},
+    {"d_km": 230, "elev_m": 100},
+    {"d_km": 240, "elev_m": 150},
+    {"d_km": 250, "elev_m": 200},
+    {"d_km": 260, "elev_m": 250},
+    {"d_km": 270, "elev_m": 300},
+    {"d_km": 280, "elev_m": 350}
+  ],
+  "features": [
+    {
+      "id": "berseba",
+      "type": "city",
+      "name": "Berseba",
+      "d_km": 25,
+      "elev_m": 300,
+      "info": {
+        "summary": "Cidade no sul de Israel. Abraão e Isaque cavaram poços aqui. Marca o limite sul de Israel.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "Gênesis", "chapter": 21, "verses": "31-33"},
+        {"book": "Gênesis", "chapter": 26, "verses": "23-33"},
+        {"book": "1 Samuel", "chapter": 3, "verses": "20"},
+        {"book": "Amós", "chapter": 5, "verses": "5"}
+      ]
+    },
+    {
+      "id": "hebrom",
+      "type": "city",
+      "name": "Hebrom",
+      "d_km": 50,
+      "elev_m": 930,
+      "info": {
+        "summary": "Uma das cidades mais antigas do mundo. Abraão viveu aqui. Davi foi ungido rei aqui.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "Gênesis", "chapter": 13, "verses": "18"},
+        {"book": "Gênesis", "chapter": 23, "verses": "2"},
+        {"book": "2 Samuel", "chapter": 2, "verses": "1-4"},
+        {"book": "2 Samuel", "chapter": 5, "verses": "1-5"}
+      ]
+    },
+    {
+      "id": "mar_morto_ns",
+      "type": "sea",
+      "name": "Mar Morto",
+      "d_km": 55,
+      "elev_m": -420,
+      "info": {
+        "summary": "O ponto mais baixo da Terra (-430m). Também chamado Mar Salgado.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "Gênesis", "chapter": 14, "verses": "3"},
+        {"book": "Ezequiel", "chapter": 47, "verses": "8-10"}
+      ]
+    },
+    {
+      "id": "belem",
+      "type": "city",
+      "name": "Belém",
+      "d_km": 65,
+      "elev_m": 780,
+      "info": {
+        "summary": "Cidade natal de Davi e local de nascimento de Jesus. Também conhecida como Efrata.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "Rute", "chapter": 1, "verses": "1-2"},
+        {"book": "1 Samuel", "chapter": 16, "verses": "1-13"},
+        {"book": "Miquéias", "chapter": 5, "verses": "2"},
+        {"book": "Mateus", "chapter": 2, "verses": "1-6"},
+        {"book": "Lucas", "chapter": 2, "verses": "4-7"}
+      ]
+    },
+    {
+      "id": "jerusalem",
+      "type": "city",
+      "name": "Jerusalém",
+      "d_km": 70,
+      "elev_m": 760,
+      "info": {
+        "summary": "Cidade santa, capital do reino de Davi e local do Templo. Centro da fé judaica e cristã.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "2 Samuel", "chapter": 5, "verses": "6-10"},
+        {"book": "1 Reis", "chapter": 6, "verses": "1-38"},
+        {"book": "Salmos", "chapter": 122, "verses": "1-9"},
+        {"book": "Mateus", "chapter": 21, "verses": "1-11"}
+      ]
+    },
+    {
+      "id": "jerico",
+      "type": "city",
+      "name": "Jericó",
+      "d_km": 90,
+      "elev_m": -250,
+      "info": {
+        "summary": "Uma das cidades mais antigas do mundo. Primeira cidade conquistada por Josué em Canaã.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "Josué", "chapter": 6, "verses": "1-27"},
+        {"book": "Lucas", "chapter": 19, "verses": "1-10"},
+        {"book": "Marcos", "chapter": 10, "verses": "46-52"}
+      ]
+    },
+    {
+      "id": "monte_gerizim",
+      "type": "mountain",
+      "name": "Monte Gerizim",
+      "d_km": 120,
+      "elev_m": 880,
+      "info": {
+        "summary": "Monte das bênçãos. Local sagrado para os samaritanos. Jesus encontrou a mulher samaritana próximo daqui.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "Deuteronômio", "chapter": 11, "verses": "29"},
+        {"book": "Deuteronômio", "chapter": 27, "verses": "12"},
+        {"book": "Josué", "chapter": 8, "verses": "33"},
+        {"book": "João", "chapter": 4, "verses": "20"}
+      ]
+    },
+    {
+      "id": "rio_jordao",
+      "type": "river",
+      "name": "Rio Jordão",
+      "d_km": 120,
+      "elev_m": -250,
+      "info": {
+        "summary": "Principal rio de Israel. Israel atravessou para entrar em Canaã. Jesus foi batizado aqui.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "Josué", "chapter": 3, "verses": "14-17"},
+        {"book": "2 Reis", "chapter": 5, "verses": "10-14"},
+        {"book": "Mateus", "chapter": 3, "verses": "13-17"}
+      ]
+    },
+    {
+      "id": "monte_tabor",
+      "type": "mountain",
+      "name": "Monte Tabor",
+      "d_km": 170,
+      "elev_m": 575,
+      "info": {
+        "summary": "Monte na Galileia. Tradicionalmente associado à Transfiguração de Jesus. Local de batalhas.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "Juízes", "chapter": 4, "verses": "6-14"},
+        {"book": "Salmos", "chapter": 89, "verses": "12"},
+        {"book": "Mateus", "chapter": 17, "verses": "1-9"}
+      ]
+    },
+    {
+      "id": "lago_genesare",
+      "type": "lake",
+      "name": "Lago de Genesaré",
+      "d_km": 185,
+      "elev_m": -210,
+      "info": {
+        "summary": "Também conhecido como Mar da Galileia. Jesus realizou muitos milagres aqui e chamou seus discípulos.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "Mateus", "chapter": 4, "verses": "18-22"},
+        {"book": "Mateus", "chapter": 14, "verses": "22-33"},
+        {"book": "Lucas", "chapter": 5, "verses": "1-11"},
+        {"book": "João", "chapter": 21, "verses": "1-14"}
+      ]
+    },
+    {
+      "id": "lago_hulda",
+      "type": "lake",
+      "name": "Lago Hulda",
+      "d_km": 220,
+      "elev_m": 70,
+      "info": {
+        "summary": "Lago pantanoso no norte de Israel. Região fértil mencionada em textos antigos.",
+        "sources": ["Enciclopédia Bíblica"]
+      },
+      "references": []
+    },
+    {
+      "id": "da",
+      "type": "city",
+      "name": "Dã",
+      "d_km": 235,
+      "elev_m": 200,
+      "info": {
+        "summary": "Cidade no extremo norte de Israel. Marca o limite norte do território. Jeroboão colocou um bezerro de ouro aqui.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "Juízes", "chapter": 18, "verses": "27-31"},
+        {"book": "1 Reis", "chapter": 12, "verses": "29-30"},
+        {"book": "2 Samuel", "chapter": 24, "verses": "6"}
+      ]
+    },
+    {
+      "id": "monte_hermom",
+      "type": "mountain",
+      "name": "Monte Hermom",
+      "d_km": 250,
+      "elev_m": 2300,
+      "info": {
+        "summary": "O monte mais alto da região (2814m). Possível local da Transfiguração. Fonte do Rio Jordão.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "Salmos", "chapter": 133, "verses": "3"},
+        {"book": "Salmos", "chapter": 89, "verses": "12"},
+        {"book": "Deuteronômio", "chapter": 3, "verses": "8-9"},
+        {"book": "1 Crônicas", "chapter": 5, "verses": "23"}
+      ]
+    }
+  ]
+}

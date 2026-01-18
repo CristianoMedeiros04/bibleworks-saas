@@ -1,0 +1,12 @@
+-- BibleWorks SaaS Database Schema Export
+-- Generated: 2024-12-29
+-- 
+-- Este arquivo contém o schema do banco de dados.
+-- Para restaurar, execute este script em um banco MySQL/TiDB.
+--
+-- NOTA: Os dados do banco de dados são gerenciados pelo Manus e 
+-- estão disponíveis através da interface de administração.
+-- O schema é definido em drizzle/schema.ts
+
+-- Veja o arquivo drizzle/schema.ts para a definição completa do schema
+-- Use 'pnpm db:push' para aplicar o schema ao banco de dados

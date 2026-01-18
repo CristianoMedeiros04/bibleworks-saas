@@ -1,0 +1,150 @@
+{
+  "livro": "Gênesis",
+  "genealogias": [
+    {
+      "id": "gn_11_10-32",
+      "titulo": "De Sem a Terá e Abraão",
+      "referencia": "Gn 11:10-32",
+      "tipo": "linear",
+      "arvore": {
+        "nome": "Sem",
+        "sexo": "M",
+        "idade_ao_gerar": 100,
+        "anos_apos_gerar": 500,
+        "nota": "Gerou Arfaxade dois anos depois do dilúvio",
+        "filhos": [
+          {
+            "nome": "Arfaxade",
+            "sexo": "M",
+            "idade_ao_gerar": 35,
+            "anos_apos_gerar": 403,
+            "filhos": [
+              {
+                "nome": "Salá",
+                "sexo": "M",
+                "idade_ao_gerar": 30,
+                "anos_apos_gerar": 403,
+                "filhos": [
+                  {
+                    "nome": "Éber",
+                    "sexo": "M",
+                    "idade_ao_gerar": 34,
+                    "anos_apos_gerar": 430,
+                    "filhos": [
+                      {
+                        "nome": "Pelegue",
+                        "sexo": "M",
+                        "idade_ao_gerar": 30,
+                        "anos_apos_gerar": 209,
+                        "filhos": [
+                          {
+                            "nome": "Reú",
+                            "sexo": "M",
+                            "idade_ao_gerar": 32,
+                            "anos_apos_gerar": 207,
+                            "filhos": [
+                              {
+                                "nome": "Serugue",
+                                "sexo": "M",
+                                "idade_ao_gerar": 30,
+                                "anos_apos_gerar": 200,
+                                "filhos": [
+                                  {
+                                    "nome": "Naor",
+                                    "sexo": "M",
+                                    "idade_ao_gerar": 29,
+                                    "anos_apos_gerar": 119,
+                                    "filhos": [
+                                      {
+                                        "nome": "Terá",
+                                        "sexo": "M",
+                                        "idade_ao_gerar": 70,
+                                        "idade_total": 205,
+                                        "nota": "Morreu em Harã",
+                                        "filhos": [
+                                          {
+                                            "nome": "Abrão/Abraão",
+                                            "sexo": "M",
+                                            "esposa": "Sarai/Sara",
+                                            "nota": "Chamado por Deus para sair de Ur dos Caldeus"
+                                          },
+                                          {
+                                            "nome": "Naor",
+                                            "sexo": "M",
+                                            "esposa": "Milca"
+                                          },
+                                          {
+                                            "nome": "Harã",
+                                            "sexo": "M",
+                                            "nota": "Morreu em Ur dos Caldeus antes de seu pai",
+                                            "filhos": [
+                                              {"nome": "Ló", "sexo": "M"},
+                                              {"nome": "Milca", "sexo": "F"},
+                                              {"nome": "Iscá", "sexo": "F"}
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gn_22_20-24",
+      "titulo": "Descendentes de Naor",
+      "referencia": "Gn 22:20-24",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Naor",
+        "sexo": "M",
+        "nota": "Irmão de Abraão",
+        "esposa": "Milca",
+        "concubina": "Reumá",
+        "filhos": [
+          {"nome": "Uz", "sexo": "M", "mae": "Milca"},
+          {"nome": "Buz", "sexo": "M", "mae": "Milca"},
+          {
+            "nome": "Quemuel",
+            "sexo": "M",
+            "mae": "Milca",
+            "nota": "Pai de Arã",
+            "filhos": [
+              {"nome": "Arã", "sexo": "M"}
+            ]
+          },
+          {"nome": "Quesede", "sexo": "M", "mae": "Milca"},
+          {"nome": "Hazo", "sexo": "M", "mae": "Milca"},
+          {"nome": "Pildas", "sexo": "M", "mae": "Milca"},
+          {"nome": "Jidlafe", "sexo": "M", "mae": "Milca"},
+          {
+            "nome": "Betuel",
+            "sexo": "M",
+            "mae": "Milca",
+            "nota": "Pai de Rebeca",
+            "filhos": [
+              {"nome": "Rebeca", "sexo": "F", "nota": "Esposa de Isaque"},
+              {"nome": "Labão", "sexo": "M"}
+            ]
+          },
+          {"nome": "Teba", "sexo": "M", "mae": "Reumá (concubina)"},
+          {"nome": "Gaã", "sexo": "M", "mae": "Reumá (concubina)"},
+          {"nome": "Taás", "sexo": "M", "mae": "Reumá (concubina)"},
+          {"nome": "Maaca", "sexo": "M", "mae": "Reumá (concubina)"}
+        ]
+      }
+    }
+  ]
+}

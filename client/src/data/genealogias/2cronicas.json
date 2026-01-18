@@ -1,0 +1,46 @@
+{
+  "livro": "2 Crônicas",
+  "genealogias": [
+    {
+      "id": "2cr_11_18-23",
+      "titulo": "Descendentes de Roboão",
+      "referencia": "2Cr 11:18-23",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Roboão",
+        "sexo": "M",
+        "pai": "Salomão",
+        "esposas": [
+          {
+            "nome": "Maalate",
+            "pai": "Jerimote, filho de Davi",
+            "mae": "Abiail, filha de Eliabe, filho de Jessé"
+          },
+          {
+            "nome": "Maaca",
+            "pai": "Absalão",
+            "nota": "Esposa favorita"
+          }
+        ],
+        "filhos_maalate": [
+          {"nome": "Jeús", "sexo": "M"},
+          {"nome": "Samarias", "sexo": "M"},
+          {"nome": "Zaã", "sexo": "M"}
+        ],
+        "filhos_maaca": [
+          {"nome": "Abias", "sexo": "M", "nota": "Sucessor de Roboão como rei"},
+          {"nome": "Atai", "sexo": "M"},
+          {"nome": "Ziza", "sexo": "M"},
+          {"nome": "Selomite", "sexo": "M"}
+        ]
+      },
+      "estatisticas": {
+        "total_esposas": 18,
+        "total_concubinas": 60,
+        "total_filhos": 28,
+        "total_filhas": 60
+      },
+      "nota": "Roboão amou Maaca mais que todas as suas mulheres e concubinas, e constituiu Abias como chefe e príncipe entre seus irmãos para fazê-lo rei"
+    }
+  ]
+}

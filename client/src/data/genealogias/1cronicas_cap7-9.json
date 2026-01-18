@@ -1,0 +1,726 @@
+{
+  "livro": "1 Crônicas",
+  "capitulos": "7-9",
+  "genealogias": [
+    {
+      "id": "1cr_7_1-5",
+      "titulo": "Filhos de Issacar",
+      "referencia": "1Cr 7:1-5",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Issacar",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Tola",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Uzi", "sexo": "M"},
+              {"nome": "Refaías", "sexo": "M"},
+              {"nome": "Jeriel", "sexo": "M"},
+              {"nome": "Jamai", "sexo": "M"},
+              {"nome": "Ibsão", "sexo": "M"},
+              {"nome": "Samuel", "sexo": "M"}
+            ],
+            "nota": "Chefes das casas paternas, 22.600 homens valentes nos dias de Davi"
+          },
+          {
+            "nome": "Puá",
+            "sexo": "M"
+          },
+          {
+            "nome": "Jasube",
+            "sexo": "M"
+          },
+          {
+            "nome": "Sinrom",
+            "sexo": "M"
+          }
+        ]
+      },
+      "descendentes_uzi": {
+        "nome": "Uzi",
+        "filhos": [
+          {"nome": "Izraías", "sexo": "M", "filhos": [
+            {"nome": "Micael", "sexo": "M"},
+            {"nome": "Obadias", "sexo": "M"},
+            {"nome": "Joel", "sexo": "M"},
+            {"nome": "Issias", "sexo": "M"}
+          ]}
+        ]
+      },
+      "total_guerreiros": 87000
+    },
+    {
+      "id": "1cr_7_6-12",
+      "titulo": "Filhos de Benjamim",
+      "referencia": "1Cr 7:6-12",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Benjamim",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Belá",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Ezbom", "sexo": "M"},
+              {"nome": "Uzi", "sexo": "M"},
+              {"nome": "Uziel", "sexo": "M"},
+              {"nome": "Jerimote", "sexo": "M"},
+              {"nome": "Iri", "sexo": "M"}
+            ],
+            "total": 22034
+          },
+          {
+            "nome": "Bequer",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Zemira", "sexo": "M"},
+              {"nome": "Joás", "sexo": "M"},
+              {"nome": "Eliezer", "sexo": "M"},
+              {"nome": "Elioenai", "sexo": "M"},
+              {"nome": "Onri", "sexo": "M"},
+              {"nome": "Jeremote", "sexo": "M"},
+              {"nome": "Abias", "sexo": "M"},
+              {"nome": "Anatote", "sexo": "M"},
+              {"nome": "Alemete", "sexo": "M"}
+            ],
+            "total": 20200
+          },
+          {
+            "nome": "Jediael",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Bilã", "sexo": "M", "filhos": [
+                {"nome": "Jeús", "sexo": "M"},
+                {"nome": "Benjamim", "sexo": "M"},
+                {"nome": "Eúde", "sexo": "M"},
+                {"nome": "Quenaana", "sexo": "M"},
+                {"nome": "Zetã", "sexo": "M"},
+                {"nome": "Társis", "sexo": "M"},
+                {"nome": "Aisaar", "sexo": "M"}
+              ]}
+            ],
+            "total": 17200
+          }
+        ]
+      },
+      "supim_hupim": {
+        "nota": "Supim e Hupim eram filhos de Ir; Husim era filho de Aer"
+      }
+    },
+    {
+      "id": "1cr_7_13",
+      "titulo": "Filhos de Naftali",
+      "referencia": "1Cr 7:13",
+      "tipo": "lista",
+      "arvore": {
+        "nome": "Naftali",
+        "sexo": "M",
+        "filhos": [
+          {"nome": "Jaziel", "sexo": "M"},
+          {"nome": "Guni", "sexo": "M"},
+          {"nome": "Jezer", "sexo": "M"},
+          {"nome": "Salum", "sexo": "M"}
+        ],
+        "nota": "Filhos de Bila"
+      }
+    },
+    {
+      "id": "1cr_7_14-19",
+      "titulo": "Filhos de Manassés",
+      "referencia": "1Cr 7:14-19",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Manassés",
+        "sexo": "M",
+        "concubina": "Araméia",
+        "filhos": [
+          {
+            "nome": "Asriel",
+            "sexo": "M"
+          },
+          {
+            "nome": "Maquir",
+            "sexo": "M",
+            "mae": "Concubina araméia",
+            "nota": "Pai de Gileade",
+            "esposa": "Maaca",
+            "filhos": [
+              {"nome": "Gileade", "sexo": "M"}
+            ]
+          }
+        ]
+      },
+      "irma_maquir": {
+        "nome": "Maaca",
+        "filhos": [
+          {"nome": "Perez", "sexo": "M"},
+          {"nome": "Seres", "sexo": "M"}
+        ]
+      },
+      "zelofeade": {
+        "nome": "Zelofeade",
+        "pai": "Héfer",
+        "avo": "Gileade",
+        "nota": "Teve apenas filhas: Maalá, Noa, Hogla, Milca e Tirza"
+      },
+      "semida": {
+        "nome": "Semida",
+        "filhos": [
+          {"nome": "Aiã", "sexo": "M"},
+          {"nome": "Siquém", "sexo": "M"},
+          {"nome": "Liqui", "sexo": "M"},
+          {"nome": "Anião", "sexo": "M"}
+        ]
+      }
+    },
+    {
+      "id": "1cr_7_20-29",
+      "titulo": "Filhos de Efraim",
+      "referencia": "1Cr 7:20-29",
+      "tipo": "linear",
+      "arvore": {
+        "nome": "Efraim",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Sutela",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Berede",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Taate",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Elada",
+                        "sexo": "M",
+                        "filhos": [
+                          {
+                            "nome": "Taate",
+                            "sexo": "M",
+                            "filhos": [
+                              {"nome": "Zabade", "sexo": "M", "filhos": [
+                                {"nome": "Sutela", "sexo": "M"}
+                              ]}
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {"nome": "Ezer", "sexo": "M", "nota": "Morto pelos homens de Gate"},
+          {"nome": "Eleade", "sexo": "M", "nota": "Morto pelos homens de Gate"}
+        ]
+      },
+      "linhagem_josue": {
+        "nome": "Efraim",
+        "nota": "Após luto, teve outro filho",
+        "filhos": [
+          {
+            "nome": "Berias",
+            "sexo": "M",
+            "nota": "Porque houve mal em sua casa",
+            "filhos": [
+              {
+                "nome": "Sera",
+                "sexo": "F",
+                "nota": "Edificou Bete-Horom"
+              }
+            ]
+          },
+          {
+            "nome": "Refa",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Resefe",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Tela",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Taã",
+                        "sexo": "M",
+                        "filhos": [
+                          {
+                            "nome": "Ladã",
+                            "sexo": "M",
+                            "filhos": [
+                              {
+                                "nome": "Amiúde",
+                                "sexo": "M",
+                                "filhos": [
+                                  {
+                                    "nome": "Elisama",
+                                    "sexo": "M",
+                                    "filhos": [
+                                      {
+                                        "nome": "Num",
+                                        "sexo": "M",
+                                        "filhos": [
+                                          {
+                                            "nome": "Josué",
+                                            "sexo": "M",
+                                            "nota": "Sucessor de Moisés"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "territorio": ["Betel", "Naarã", "Gezer", "Siquém", "Gaza"]
+    },
+    {
+      "id": "1cr_7_30-40",
+      "titulo": "Filhos de Aser",
+      "referencia": "1Cr 7:30-40",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Aser",
+        "sexo": "M",
+        "filhos": [
+          {"nome": "Imna", "sexo": "M"},
+          {"nome": "Isvá", "sexo": "M"},
+          {"nome": "Isvi", "sexo": "M"},
+          {
+            "nome": "Berias",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Héber",
+                "sexo": "M",
+                "filhos": [
+                  {"nome": "Jaflete", "sexo": "M", "filhos": [
+                    {"nome": "Pasaque", "sexo": "M"},
+                    {"nome": "Bimaal", "sexo": "M"},
+                    {"nome": "Asvate", "sexo": "M"}
+                  ]},
+                  {"nome": "Somer", "sexo": "M", "filhos": [
+                    {"nome": "Aí", "sexo": "M"},
+                    {"nome": "Roga", "sexo": "M"},
+                    {"nome": "Jeubá", "sexo": "M"},
+                    {"nome": "Arã", "sexo": "M"}
+                  ]},
+                  {"nome": "Hotão", "sexo": "M"},
+                  {"nome": "Suá", "sexo": "F", "nota": "Irmã deles"}
+                ]
+              },
+              {
+                "nome": "Malquiel",
+                "sexo": "M",
+                "nota": "Pai de Birzavite"
+              }
+            ]
+          },
+          {"nome": "Sera", "sexo": "F", "nota": "Irmã deles"}
+        ]
+      },
+      "descendentes_helem": {
+        "nome": "Helém",
+        "nota": "Irmão de Somer",
+        "filhos": [
+          {"nome": "Zofá", "sexo": "M"},
+          {"nome": "Imna", "sexo": "M"},
+          {"nome": "Seles", "sexo": "M"},
+          {"nome": "Amal", "sexo": "M"}
+        ]
+      },
+      "descendentes_zofa": {
+        "nome": "Zofá",
+        "filhos": [
+          {"nome": "Suá", "sexo": "M"},
+          {"nome": "Harnefer", "sexo": "M"},
+          {"nome": "Sual", "sexo": "M"},
+          {"nome": "Beri", "sexo": "M"},
+          {"nome": "Inra", "sexo": "M"},
+          {"nome": "Bezer", "sexo": "M"},
+          {"nome": "Hode", "sexo": "M"},
+          {"nome": "Samá", "sexo": "M"},
+          {"nome": "Silsa", "sexo": "M"},
+          {"nome": "Itrã", "sexo": "M"},
+          {"nome": "Beera", "sexo": "M"}
+        ]
+      },
+      "total_guerreiros": 26000
+    },
+    {
+      "id": "1cr_8_1-32",
+      "titulo": "Filhos e chefes de Benjamim",
+      "referencia": "1Cr 8:1-32",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Benjamim",
+        "sexo": "M",
+        "filhos": [
+          {"nome": "Belá", "sexo": "M", "ordem": 1, "nota": "Primogênito"},
+          {"nome": "Asbel", "sexo": "M", "ordem": 2},
+          {"nome": "Aará", "sexo": "M", "ordem": 3},
+          {"nome": "Noá", "sexo": "M", "ordem": 4},
+          {"nome": "Rafa", "sexo": "M", "ordem": 5}
+        ]
+      },
+      "filhos_bela": [
+        {"nome": "Adar", "sexo": "M"},
+        {"nome": "Gera", "sexo": "M"},
+        {"nome": "Abiúde", "sexo": "M"},
+        {"nome": "Abisua", "sexo": "M"},
+        {"nome": "Naamã", "sexo": "M"},
+        {"nome": "Aoá", "sexo": "M"},
+        {"nome": "Gera", "sexo": "M"},
+        {"nome": "Sefufã", "sexo": "M"},
+        {"nome": "Hurão", "sexo": "M"}
+      ],
+      "filhos_eude": {
+        "nome": "Eúde",
+        "nota": "Chefes das casas paternas em Geba, deportados para Manaate",
+        "filhos": [
+          {"nome": "Naamã", "sexo": "M"},
+          {"nome": "Aías", "sexo": "M"},
+          {"nome": "Gera", "sexo": "M", "nota": "Pai de Uzá e Aiúde"}
+        ]
+      },
+      "saaraim": {
+        "nome": "Saaraim",
+        "esposas": ["Husim", "Baara"],
+        "filhos_hodés": [
+          {"nome": "Jobabe", "sexo": "M"},
+          {"nome": "Zíbia", "sexo": "M"},
+          {"nome": "Mesa", "sexo": "M"},
+          {"nome": "Malcã", "sexo": "M"},
+          {"nome": "Jeuz", "sexo": "M"},
+          {"nome": "Saquias", "sexo": "M"},
+          {"nome": "Mirma", "sexo": "M"}
+        ],
+        "filhos_husim": [
+          {"nome": "Abitube", "sexo": "M"},
+          {"nome": "Elpaal", "sexo": "M"}
+        ]
+      },
+      "elpaal": {
+        "nome": "Elpaal",
+        "filhos": [
+          {"nome": "Éber", "sexo": "M"},
+          {"nome": "Misã", "sexo": "M"},
+          {"nome": "Semede", "sexo": "M", "nota": "Edificou Ono e Lode"},
+          {"nome": "Berias", "sexo": "M"},
+          {"nome": "Sema", "sexo": "M"}
+        ]
+      },
+      "chefes_aijalom": ["Berias", "Sema"],
+      "simei": {
+        "nome": "Simei",
+        "filhos": [
+          {"nome": "Ispã", "sexo": "M"},
+          {"nome": "Éber", "sexo": "M"},
+          {"nome": "Eliel", "sexo": "M"},
+          {"nome": "Abdom", "sexo": "M"},
+          {"nome": "Zicri", "sexo": "M"},
+          {"nome": "Hanã", "sexo": "M"},
+          {"nome": "Hananias", "sexo": "M"},
+          {"nome": "Elão", "sexo": "M"},
+          {"nome": "Antotias", "sexo": "M"},
+          {"nome": "Ifdéias", "sexo": "M"},
+          {"nome": "Penuel", "sexo": "M"}
+        ]
+      },
+      "sasaque": {
+        "nome": "Sasaque",
+        "filhos": [
+          {"nome": "Isanri", "sexo": "M"},
+          {"nome": "Obadias", "sexo": "M"},
+          {"nome": "Hanã", "sexo": "M"},
+          {"nome": "Elão", "sexo": "M"},
+          {"nome": "Antotias", "sexo": "M"},
+          {"nome": "Ifdéias", "sexo": "M"},
+          {"nome": "Penuel", "sexo": "M"}
+        ]
+      },
+      "jeroão": {
+        "nome": "Jeroão",
+        "filhos": [
+          {"nome": "Janri", "sexo": "M"},
+          {"nome": "Zebadias", "sexo": "M"},
+          {"nome": "Mesulão", "sexo": "M"},
+          {"nome": "Hizqui", "sexo": "M"},
+          {"nome": "Héber", "sexo": "M"},
+          {"nome": "Ismerai", "sexo": "M"},
+          {"nome": "Izlias", "sexo": "M"},
+          {"nome": "Jobabe", "sexo": "M"}
+        ]
+      },
+      "nota": "Estes eram chefes das casas paternas e habitavam em Jerusalém"
+    },
+    {
+      "id": "1cr_8_33-40",
+      "titulo": "Linhagem de Saul e Jônatas",
+      "referencia": "1Cr 8:33-40",
+      "tipo": "linear",
+      "arvore": {
+        "nome": "Ner",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Quis",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Saul",
+                "sexo": "M",
+                "nota": "Primeiro rei de Israel",
+                "filhos": [
+                  {
+                    "nome": "Jônatas",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Meribe-Baal/Mefibosete",
+                        "sexo": "M",
+                        "filhos": [
+                          {
+                            "nome": "Mica",
+                            "sexo": "M",
+                            "filhos": [
+                              {"nome": "Pitom", "sexo": "M"},
+                              {"nome": "Meleque", "sexo": "M"},
+                              {"nome": "Tarea", "sexo": "M"},
+                              {
+                                "nome": "Acaz",
+                                "sexo": "M",
+                                "filhos": [
+                                  {
+                                    "nome": "Jeoadá",
+                                    "sexo": "M",
+                                    "filhos": [
+                                      {"nome": "Alemete", "sexo": "M"},
+                                      {"nome": "Azmavete", "sexo": "M"},
+                                      {
+                                        "nome": "Zinri",
+                                        "sexo": "M",
+                                        "filhos": [
+                                          {
+                                            "nome": "Mosa",
+                                            "sexo": "M",
+                                            "filhos": [
+                                              {
+                                                "nome": "Bineá",
+                                                "sexo": "M",
+                                                "filhos": [
+                                                  {
+                                                    "nome": "Rafa",
+                                                    "sexo": "M",
+                                                    "filhos": [
+                                                      {
+                                                        "nome": "Eleasá",
+                                                        "sexo": "M",
+                                                        "filhos": [
+                                                          {
+                                                            "nome": "Azel",
+                                                            "sexo": "M",
+                                                            "filhos": [
+                                                              {"nome": "Azricão", "sexo": "M"},
+                                                              {"nome": "Bocru", "sexo": "M"},
+                                                              {"nome": "Ismael", "sexo": "M"},
+                                                              {"nome": "Searias", "sexo": "M"},
+                                                              {"nome": "Obadias", "sexo": "M"},
+                                                              {"nome": "Hanã", "sexo": "M"}
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {"nome": "Malquisua", "sexo": "M"},
+                  {"nome": "Abinadabe", "sexo": "M"},
+                  {"nome": "Es-Baal/Isbosete", "sexo": "M"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "esec_irmao_azel": {
+        "nome": "Eseque",
+        "nota": "Irmão de Azel",
+        "filhos": [
+          {"nome": "Ulão", "sexo": "M", "nota": "Primogênito"},
+          {"nome": "Jeús", "sexo": "M", "ordem": 2},
+          {"nome": "Elifelete", "sexo": "M", "ordem": 3}
+        ],
+        "nota_ulao": "Filhos de Ulão eram valentes, flecheiros, com 150 filhos e netos"
+      }
+    },
+    {
+      "id": "1cr_9_1",
+      "titulo": "Genealogias de Israel e Judá",
+      "referencia": "1Cr 9:1",
+      "tipo": "nota",
+      "texto": "Todo Israel foi registrado por genealogias, e eis que estão escritas no livro dos reis de Israel. E Judá foi levado cativo para Babilônia por causa de sua transgressão."
+    },
+    {
+      "id": "1cr_9_2-9",
+      "titulo": "Israelitas em Jerusalém",
+      "referencia": "1Cr 9:2-9",
+      "tipo": "lista",
+      "nota": "Primeiros habitantes que voltaram para suas possessões",
+      "grupos": ["Israelitas", "Sacerdotes", "Levitas", "Netineus"],
+      "judeus": [
+        {"nome": "Utai", "pai": "Amiúde", "linhagem": "Onri > Inri > Bani, dos filhos de Perez"},
+        {"nome": "Asaías", "nota": "Primogênito, dos silonitas"},
+        {"nome": "Jeuel", "nota": "Dos zeraítas"}
+      ],
+      "benjamitas": [
+        {"nome": "Salu", "pai": "Mesulão", "linhagem": "Hodavias > Hassenua"},
+        {"nome": "Ibnéias", "pai": "Jeroão"},
+        {"nome": "Elá", "pai": "Uzi", "linhagem": "Micri"},
+        {"nome": "Mesulão", "pai": "Sefatias", "linhagem": "Reuel > Ibnijas"}
+      ],
+      "total_benjamitas": 956
+    },
+    {
+      "id": "1cr_9_10-13",
+      "titulo": "Sacerdotes em Jerusalém",
+      "referencia": "1Cr 9:10-13",
+      "tipo": "lista",
+      "sacerdotes": [
+        {"nome": "Jedaías"},
+        {"nome": "Jeoiaribe"},
+        {"nome": "Jaquim"},
+        {"nome": "Azarias", "pai": "Hilquias", "linhagem": "Mesulão > Zadoque > Meraiote > Aitube", "nota": "Maioral da casa de Deus"},
+        {"nome": "Adaías", "pai": "Jeroão", "linhagem": "Pasur > Malquias"},
+        {"nome": "Maasai", "pai": "Adiel", "linhagem": "Jazera > Mesulão > Mesilemite > Imer"}
+      ],
+      "total": 1760,
+      "nota": "Homens valentes para a obra do serviço da casa de Deus"
+    },
+    {
+      "id": "1cr_9_14-34",
+      "titulo": "Levitas em Jerusalém",
+      "referencia": "1Cr 9:14-34",
+      "tipo": "lista",
+      "levitas": [
+        {"nome": "Semaías", "pai": "Hassube", "linhagem": "Azricão > Hasabias, dos meraritas"},
+        {"nome": "Baquebacar"},
+        {"nome": "Heres"},
+        {"nome": "Galal"},
+        {"nome": "Matanias", "pai": "Mica", "linhagem": "Zicri > Asafe"},
+        {"nome": "Obadias", "pai": "Semaías", "linhagem": "Galal > Jedutum"},
+        {"nome": "Berequias", "pai": "Asa", "linhagem": "Elcana, que habitava nas aldeias dos netofatitas"}
+      ],
+      "porteiros": [
+        {"nome": "Salum", "nota": "Chefe"},
+        {"nome": "Acube"},
+        {"nome": "Talmom"},
+        {"nome": "Aimã"}
+      ],
+      "porteiro_principal": {
+        "nome": "Salum",
+        "pai": "Coré",
+        "linhagem": "Ebiasafe > Corá",
+        "funcao": "Guarda da entrada da tenda, como seus pais guardavam a entrada do acampamento do Senhor"
+      },
+      "fineias_supervisor": {
+        "nome": "Finéias",
+        "pai": "Eleazar",
+        "nota": "Anteriormente era maioral sobre eles; o Senhor era com ele"
+      },
+      "total_porteiros": 212,
+      "funcoes_levitas": [
+        "Guardar as portas",
+        "Cuidar dos utensílios do serviço",
+        "Cuidar da flor de farinha, vinho, azeite, incenso e especiarias",
+        "Preparar a mistura das especiarias",
+        "Assar os pães da proposição"
+      ],
+      "cantores": {
+        "nota": "Chefes das casas paternas dos levitas, moravam nas câmaras e estavam isentos de outros serviços porque de dia e de noite estavam ocupados na sua obra"
+      }
+    },
+    {
+      "id": "1cr_9_35-44",
+      "titulo": "Genealogia de Saul",
+      "referencia": "1Cr 9:35-44",
+      "tipo": "linear",
+      "nota": "Repetição da genealogia de Saul",
+      "arvore": {
+        "nome": "Jeiel",
+        "sexo": "M",
+        "nota": "Pai de Gibeom",
+        "esposa": "Maaca",
+        "filhos": [
+          {"nome": "Abdom", "sexo": "M", "nota": "Primogênito"},
+          {"nome": "Zur", "sexo": "M"},
+          {"nome": "Quis", "sexo": "M"},
+          {"nome": "Baal", "sexo": "M"},
+          {"nome": "Ner", "sexo": "M"},
+          {"nome": "Nadabe", "sexo": "M"},
+          {"nome": "Gedor", "sexo": "M"},
+          {"nome": "Aio", "sexo": "M"},
+          {"nome": "Zacarias", "sexo": "M"},
+          {"nome": "Miclote", "sexo": "M", "filhos": [
+            {"nome": "Siméia", "sexo": "M"}
+          ]}
+        ]
+      },
+      "linhagem_saul": {
+        "nome": "Ner",
+        "filhos": [
+          {
+            "nome": "Quis",
+            "filhos": [
+              {
+                "nome": "Saul",
+                "filhos": [
+                  {"nome": "Jônatas", "sexo": "M"},
+                  {"nome": "Malquisua", "sexo": "M"},
+                  {"nome": "Abinadabe", "sexo": "M"},
+                  {"nome": "Es-Baal", "sexo": "M"}
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

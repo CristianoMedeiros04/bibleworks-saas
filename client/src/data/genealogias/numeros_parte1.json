@@ -1,0 +1,136 @@
+{
+  "livro": "Números",
+  "genealogias": [
+    {
+      "id": "nm_1_1-54",
+      "titulo": "Censo das tribos de Israel - Primeira geração",
+      "referencia": "Nm 1:1-54",
+      "tipo": "censo",
+      "local": "Deserto do Sinai",
+      "data": "Primeiro dia do segundo mês, segundo ano após saída do Egito",
+      "criterio": "Homens de 20 anos para cima, aptos para a guerra",
+      "tribos": [
+        {
+          "tribo": "Rúben",
+          "lider": "Elizur, filho de Sedeur",
+          "total": 46500
+        },
+        {
+          "tribo": "Simeão",
+          "lider": "Selumiel, filho de Zurisadai",
+          "total": 59300
+        },
+        {
+          "tribo": "Judá",
+          "lider": "Naassom, filho de Aminadabe",
+          "total": 74600
+        },
+        {
+          "tribo": "Issacar",
+          "lider": "Netanel, filho de Zuar",
+          "total": 54400
+        },
+        {
+          "tribo": "Zebulom",
+          "lider": "Eliabe, filho de Helom",
+          "total": 57400
+        },
+        {
+          "tribo": "Efraim",
+          "lider": "Elisama, filho de Amiúde",
+          "total": 40500
+        },
+        {
+          "tribo": "Manassés",
+          "lider": "Gamaliel, filho de Pedazur",
+          "total": 32200
+        },
+        {
+          "tribo": "Benjamim",
+          "lider": "Abidã, filho de Gideoni",
+          "total": 35400
+        },
+        {
+          "tribo": "Dã",
+          "lider": "Aieser, filho de Amisadai",
+          "total": 62700
+        },
+        {
+          "tribo": "Aser",
+          "lider": "Pagiel, filho de Ocrã",
+          "total": 41500
+        },
+        {
+          "tribo": "Gade",
+          "lider": "Eliasafe, filho de Deuel",
+          "total": 45650
+        },
+        {
+          "tribo": "Naftali",
+          "lider": "Aira, filho de Enã",
+          "total": 53400
+        }
+      ],
+      "total_geral": 603550,
+      "nota": "Os levitas não foram contados neste censo"
+    },
+    {
+      "id": "nm_2_1-34",
+      "titulo": "Organização das tribos por famílias",
+      "referencia": "Nm 2:1-34",
+      "tipo": "organizacao",
+      "acampamentos": [
+        {
+          "posicao": "Leste",
+          "bandeira": "Judá",
+          "tribos": [
+            {"tribo": "Judá", "lider": "Naassom, filho de Aminadabe", "total": 74600},
+            {"tribo": "Issacar", "lider": "Netanel, filho de Zuar", "total": 54400},
+            {"tribo": "Zebulom", "lider": "Eliabe, filho de Helom", "total": 57400}
+          ],
+          "subtotal": 186400,
+          "ordem_marcha": 1
+        },
+        {
+          "posicao": "Sul",
+          "bandeira": "Rúben",
+          "tribos": [
+            {"tribo": "Rúben", "lider": "Elizur, filho de Sedeur", "total": 46500},
+            {"tribo": "Simeão", "lider": "Selumiel, filho de Zurisadai", "total": 59300},
+            {"tribo": "Gade", "lider": "Eliasafe, filho de Reuel", "total": 45650}
+          ],
+          "subtotal": 151450,
+          "ordem_marcha": 2
+        },
+        {
+          "posicao": "Centro",
+          "bandeira": "Levitas",
+          "nota": "Tenda da congregação com os levitas",
+          "ordem_marcha": 3
+        },
+        {
+          "posicao": "Oeste",
+          "bandeira": "Efraim",
+          "tribos": [
+            {"tribo": "Efraim", "lider": "Elisama, filho de Amiúde", "total": 40500},
+            {"tribo": "Manassés", "lider": "Gamaliel, filho de Pedazur", "total": 32200},
+            {"tribo": "Benjamim", "lider": "Abidã, filho de Gideoni", "total": 35400}
+          ],
+          "subtotal": 108100,
+          "ordem_marcha": 4
+        },
+        {
+          "posicao": "Norte",
+          "bandeira": "Dã",
+          "tribos": [
+            {"tribo": "Dã", "lider": "Aieser, filho de Amisadai", "total": 62700},
+            {"tribo": "Aser", "lider": "Pagiel, filho de Ocrã", "total": 41500},
+            {"tribo": "Naftali", "lider": "Aira, filho de Enã", "total": 53400}
+          ],
+          "subtotal": 157600,
+          "ordem_marcha": 5
+        }
+      ]
+    }
+  ]
+}

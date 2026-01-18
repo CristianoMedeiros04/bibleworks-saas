@@ -1,0 +1,177 @@
+{
+  "section_id": "palestine_profile_ew",
+  "title": "Seção Leste–Oeste",
+  "start": {
+    "name": "Oeste",
+    "lat": 32.0522,
+    "lon": 34.7518
+  },
+  "end": {
+    "name": "Leste",
+    "lat": 31.7673,
+    "lon": 35.7253
+  },
+  "total_distance_km": 120,
+  "min_elevation_m": -750,
+  "max_elevation_m": 1000,
+  "samples": [
+    {"d_km": -5, "elev_m": 0},
+    {"d_km": -3, "elev_m": 0},
+    {"d_km": 0, "elev_m": 5},
+    {"d_km": 5, "elev_m": 15},
+    {"d_km": 10, "elev_m": 40},
+    {"d_km": 15, "elev_m": 80},
+    {"d_km": 20, "elev_m": 150},
+    {"d_km": 25, "elev_m": 250},
+    {"d_km": 30, "elev_m": 380},
+    {"d_km": 35, "elev_m": 500},
+    {"d_km": 40, "elev_m": 620},
+    {"d_km": 45, "elev_m": 750},
+    {"d_km": 48, "elev_m": 850},
+    {"d_km": 50, "elev_m": 900},
+    {"d_km": 52, "elev_m": 870},
+    {"d_km": 55, "elev_m": 780},
+    {"d_km": 58, "elev_m": 700},
+    {"d_km": 60, "elev_m": 600},
+    {"d_km": 62, "elev_m": 480},
+    {"d_km": 65, "elev_m": 320},
+    {"d_km": 68, "elev_m": 150},
+    {"d_km": 70, "elev_m": 0},
+    {"d_km": 72, "elev_m": -150},
+    {"d_km": 74, "elev_m": -280},
+    {"d_km": 76, "elev_m": -380},
+    {"d_km": 78, "elev_m": -420},
+    {"d_km": 80, "elev_m": -400},
+    {"d_km": 82, "elev_m": -350},
+    {"d_km": 85, "elev_m": -200},
+    {"d_km": 88, "elev_m": 0},
+    {"d_km": 92, "elev_m": 300},
+    {"d_km": 96, "elev_m": 600},
+    {"d_km": 100, "elev_m": 800},
+    {"d_km": 104, "elev_m": 700},
+    {"d_km": 108, "elev_m": 550},
+    {"d_km": 112, "elev_m": 400},
+    {"d_km": 116, "elev_m": 300},
+    {"d_km": 120, "elev_m": 250}
+  ],
+  "water_samples": [
+    {"d_km": 73.5, "elev_m": -249},
+    {"d_km": 84, "elev_m": -249}
+  ],
+  "features": [
+    {
+      "id": "mar_mediterraneo",
+      "type": "sea",
+      "name": "Mar Mediterrâneo",
+      "d_km": -3,
+      "elev_m": 0,
+      "info": {
+        "summary": "Mar que banha a costa oeste de Israel. Importante rota comercial na antiguidade.",
+        "sources": ["Enciclopédia Bíblica"]
+      },
+      "references": [
+        {"book": "Números", "chapter": 34, "verses": "6"},
+        {"book": "Josué", "chapter": 1, "verses": "4"}
+      ]
+    },
+    {
+      "id": "jope",
+      "type": "city",
+      "name": "Jope",
+      "d_km": 0,
+      "elev_m": 5,
+      "info": {
+        "summary": "Porto antigo no Mediterrâneo. Jonas embarcou aqui fugindo de Deus. Pedro teve a visão do lençol aqui.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "Jonas", "chapter": 1, "verses": "3"},
+        {"book": "Atos", "chapter": 9, "verses": "36-43"},
+        {"book": "Atos", "chapter": 10, "verses": "5-23"},
+        {"book": "2 Crônicas", "chapter": 2, "verses": "16"}
+      ]
+    },
+    {
+      "id": "hebrom_ew",
+      "type": "city",
+      "name": "Hebrom",
+      "d_km": 50,
+      "elev_m": 900,
+      "info": {
+        "summary": "Uma das cidades mais antigas do mundo. Abraão viveu aqui. Davi foi ungido rei aqui.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "Gênesis", "chapter": 13, "verses": "18"},
+        {"book": "Gênesis", "chapter": 23, "verses": "2"},
+        {"book": "2 Samuel", "chapter": 2, "verses": "1-4"},
+        {"book": "2 Samuel", "chapter": 5, "verses": "1-5"}
+      ]
+    },
+    {
+      "id": "jerusalem_ew",
+      "type": "city",
+      "name": "Jerusalém",
+      "d_km": 55,
+      "elev_m": 780,
+      "info": {
+        "summary": "Cidade santa, capital do reino de Davi e local do Templo. Centro da fé judaica e cristã.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "2 Samuel", "chapter": 5, "verses": "6-10"},
+        {"book": "1 Reis", "chapter": 6, "verses": "1-38"},
+        {"book": "Salmos", "chapter": 122, "verses": "1-9"},
+        {"book": "Mateus", "chapter": 21, "verses": "1-11"}
+      ]
+    },
+    {
+      "id": "jerico_ew",
+      "type": "city",
+      "name": "Jericó",
+      "d_km": 72,
+      "elev_m": -150,
+      "info": {
+        "summary": "Uma das cidades mais antigas do mundo. Primeira cidade conquistada por Josué em Canaã.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "Josué", "chapter": 6, "verses": "1-27"},
+        {"book": "Lucas", "chapter": 19, "verses": "1-10"},
+        {"book": "Marcos", "chapter": 10, "verses": "46-52"}
+      ]
+    },
+    {
+      "id": "mar_morto_ew",
+      "type": "sea",
+      "name": "Mar Morto",
+      "d_km": 78,
+      "elev_m": -420,
+      "info": {
+        "summary": "O ponto mais baixo da Terra (-430m). Também chamado Mar Salgado. Sodoma e Gomorra ficavam próximas.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "Gênesis", "chapter": 14, "verses": "3"},
+        {"book": "Gênesis", "chapter": 19, "verses": "24-25"},
+        {"book": "Números", "chapter": 34, "verses": "12"},
+        {"book": "Ezequiel", "chapter": 47, "verses": "8-10"}
+      ]
+    },
+    {
+      "id": "monte_nebo",
+      "type": "mountain",
+      "name": "Monte Nebo",
+      "d_km": 100,
+      "elev_m": 800,
+      "info": {
+        "summary": "Monte onde Moisés viu a Terra Prometida antes de morrer. Deus mostrou toda a terra a Moisés daqui.",
+        "sources": ["Enciclopédia Bíblica", "Atlas Bíblico Oxford"]
+      },
+      "references": [
+        {"book": "Deuteronômio", "chapter": 32, "verses": "48-52"},
+        {"book": "Deuteronômio", "chapter": 34, "verses": "1-6"}
+      ]
+    }
+  ]
+}

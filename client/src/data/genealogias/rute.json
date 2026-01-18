@@ -1,0 +1,103 @@
+{
+  "livro": "Rute",
+  "genealogias": [
+    {
+      "id": "rt_4_18-22",
+      "titulo": "Genealogia de Perez a Davi",
+      "referencia": "Rt 4:18-22",
+      "tipo": "linear",
+      "nota": "Linhagem real de Judá até o rei Davi",
+      "arvore": {
+        "nome": "Perez",
+        "sexo": "M",
+        "pai": "Judá",
+        "mae": "Tamar",
+        "filhos": [
+          {
+            "nome": "Hezrom",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Rão/Arã",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Aminadabe",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Naassom",
+                        "sexo": "M",
+                        "nota": "Príncipe de Judá no deserto (Nm 1:7)",
+                        "filhos": [
+                          {
+                            "nome": "Salmom",
+                            "sexo": "M",
+                            "esposa": "Raabe",
+                            "nota_esposa": "A prostituta de Jericó que escondeu os espias",
+                            "filhos": [
+                              {
+                                "nome": "Boaz",
+                                "sexo": "M",
+                                "esposa": "Rute",
+                                "nota_esposa": "Moabita, nora de Noemi",
+                                "filhos": [
+                                  {
+                                    "nome": "Obede",
+                                    "sexo": "M",
+                                    "nota": "Avô de Davi",
+                                    "filhos": [
+                                      {
+                                        "nome": "Jessé",
+                                        "sexo": "M",
+                                        "nota": "Pai de Davi, de Belém",
+                                        "filhos": [
+                                          {
+                                            "nome": "Davi",
+                                            "sexo": "M",
+                                            "nota": "Rei de Israel, segundo o coração de Deus"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "contexto": {
+        "familia_elimeleque": {
+          "nome": "Elimeleque",
+          "sexo": "M",
+          "esposa": "Noemi",
+          "origem": "Belém de Judá",
+          "nota": "Migrou para Moabe por causa da fome",
+          "filhos": [
+            {
+              "nome": "Malom",
+              "sexo": "M",
+              "esposa": "Rute",
+              "nota": "Morreu em Moabe sem filhos"
+            },
+            {
+              "nome": "Quiliom",
+              "sexo": "M",
+              "esposa": "Orfa",
+              "nota": "Morreu em Moabe sem filhos"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

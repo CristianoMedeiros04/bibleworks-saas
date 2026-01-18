@@ -1,0 +1,527 @@
+{
+  "livro": "1 Crônicas",
+  "capitulo": 1,
+  "genealogias": [
+    {
+      "id": "1cr_1_1-4",
+      "titulo": "De Adão a Noé",
+      "referencia": "1Cr 1:1-4",
+      "tipo": "linear",
+      "arvore": {
+        "nome": "Adão",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Sete",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Enos",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Cainã",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Maalalel",
+                        "sexo": "M",
+                        "filhos": [
+                          {
+                            "nome": "Jarede",
+                            "sexo": "M",
+                            "filhos": [
+                              {
+                                "nome": "Enoque",
+                                "sexo": "M",
+                                "filhos": [
+                                  {
+                                    "nome": "Metusalém",
+                                    "sexo": "M",
+                                    "filhos": [
+                                      {
+                                        "nome": "Lameque",
+                                        "sexo": "M",
+                                        "filhos": [
+                                          {
+                                            "nome": "Noé",
+                                            "sexo": "M",
+                                            "filhos": [
+                                              {"nome": "Sem", "sexo": "M"},
+                                              {"nome": "Cam", "sexo": "M"},
+                                              {"nome": "Jafé", "sexo": "M"}
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1cr_1_5-7",
+      "titulo": "Descendentes de Jafé",
+      "referencia": "1Cr 1:5-7",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Jafé",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Gomer",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Asquenaz", "sexo": "M"},
+              {"nome": "Rifate", "sexo": "M"},
+              {"nome": "Togarma", "sexo": "M"}
+            ]
+          },
+          {"nome": "Magogue", "sexo": "M"},
+          {"nome": "Madai", "sexo": "M"},
+          {
+            "nome": "Javã",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Elisá", "sexo": "M"},
+              {"nome": "Társis", "sexo": "M"},
+              {"nome": "Quitim", "sexo": "M"},
+              {"nome": "Rodanim", "sexo": "M"}
+            ]
+          },
+          {"nome": "Tubal", "sexo": "M"},
+          {"nome": "Meseque", "sexo": "M"},
+          {"nome": "Tirás", "sexo": "M"}
+        ]
+      }
+    },
+    {
+      "id": "1cr_1_8-16",
+      "titulo": "Descendentes de Cam",
+      "referencia": "1Cr 1:8-16",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Cam",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Cuxe",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Sebá", "sexo": "M"},
+              {"nome": "Havilá", "sexo": "M"},
+              {"nome": "Sabtá", "sexo": "M"},
+              {
+                "nome": "Raamá",
+                "sexo": "M",
+                "filhos": [
+                  {"nome": "Sabá", "sexo": "M"},
+                  {"nome": "Dedã", "sexo": "M"}
+                ]
+              },
+              {"nome": "Sabtecá", "sexo": "M"},
+              {"nome": "Ninrode", "sexo": "M", "nota": "Começou a ser poderoso na terra"}
+            ]
+          },
+          {
+            "nome": "Mizraim",
+            "sexo": "M",
+            "nota": "Egito",
+            "filhos": [
+              {"nome": "Ludim", "sexo": "M"},
+              {"nome": "Anamim", "sexo": "M"},
+              {"nome": "Leabim", "sexo": "M"},
+              {"nome": "Naftuim", "sexo": "M"},
+              {"nome": "Patrusim", "sexo": "M"},
+              {"nome": "Casluim", "sexo": "M", "nota": "De onde procederam os filisteus"},
+              {"nome": "Caftorim", "sexo": "M"}
+            ]
+          },
+          {"nome": "Pute", "sexo": "M"},
+          {
+            "nome": "Canaã",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Sidom", "sexo": "M", "nota": "Primogênito"},
+              {"nome": "Hete", "sexo": "M"},
+              {"nome": "Jebuseu", "sexo": "M"},
+              {"nome": "Amorreu", "sexo": "M"},
+              {"nome": "Girgaseu", "sexo": "M"},
+              {"nome": "Heveu", "sexo": "M"},
+              {"nome": "Arqueu", "sexo": "M"},
+              {"nome": "Sineu", "sexo": "M"},
+              {"nome": "Arvadeu", "sexo": "M"},
+              {"nome": "Zemareu", "sexo": "M"},
+              {"nome": "Hamateu", "sexo": "M"}
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1cr_1_17-23",
+      "titulo": "Descendentes de Sem",
+      "referencia": "1Cr 1:17-23",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Sem",
+        "sexo": "M",
+        "filhos": [
+          {"nome": "Elão", "sexo": "M"},
+          {"nome": "Assur", "sexo": "M"},
+          {
+            "nome": "Arfaxade",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Selá",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Éber",
+                    "sexo": "M",
+                    "filhos": [
+                      {"nome": "Pelegue", "sexo": "M", "nota": "Em seus dias foi dividida a terra"},
+                      {
+                        "nome": "Joctã",
+                        "sexo": "M",
+                        "filhos": [
+                          {"nome": "Almodá", "sexo": "M"},
+                          {"nome": "Selefe", "sexo": "M"},
+                          {"nome": "Hazarmavé", "sexo": "M"},
+                          {"nome": "Jerá", "sexo": "M"},
+                          {"nome": "Hadorão", "sexo": "M"},
+                          {"nome": "Uzal", "sexo": "M"},
+                          {"nome": "Dicla", "sexo": "M"},
+                          {"nome": "Ebal", "sexo": "M"},
+                          {"nome": "Abimael", "sexo": "M"},
+                          {"nome": "Sabá", "sexo": "M"},
+                          {"nome": "Ofir", "sexo": "M"},
+                          {"nome": "Havilá", "sexo": "M"},
+                          {"nome": "Jobabe", "sexo": "M"}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {"nome": "Lude", "sexo": "M"},
+          {
+            "nome": "Arã",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Uz", "sexo": "M"},
+              {"nome": "Hul", "sexo": "M"},
+              {"nome": "Geter", "sexo": "M"},
+              {"nome": "Meseque", "sexo": "M"}
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1cr_1_24-28",
+      "titulo": "De Sem a Abraão",
+      "referencia": "1Cr 1:24-28",
+      "tipo": "linear",
+      "arvore": {
+        "nome": "Sem",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Arfaxade",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Selá",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Éber",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Pelegue",
+                        "sexo": "M",
+                        "filhos": [
+                          {
+                            "nome": "Reú",
+                            "sexo": "M",
+                            "filhos": [
+                              {
+                                "nome": "Serugue",
+                                "sexo": "M",
+                                "filhos": [
+                                  {
+                                    "nome": "Naor",
+                                    "sexo": "M",
+                                    "filhos": [
+                                      {
+                                        "nome": "Terá",
+                                        "sexo": "M",
+                                        "filhos": [
+                                          {
+                                            "nome": "Abrão/Abraão",
+                                            "sexo": "M",
+                                            "filhos": [
+                                              {"nome": "Isaque", "sexo": "M"},
+                                              {"nome": "Ismael", "sexo": "M"}
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1cr_1_29-31",
+      "titulo": "Filhos de Ismael",
+      "referencia": "1Cr 1:29-31",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Ismael",
+        "sexo": "M",
+        "filhos": [
+          {"nome": "Nebaiote", "sexo": "M", "nota": "Primogênito"},
+          {"nome": "Quedar", "sexo": "M"},
+          {"nome": "Adbeel", "sexo": "M"},
+          {"nome": "Mibsão", "sexo": "M"},
+          {"nome": "Misma", "sexo": "M"},
+          {"nome": "Dumá", "sexo": "M"},
+          {"nome": "Massá", "sexo": "M"},
+          {"nome": "Hadade", "sexo": "M"},
+          {"nome": "Tema", "sexo": "M"},
+          {"nome": "Jetur", "sexo": "M"},
+          {"nome": "Nafis", "sexo": "M"},
+          {"nome": "Quedemá", "sexo": "M"}
+        ]
+      }
+    },
+    {
+      "id": "1cr_1_32-33",
+      "titulo": "Filhos de Quetura",
+      "referencia": "1Cr 1:32-33",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Abraão",
+        "sexo": "M",
+        "concubina": "Quetura",
+        "filhos": [
+          {"nome": "Zinrã", "sexo": "M"},
+          {
+            "nome": "Jocsã",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Sabá", "sexo": "M"},
+              {"nome": "Dedã", "sexo": "M"}
+            ]
+          },
+          {"nome": "Medã", "sexo": "M"},
+          {
+            "nome": "Midiã",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Efá", "sexo": "M"},
+              {"nome": "Efer", "sexo": "M"},
+              {"nome": "Enoque", "sexo": "M"},
+              {"nome": "Abida", "sexo": "M"},
+              {"nome": "Elda", "sexo": "M"}
+            ]
+          },
+          {"nome": "Isbaque", "sexo": "M"},
+          {"nome": "Suá", "sexo": "M"}
+        ]
+      }
+    },
+    {
+      "id": "1cr_1_34-37",
+      "titulo": "Descendentes de Abraão por Esaú",
+      "referencia": "1Cr 1:34-37",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Abraão",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Isaque",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Esaú",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Elifaz",
+                    "sexo": "M",
+                    "filhos": [
+                      {"nome": "Temã", "sexo": "M"},
+                      {"nome": "Omar", "sexo": "M"},
+                      {"nome": "Zefi", "sexo": "M"},
+                      {"nome": "Gaetã", "sexo": "M"},
+                      {"nome": "Quenaz", "sexo": "M"},
+                      {"nome": "Timna", "sexo": "M"},
+                      {"nome": "Amaleque", "sexo": "M"}
+                    ]
+                  },
+                  {
+                    "nome": "Reuel",
+                    "sexo": "M",
+                    "filhos": [
+                      {"nome": "Naate", "sexo": "M"},
+                      {"nome": "Zerá", "sexo": "M"},
+                      {"nome": "Samá", "sexo": "M"},
+                      {"nome": "Mizá", "sexo": "M"}
+                    ]
+                  },
+                  {"nome": "Jeús", "sexo": "M"},
+                  {"nome": "Jalão", "sexo": "M"},
+                  {"nome": "Corá", "sexo": "M"}
+                ]
+              },
+              {"nome": "Israel", "sexo": "M"}
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1cr_1_38-42",
+      "titulo": "Filhos de Seir",
+      "referencia": "1Cr 1:38-42",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Seir",
+        "sexo": "M",
+        "nota": "Horeu",
+        "filhos": [
+          {
+            "nome": "Lotã",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Hori", "sexo": "M"},
+              {"nome": "Homã", "sexo": "M"}
+            ],
+            "irma": "Timna"
+          },
+          {
+            "nome": "Sobal",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Alvã", "sexo": "M"},
+              {"nome": "Manaate", "sexo": "M"},
+              {"nome": "Ebal", "sexo": "M"},
+              {"nome": "Sefi", "sexo": "M"},
+              {"nome": "Onã", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Zibeão",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Aiá", "sexo": "M"},
+              {"nome": "Aná", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Aná",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Disom", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Disom",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Hanrã", "sexo": "M"},
+              {"nome": "Esbã", "sexo": "M"},
+              {"nome": "Itrã", "sexo": "M"},
+              {"nome": "Querã", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Eser",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Bilã", "sexo": "M"},
+              {"nome": "Zaavã", "sexo": "M"},
+              {"nome": "Jaacã", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Disã",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Uz", "sexo": "M"},
+              {"nome": "Arã", "sexo": "M"}
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1cr_1_43-50",
+      "titulo": "Reis de Edom",
+      "referencia": "1Cr 1:43-50",
+      "tipo": "lista_sucessao",
+      "nota": "Reis que reinaram em Edom antes de haver rei em Israel",
+      "reis": [
+        {"nome": "Belá", "pai": "Beor", "cidade": "Dinabá"},
+        {"nome": "Jobabe", "pai": "Zerá", "origem": "Bozra"},
+        {"nome": "Husã", "origem": "Terra dos temanitas"},
+        {"nome": "Hadade", "pai": "Bedade", "cidade": "Avite", "nota": "Derrotou os midianitas no campo de Moabe"},
+        {"nome": "Samlá", "origem": "Masreca"},
+        {"nome": "Saul", "origem": "Reobote junto ao rio"},
+        {"nome": "Baal-Hanã", "pai": "Acbor"},
+        {"nome": "Hadade", "cidade": "Paí", "esposa": "Meetabel", "sogro": "Matrede, filha de Me-Zaabe"}
+      ]
+    },
+    {
+      "id": "1cr_1_51-54",
+      "titulo": "Chefes de Edom",
+      "referencia": "1Cr 1:51-54",
+      "tipo": "lista",
+      "chefes": [
+        {"nome": "Timna"},
+        {"nome": "Alva"},
+        {"nome": "Jetete"},
+        {"nome": "Oolibama"},
+        {"nome": "Elá"},
+        {"nome": "Pinom"},
+        {"nome": "Quenaz"},
+        {"nome": "Temã"},
+        {"nome": "Mibzar"},
+        {"nome": "Magdiel"},
+        {"nome": "Irã"}
+      ]
+    }
+  ]
+}

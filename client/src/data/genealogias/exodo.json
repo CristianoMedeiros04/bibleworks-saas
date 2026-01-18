@@ -1,0 +1,148 @@
+{
+  "livro": "Êxodo",
+  "genealogias": [
+    {
+      "id": "ex_6_14-25",
+      "titulo": "Genealogia de Rúben, Simeão e Levi",
+      "referencia": "Ex 6:14-25",
+      "tipo": "segmentada",
+      "arvore": [
+        {
+          "nome": "Rúben",
+          "sexo": "M",
+          "nota": "Primogênito de Israel",
+          "filhos": [
+            {"nome": "Enoque", "sexo": "M"},
+            {"nome": "Palu", "sexo": "M"},
+            {"nome": "Hezrom", "sexo": "M"},
+            {"nome": "Carmi", "sexo": "M"}
+          ]
+        },
+        {
+          "nome": "Simeão",
+          "sexo": "M",
+          "filhos": [
+            {"nome": "Jemuel", "sexo": "M"},
+            {"nome": "Jamim", "sexo": "M"},
+            {"nome": "Oade", "sexo": "M"},
+            {"nome": "Jaquim", "sexo": "M"},
+            {"nome": "Zoar", "sexo": "M"},
+            {"nome": "Saul", "sexo": "M", "nota": "Filho de uma cananeia"}
+          ]
+        },
+        {
+          "nome": "Levi",
+          "sexo": "M",
+          "idade_total": 137,
+          "filhos": [
+            {
+              "nome": "Gérson",
+              "sexo": "M",
+              "filhos": [
+                {"nome": "Libni", "sexo": "M"},
+                {"nome": "Simei", "sexo": "M"}
+              ]
+            },
+            {
+              "nome": "Coate",
+              "sexo": "M",
+              "idade_total": 133,
+              "filhos": [
+                {
+                  "nome": "Anrão",
+                  "sexo": "M",
+                  "idade_total": 137,
+                  "esposa": "Joquebede",
+                  "nota_esposa": "Tia de Anrão",
+                  "filhos": [
+                    {"nome": "Arão", "sexo": "M"},
+                    {"nome": "Moisés", "sexo": "M"}
+                  ]
+                },
+                {
+                  "nome": "Izar",
+                  "sexo": "M",
+                  "filhos": [
+                    {"nome": "Corá", "sexo": "M"},
+                    {"nome": "Nefegue", "sexo": "M"},
+                    {"nome": "Zicri", "sexo": "M"}
+                  ]
+                },
+                {"nome": "Hebrom", "sexo": "M"},
+                {
+                  "nome": "Uziel",
+                  "sexo": "M",
+                  "filhos": [
+                    {"nome": "Misael", "sexo": "M"},
+                    {"nome": "Elzafã", "sexo": "M"},
+                    {"nome": "Sitri", "sexo": "M"}
+                  ]
+                }
+              ]
+            },
+            {
+              "nome": "Merari",
+              "sexo": "M",
+              "filhos": [
+                {"nome": "Mali", "sexo": "M"},
+                {"nome": "Musi", "sexo": "M"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex_6_16-27",
+      "titulo": "Linhagem de Levi a Arão e Moisés",
+      "referencia": "Ex 6:16-27",
+      "tipo": "linear",
+      "arvore": {
+        "nome": "Levi",
+        "sexo": "M",
+        "idade_total": 137,
+        "filhos": [
+          {
+            "nome": "Coate",
+            "sexo": "M",
+            "idade_total": 133,
+            "filhos": [
+              {
+                "nome": "Anrão",
+                "sexo": "M",
+                "idade_total": 137,
+                "esposa": "Joquebede",
+                "filhos": [
+                  {
+                    "nome": "Arão",
+                    "sexo": "M",
+                    "esposa": "Eliseba",
+                    "nota_esposa": "Filha de Aminadabe, irmã de Naassom",
+                    "filhos": [
+                      {"nome": "Nadabe", "sexo": "M"},
+                      {"nome": "Abiú", "sexo": "M"},
+                      {
+                        "nome": "Eleazar",
+                        "sexo": "M",
+                        "esposa": "Uma das filhas de Putiel",
+                        "filhos": [
+                          {"nome": "Finéias", "sexo": "M"}
+                        ]
+                      },
+                      {"nome": "Itamar", "sexo": "M"}
+                    ]
+                  },
+                  {
+                    "nome": "Moisés",
+                    "sexo": "M",
+                    "nota": "Libertador de Israel do Egito"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

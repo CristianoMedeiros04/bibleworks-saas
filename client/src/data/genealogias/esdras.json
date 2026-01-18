@@ -1,0 +1,277 @@
+{
+  "livro": "Esdras",
+  "genealogias": [
+    {
+      "id": "ed_2_1-70",
+      "titulo": "Lista dos exilados que retornaram com Zorobabel",
+      "referencia": "Ed 2:1-70",
+      "tipo": "censo",
+      "contexto": "Retorno do cativeiro babilônico sob Ciro",
+      "lideres": [
+        {"nome": "Zorobabel"},
+        {"nome": "Jesua"},
+        {"nome": "Neemias"},
+        {"nome": "Seraías"},
+        {"nome": "Reelaías"},
+        {"nome": "Mordecai"},
+        {"nome": "Bilsã"},
+        {"nome": "Mispar"},
+        {"nome": "Bigvai"},
+        {"nome": "Reum"},
+        {"nome": "Baaná"}
+      ],
+      "familias_por_ancestral": [
+        {"familia": "Filhos de Parós", "total": 2172},
+        {"familia": "Filhos de Sefatias", "total": 372},
+        {"familia": "Filhos de Ará", "total": 775},
+        {"familia": "Filhos de Paate-Moabe (de Jesua e Joabe)", "total": 2812},
+        {"familia": "Filhos de Elão", "total": 1254},
+        {"familia": "Filhos de Zatu", "total": 945},
+        {"familia": "Filhos de Zacai", "total": 760},
+        {"familia": "Filhos de Bani", "total": 642},
+        {"familia": "Filhos de Bebai", "total": 623},
+        {"familia": "Filhos de Azgade", "total": 1222},
+        {"familia": "Filhos de Adonicão", "total": 666},
+        {"familia": "Filhos de Bigvai", "total": 2056},
+        {"familia": "Filhos de Adim", "total": 454},
+        {"familia": "Filhos de Ater (de Ezequias)", "total": 98},
+        {"familia": "Filhos de Bezai", "total": 323},
+        {"familia": "Filhos de Jora", "total": 112},
+        {"familia": "Filhos de Hasum", "total": 223},
+        {"familia": "Filhos de Gibar", "total": 95}
+      ],
+      "familias_por_cidade": [
+        {"cidade": "Belém", "total": 123},
+        {"cidade": "Netofa", "total": 56},
+        {"cidade": "Anatote", "total": 128},
+        {"cidade": "Azmavete", "total": 42},
+        {"cidade": "Quiriate-Arim, Quefira e Beerote", "total": 743},
+        {"cidade": "Ramá e Geba", "total": 621},
+        {"cidade": "Micmás", "total": 122},
+        {"cidade": "Betel e Ai", "total": 223},
+        {"cidade": "Nebo", "total": 52},
+        {"cidade": "Magbis", "total": 156},
+        {"cidade": "Outro Elão", "total": 1254},
+        {"cidade": "Harim", "total": 320},
+        {"cidade": "Lode, Hadide e Ono", "total": 725},
+        {"cidade": "Jericó", "total": 345},
+        {"cidade": "Senaá", "total": 3630}
+      ],
+      "sacerdotes": [
+        {"familia": "Filhos de Jedaías (da casa de Jesua)", "total": 973},
+        {"familia": "Filhos de Imer", "total": 1052},
+        {"familia": "Filhos de Pasur", "total": 1247},
+        {"familia": "Filhos de Harim", "total": 1017}
+      ],
+      "levitas": [
+        {"familia": "Filhos de Jesua e Cadmiel (de Hodavias)", "total": 74}
+      ],
+      "cantores": [
+        {"familia": "Filhos de Asafe", "total": 128}
+      ],
+      "porteiros": [
+        {"familias": ["Salum", "Ater", "Talmom", "Acube", "Hatita", "Sobai"], "total": 139}
+      ],
+      "netineus": {
+        "familias": ["Zia", "Hasufa", "Tabaote", "Queros", "Siá", "Padom", "Lebana", "Hagaba", "Acube", "Hagabe", "Samlai", "Hanã", "Gidel", "Gaar", "Reaías", "Rezim", "Necoda", "Gazão", "Uzá", "Paséia", "Besai", "Asná", "Meunins", "Nefusins", "Bacbuque", "Hacufa", "Harur", "Baslute", "Meída", "Harsa", "Barcos", "Sísera", "Tema", "Nezia", "Hatifa"],
+        "total": 392
+      },
+      "servos_salomao": {
+        "familias": ["Sotai", "Soferete", "Peruda", "Jalá", "Darcom", "Gidel", "Sefatias", "Hatil", "Poquerete-Hazebaim", "Ami"]
+      },
+      "sem_genealogia_comprovada": [
+        {"familia": "Filhos de Delaías, Tobias e Necoda", "total": 652, "nota": "Não puderam provar sua linhagem israelita"},
+        {"familias_sacerdotais": ["Filhos de Habaías", "Filhos de Coz", "Filhos de Barzilai"], "nota": "Excluídos do sacerdócio por não encontrarem registro"}
+      ],
+      "totais": {
+        "congregacao_total": 42360,
+        "servos_servas": 7337,
+        "cantores_cantoras": 200,
+        "cavalos": 736,
+        "mulos": 245,
+        "camelos": 435,
+        "jumentos": 6720
+      }
+    },
+    {
+      "id": "ed_7_1-5",
+      "titulo": "Genealogia de Esdras",
+      "referencia": "Ed 7:1-5",
+      "tipo": "linear",
+      "nota": "Linhagem sacerdotal de Esdras",
+      "arvore": {
+        "nome": "Arão",
+        "sexo": "M",
+        "nota": "Sumo sacerdote",
+        "filhos": [
+          {
+            "nome": "Eleazar",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Finéias",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Abisua",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Buqui",
+                        "sexo": "M",
+                        "filhos": [
+                          {
+                            "nome": "Uzi",
+                            "sexo": "M",
+                            "filhos": [
+                              {
+                                "nome": "Zeraías",
+                                "sexo": "M",
+                                "filhos": [
+                                  {
+                                    "nome": "Meraiote",
+                                    "sexo": "M",
+                                    "filhos": [
+                                      {
+                                        "nome": "Azarias",
+                                        "sexo": "M",
+                                        "filhos": [
+                                          {
+                                            "nome": "Amarias",
+                                            "sexo": "M",
+                                            "filhos": [
+                                              {
+                                                "nome": "Aitube",
+                                                "sexo": "M",
+                                                "filhos": [
+                                                  {
+                                                    "nome": "Zadoque",
+                                                    "sexo": "M",
+                                                    "filhos": [
+                                                      {
+                                                        "nome": "Salum",
+                                                        "sexo": "M",
+                                                        "filhos": [
+                                                          {
+                                                            "nome": "Hilquias",
+                                                            "sexo": "M",
+                                                            "filhos": [
+                                                              {
+                                                                "nome": "Azarias",
+                                                                "sexo": "M",
+                                                                "filhos": [
+                                                                  {
+                                                                    "nome": "Seraías",
+                                                                    "sexo": "M",
+                                                                    "filhos": [
+                                                                      {
+                                                                        "nome": "Esdras",
+                                                                        "sexo": "M",
+                                                                        "nota": "Escriba versado na lei de Moisés"
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ed_8_1-14",
+      "titulo": "Lista dos que retornaram com Esdras",
+      "referencia": "Ed 8:1-14",
+      "tipo": "lista",
+      "contexto": "Retorno sob Artaxerxes",
+      "familias": [
+        {"familia": "Filhos de Finéias", "chefe": "Gérson"},
+        {"familia": "Filhos de Itamar", "chefe": "Daniel"},
+        {"familia": "Filhos de Davi", "chefe": "Hatus"},
+        {"familia": "Filhos de Secanias (de Parós)", "chefe": "Zacarias", "total_homens": 150},
+        {"familia": "Filhos de Paate-Moabe", "chefe": "Elioenai, filho de Zeraías", "total_homens": 200},
+        {"familia": "Filhos de Secanias", "chefe": "Ben-Jaziel", "total_homens": 300},
+        {"familia": "Filhos de Adim", "chefe": "Ebede, filho de Jônatas", "total_homens": 50},
+        {"familia": "Filhos de Elão", "chefe": "Jesaías, filho de Atalias", "total_homens": 70},
+        {"familia": "Filhos de Sefatias", "chefe": "Zebadias, filho de Micael", "total_homens": 80},
+        {"familia": "Filhos de Joabe", "chefe": "Obadias, filho de Jeiel", "total_homens": 218},
+        {"familia": "Filhos de Selomite", "chefe": "Ben-Josifias", "total_homens": 160},
+        {"familia": "Filhos de Bebai", "chefe": "Zacarias, filho de Bebai", "total_homens": 28},
+        {"familia": "Filhos de Azgade", "chefe": "Joanã, filho de Hacatã", "total_homens": 110},
+        {"familia": "Filhos de Adonicão (últimos)", "chefes": ["Elifelete", "Jeiel", "Semaías"], "total_homens": 60},
+        {"familia": "Filhos de Bigvai", "chefes": ["Utai", "Zabude"], "total_homens": 70}
+      ]
+    },
+    {
+      "id": "ed_8_15-20",
+      "titulo": "Lista dos levitas e servos do templo",
+      "referencia": "Ed 8:15-20",
+      "tipo": "lista",
+      "contexto": "Levitas recrutados em Casifia",
+      "levitas": [
+        {"nome": "Serebias", "nota": "Homem entendido, dos filhos de Mali"},
+        {"nome": "Hasabias"},
+        {"nome": "Jesaías", "nota": "Dos filhos de Merari"}
+      ],
+      "total_levitas_irmaos": 20,
+      "netineus": {
+        "nota": "Dados por Davi e príncipes para o serviço dos levitas",
+        "total": 220,
+        "nota_adicional": "Todos designados por nome"
+      }
+    },
+    {
+      "id": "ed_10_18-44",
+      "titulo": "Lista dos que se casaram com mulheres estrangeiras",
+      "referencia": "Ed 10:18-44",
+      "tipo": "lista",
+      "contexto": "Homens que se separaram de suas mulheres estrangeiras",
+      "sacerdotes": {
+        "filhos_jesua": ["Maaseías", "Eliezer", "Jaribe", "Gedalias"],
+        "filhos_imer": ["Hanani", "Zebadias"],
+        "filhos_harim": ["Maaseías", "Elias", "Semaías", "Jeiel", "Uzias"],
+        "filhos_pasur": ["Elioenai", "Maaseías", "Ismael", "Netanel", "Jozabade", "Elasa"]
+      },
+      "levitas": ["Jozabade", "Simei", "Quelaías (Quelita)", "Petaías", "Judá", "Eliezer"],
+      "cantores": ["Eliasibe"],
+      "porteiros": ["Salum", "Telém", "Uri"],
+      "israelitas": {
+        "filhos_paros": ["Ramias", "Jezias", "Malquias", "Miamim", "Eleazar", "Malquias", "Benaías"],
+        "filhos_elao": ["Matanias", "Zacarias", "Jeiel", "Abdi", "Jeremote", "Elias"],
+        "filhos_zatu": ["Elioenai", "Eliasibe", "Matanias", "Jeremote", "Zabade", "Aziza"],
+        "filhos_bebai": ["Joanã", "Hananias", "Zabai", "Atlai"],
+        "filhos_bani": ["Mesulão", "Maluque", "Adaías", "Jasube", "Seal", "Ramote"],
+        "filhos_paate_moabe": ["Adna", "Quelal", "Benaías", "Maaseías", "Matanias", "Bezalel", "Binui", "Manassés"],
+        "filhos_harim": ["Eliezer", "Issias", "Malquias", "Semaías", "Simeão", "Benjamim", "Maluque", "Semarias"],
+        "filhos_hasum": ["Matenai", "Matatá", "Zabade", "Elifelete", "Jeremai", "Manassés", "Simei"],
+        "filhos_bani": ["Maadai", "Anrão", "Uel", "Benaías", "Bedias", "Queluí", "Vanias", "Meremote", "Eliasibe", "Matanias", "Matenai", "Jaasu"],
+        "filhos_binui": ["Simei", "Selemias", "Natã", "Adaías", "Macnadebai", "Sasai", "Sarai", "Azareel", "Selemias", "Semarias", "Salum", "Amarias", "José"],
+        "filhos_nebo": ["Jeiel", "Matitias", "Zabade", "Zebina", "Jadau", "Joel", "Benaías"]
+      }
+    }
+  ]
+}

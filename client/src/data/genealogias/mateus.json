@@ -1,0 +1,304 @@
+{
+  "livro": "Mateus",
+  "genealogias": [
+    {
+      "id": "mt_1_1-17",
+      "titulo": "Genealogia de Jesus Cristo, filho de Davi, filho de Abraão",
+      "referencia": "Mt 1:1-17",
+      "tipo": "linear_descendente",
+      "perspectiva": "Legal/Real - Linhagem de José (pai adotivo)",
+      "estrutura": "3 grupos de 14 gerações",
+      "arvore": {
+        "nome": "Abraão",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Isaque",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Jacó",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Judá",
+                    "sexo": "M",
+                    "nota": "E seus irmãos",
+                    "filhos": [
+                      {
+                        "nome": "Perez",
+                        "sexo": "M",
+                        "mae": "Tamar",
+                        "filhos": [
+                          {
+                            "nome": "Esrom",
+                            "sexo": "M",
+                            "filhos": [
+                              {
+                                "nome": "Arão",
+                                "sexo": "M",
+                                "filhos": [
+                                  {
+                                    "nome": "Aminadabe",
+                                    "sexo": "M",
+                                    "filhos": [
+                                      {
+                                        "nome": "Naassom",
+                                        "sexo": "M",
+                                        "filhos": [
+                                          {
+                                            "nome": "Salmom",
+                                            "sexo": "M",
+                                            "filhos": [
+                                              {
+                                                "nome": "Boaz",
+                                                "sexo": "M",
+                                                "mae": "Raabe",
+                                                "filhos": [
+                                                  {
+                                                    "nome": "Obede",
+                                                    "sexo": "M",
+                                                    "mae": "Rute",
+                                                    "filhos": [
+                                                      {
+                                                        "nome": "Jessé",
+                                                        "sexo": "M",
+                                                        "filhos": [
+                                                          {
+                                                            "nome": "Davi",
+                                                            "sexo": "M",
+                                                            "titulo": "O Rei",
+                                                            "nota": "Fim do primeiro grupo de 14 gerações"
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "nome": "Zerá",
+                        "sexo": "M",
+                        "mae": "Tamar"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "segundo_grupo": {
+        "titulo": "De Davi ao Cativeiro Babilônico",
+        "nota": "14 gerações",
+        "arvore": {
+          "nome": "Davi",
+          "sexo": "M",
+          "filhos": [
+            {
+              "nome": "Salomão",
+              "sexo": "M",
+              "mae": "A que fora mulher de Urias (Bate-Seba)",
+              "filhos": [
+                {
+                  "nome": "Roboão",
+                  "sexo": "M",
+                  "filhos": [
+                    {
+                      "nome": "Abias",
+                      "sexo": "M",
+                      "filhos": [
+                        {
+                          "nome": "Asa",
+                          "sexo": "M",
+                          "filhos": [
+                            {
+                              "nome": "Josafá",
+                              "sexo": "M",
+                              "filhos": [
+                                {
+                                  "nome": "Jorão",
+                                  "sexo": "M",
+                                  "filhos": [
+                                    {
+                                      "nome": "Uzias",
+                                      "sexo": "M",
+                                      "filhos": [
+                                        {
+                                          "nome": "Jotão",
+                                          "sexo": "M",
+                                          "filhos": [
+                                            {
+                                              "nome": "Acaz",
+                                              "sexo": "M",
+                                              "filhos": [
+                                                {
+                                                  "nome": "Ezequias",
+                                                  "sexo": "M",
+                                                  "filhos": [
+                                                    {
+                                                      "nome": "Manassés",
+                                                      "sexo": "M",
+                                                      "filhos": [
+                                                        {
+                                                          "nome": "Amom",
+                                                          "sexo": "M",
+                                                          "filhos": [
+                                                            {
+                                                              "nome": "Josias",
+                                                              "sexo": "M",
+                                                              "filhos": [
+                                                                {
+                                                                  "nome": "Jeconias",
+                                                                  "sexo": "M",
+                                                                  "nota": "E seus irmãos, no tempo da deportação para Babilônia"
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "terceiro_grupo": {
+        "titulo": "Do Cativeiro Babilônico a Cristo",
+        "nota": "14 gerações",
+        "arvore": {
+          "nome": "Jeconias",
+          "sexo": "M",
+          "nota": "Depois da deportação para Babilônia",
+          "filhos": [
+            {
+              "nome": "Salatiel",
+              "sexo": "M",
+              "filhos": [
+                {
+                  "nome": "Zorobabel",
+                  "sexo": "M",
+                  "filhos": [
+                    {
+                      "nome": "Abiúde",
+                      "sexo": "M",
+                      "filhos": [
+                        {
+                          "nome": "Eliaquim",
+                          "sexo": "M",
+                          "filhos": [
+                            {
+                              "nome": "Azor",
+                              "sexo": "M",
+                              "filhos": [
+                                {
+                                  "nome": "Sadoque",
+                                  "sexo": "M",
+                                  "filhos": [
+                                    {
+                                      "nome": "Aquim",
+                                      "sexo": "M",
+                                      "filhos": [
+                                        {
+                                          "nome": "Eliúde",
+                                          "sexo": "M",
+                                          "filhos": [
+                                            {
+                                              "nome": "Eleazar",
+                                              "sexo": "M",
+                                              "filhos": [
+                                                {
+                                                  "nome": "Matã",
+                                                  "sexo": "M",
+                                                  "filhos": [
+                                                    {
+                                                      "nome": "Jacó",
+                                                      "sexo": "M",
+                                                      "filhos": [
+                                                        {
+                                                          "nome": "José",
+                                                          "sexo": "M",
+                                                          "titulo": "Esposo de Maria",
+                                                          "filhos": [
+                                                            {
+                                                              "nome": "Jesus",
+                                                              "sexo": "M",
+                                                              "titulo": "Chamado Cristo",
+                                                              "mae": "Maria",
+                                                              "nota": "Nascido de Maria, da qual nasceu Jesus, que se chama o Cristo"
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "mulheres_mencionadas": [
+        {"nome": "Tamar", "contexto": "Mãe de Perez e Zerá por Judá"},
+        {"nome": "Raabe", "contexto": "Mãe de Boaz"},
+        {"nome": "Rute", "contexto": "Mãe de Obede"},
+        {"nome": "Bate-Seba", "contexto": "A que fora mulher de Urias, mãe de Salomão"},
+        {"nome": "Maria", "contexto": "Mãe de Jesus"}
+      ],
+      "resumo": {
+        "de_abraao_a_davi": 14,
+        "de_davi_ao_cativeiro": 14,
+        "do_cativeiro_a_cristo": 14,
+        "total": 42
+      }
+    }
+  ]
+}

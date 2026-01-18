@@ -1,0 +1,82 @@
+{
+  "livro": "Números",
+  "genealogias": [
+    {
+      "id": "nm_3_14-39",
+      "titulo": "Genealogia dos levitas",
+      "referencia": "Nm 3:14-39",
+      "tipo": "censo_levitas",
+      "criterio": "Todo macho de um mês para cima",
+      "familias": [
+        {
+          "nome": "Gérson",
+          "sexo": "M",
+          "pai": "Levi",
+          "posicao_acampamento": "Oeste do tabernáculo",
+          "lider": "Eliasafe, filho de Lael",
+          "total": 7500,
+          "filhos": [
+            {"nome": "Libni", "sexo": "M"},
+            {"nome": "Simei", "sexo": "M"}
+          ],
+          "responsabilidade": "Tabernáculo, tenda, cobertura, reposteiro da porta, cortinas do pátio, reposteiro da porta do pátio, cordas"
+        },
+        {
+          "nome": "Coate",
+          "sexo": "M",
+          "pai": "Levi",
+          "posicao_acampamento": "Sul do tabernáculo",
+          "lider": "Elizafã, filho de Uziel",
+          "total": 8600,
+          "filhos": [
+            {"nome": "Anrão", "sexo": "M"},
+            {"nome": "Izar", "sexo": "M"},
+            {"nome": "Hebrom", "sexo": "M"},
+            {"nome": "Uziel", "sexo": "M"}
+          ],
+          "responsabilidade": "Arca, mesa, candelabro, altares, utensílios do santuário, véu"
+        },
+        {
+          "nome": "Merari",
+          "sexo": "M",
+          "pai": "Levi",
+          "posicao_acampamento": "Norte do tabernáculo",
+          "lider": "Zuriel, filho de Abiail",
+          "total": 6200,
+          "filhos": [
+            {"nome": "Mali", "sexo": "M"},
+            {"nome": "Musi", "sexo": "M"}
+          ],
+          "responsabilidade": "Tábuas do tabernáculo, travessões, colunas, bases, utensílios, colunas do pátio, bases, estacas, cordas"
+        }
+      ],
+      "total_levitas": 22000,
+      "nota": "Moisés e Arão acampavam a leste, diante da tenda da congregação"
+    },
+    {
+      "id": "nm_4_1-49",
+      "titulo": "Famílias de Coate, Gérson e Merari",
+      "referencia": "Nm 4:1-49",
+      "tipo": "censo_servico",
+      "criterio": "Homens de 30 a 50 anos para o serviço",
+      "familias": [
+        {
+          "familia": "Coatitas",
+          "total_servico": 2750,
+          "funcao": "Carregar os objetos santíssimos"
+        },
+        {
+          "familia": "Gersonitas",
+          "total_servico": 2630,
+          "funcao": "Carregar as cortinas e coberturas"
+        },
+        {
+          "familia": "Meraritas",
+          "total_servico": 3200,
+          "funcao": "Carregar as tábuas e estruturas"
+        }
+      ],
+      "total_servico": 8580
+    }
+  ]
+}

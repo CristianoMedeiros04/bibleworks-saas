@@ -1,0 +1,357 @@
+{
+  "livro": "Neemias",
+  "genealogias": [
+    {
+      "id": "ne_3_1-32",
+      "titulo": "Construtores do muro de Jerusalém",
+      "referencia": "Ne 3:1-32",
+      "tipo": "lista",
+      "contexto": "Reconstrução do muro sob Neemias",
+      "secoes": [
+        {
+          "secao": "Porta das Ovelhas",
+          "construtores": [
+            {"nome": "Eliasibe", "titulo": "Sumo sacerdote", "grupo": "Sacerdotes"},
+            {"nome": "Meremote", "pai": "Urias", "avo": "Coz"},
+            {"nome": "Mesulão", "pai": "Berequias", "avo": "Mesezabel"},
+            {"nome": "Zadoque", "pai": "Baaná"}
+          ]
+        },
+        {
+          "secao": "Porta do Peixe",
+          "construtores": [
+            {"grupo": "Filhos de Hassenaá"}
+          ]
+        },
+        {
+          "secao": "Porta Velha",
+          "construtores": [
+            {"nome": "Joiada", "pai": "Paséia"},
+            {"nome": "Mesulão", "pai": "Besodias"}
+          ]
+        },
+        {
+          "secao": "Diversas seções",
+          "construtores": [
+            {"nome": "Melatias, o gibeonita"},
+            {"nome": "Jadom, o meronotita"},
+            {"nome": "Homens de Gibeom e Mispa"},
+            {"nome": "Uziel", "pai": "Haraías", "profissao": "Ourives"},
+            {"nome": "Hananias", "profissao": "Perfumista"},
+            {"nome": "Refaías", "pai": "Hur", "titulo": "Governador de metade de Jerusalém"},
+            {"nome": "Jedaías", "pai": "Harumafe"},
+            {"nome": "Hatus", "pai": "Hasabneías"},
+            {"nome": "Malquias", "pai": "Harim"},
+            {"nome": "Hassube", "pai": "Paate-Moabe"},
+            {"nome": "Salum", "pai": "Haloés", "titulo": "Governador de metade de Jerusalém", "nota": "Ele e suas filhas"}
+          ]
+        },
+        {
+          "secao": "Porta do Vale",
+          "construtores": [
+            {"nome": "Hanum"},
+            {"grupo": "Habitantes de Zanoa"}
+          ]
+        },
+        {
+          "secao": "Porta do Monturo",
+          "construtores": [
+            {"nome": "Malquias", "pai": "Recabe", "titulo": "Governador do distrito de Bete-Haquerém"}
+          ]
+        },
+        {
+          "secao": "Porta da Fonte",
+          "construtores": [
+            {"nome": "Salum", "pai": "Col-Hozé", "titulo": "Governador do distrito de Mispa"}
+          ]
+        },
+        {
+          "secao": "Outras seções",
+          "construtores": [
+            {"nome": "Neemias", "pai": "Azbuque", "titulo": "Governador de metade de Bete-Zur"},
+            {"nome": "Levitas sob Reum", "pai": "Bani"},
+            {"nome": "Hasabias", "titulo": "Governador de metade de Queila"},
+            {"nome": "Bavai", "pai": "Henadade", "titulo": "Governador de metade de Queila"},
+            {"nome": "Ezer", "pai": "Jesua", "titulo": "Governador de Mispa"},
+            {"nome": "Baruque", "pai": "Zabai"},
+            {"nome": "Meremote", "pai": "Urias", "avo": "Coz"},
+            {"nome": "Sacerdotes do vale"},
+            {"nome": "Benjamim e Hassube"},
+            {"nome": "Azarias", "pai": "Maaseías", "avo": "Ananias"},
+            {"nome": "Binui", "pai": "Henadade"},
+            {"nome": "Palal", "pai": "Uzai"},
+            {"nome": "Pedaías", "pai": "Parós"},
+            {"nome": "Netineus de Ofel"},
+            {"nome": "Zadoque", "pai": "Imer"},
+            {"nome": "Semaías", "pai": "Secanias", "titulo": "Guarda da Porta Oriental"},
+            {"nome": "Hananias", "pai": "Selemias"},
+            {"nome": "Hanum", "nota": "Sexto filho de Zalafe"},
+            {"nome": "Mesulão", "pai": "Berequias"},
+            {"nome": "Malquias", "profissao": "Ourives"},
+            {"grupo": "Ourives e comerciantes"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ne_7_5-73",
+      "titulo": "Lista dos exilados que retornaram",
+      "referencia": "Ne 7:5-73",
+      "tipo": "censo",
+      "nota": "Paralelo a Esdras 2, com pequenas variações",
+      "lideres": [
+        {"nome": "Zorobabel"},
+        {"nome": "Jesua"},
+        {"nome": "Neemias"},
+        {"nome": "Azarias"},
+        {"nome": "Raamias"},
+        {"nome": "Naamani"},
+        {"nome": "Mordecai"},
+        {"nome": "Bilsã"},
+        {"nome": "Misperete"},
+        {"nome": "Bigvai"},
+        {"nome": "Neum"},
+        {"nome": "Baaná"}
+      ],
+      "familias_por_ancestral": [
+        {"familia": "Filhos de Parós", "total": 2172},
+        {"familia": "Filhos de Sefatias", "total": 372},
+        {"familia": "Filhos de Ará", "total": 652},
+        {"familia": "Filhos de Paate-Moabe (de Jesua e Joabe)", "total": 2818},
+        {"familia": "Filhos de Elão", "total": 1254},
+        {"familia": "Filhos de Zatu", "total": 845},
+        {"familia": "Filhos de Zacai", "total": 760},
+        {"familia": "Filhos de Binui", "total": 648},
+        {"familia": "Filhos de Bebai", "total": 628},
+        {"familia": "Filhos de Azgade", "total": 2322},
+        {"familia": "Filhos de Adonicão", "total": 667},
+        {"familia": "Filhos de Bigvai", "total": 2067},
+        {"familia": "Filhos de Adim", "total": 655},
+        {"familia": "Filhos de Ater (de Ezequias)", "total": 98},
+        {"familia": "Filhos de Hasum", "total": 328},
+        {"familia": "Filhos de Bezai", "total": 324},
+        {"familia": "Filhos de Harife", "total": 112},
+        {"familia": "Filhos de Gibeom", "total": 95}
+      ],
+      "familias_por_cidade": [
+        {"cidade": "Belém e Netofa", "total": 188},
+        {"cidade": "Anatote", "total": 128},
+        {"cidade": "Bete-Azmavete", "total": 42},
+        {"cidade": "Quiriate-Jearim, Quefira e Beerote", "total": 743},
+        {"cidade": "Ramá e Geba", "total": 621},
+        {"cidade": "Micmás", "total": 122},
+        {"cidade": "Betel e Ai", "total": 123},
+        {"cidade": "Outro Nebo", "total": 52},
+        {"cidade": "Outro Elão", "total": 1254},
+        {"cidade": "Harim", "total": 320},
+        {"cidade": "Jericó", "total": 345},
+        {"cidade": "Lode, Hadide e Ono", "total": 721},
+        {"cidade": "Senaá", "total": 3930}
+      ],
+      "sacerdotes": [
+        {"familia": "Filhos de Jedaías (da casa de Jesua)", "total": 973},
+        {"familia": "Filhos de Imer", "total": 1052},
+        {"familia": "Filhos de Pasur", "total": 1247},
+        {"familia": "Filhos de Harim", "total": 1017}
+      ],
+      "levitas": [
+        {"familia": "Filhos de Jesua (de Cadmiel, de Hodeva)", "total": 74}
+      ],
+      "cantores": [
+        {"familia": "Filhos de Asafe", "total": 148}
+      ],
+      "porteiros": [
+        {"familias": ["Salum", "Ater", "Talmom", "Acube", "Hatita", "Sobai"], "total": 138}
+      ],
+      "totais": {
+        "congregacao_total": 42360,
+        "servos_servas": 7337,
+        "cantores_cantoras": 245
+      }
+    },
+    {
+      "id": "ne_10_1-27",
+      "titulo": "Signatários da aliança",
+      "referencia": "Ne 10:1-27",
+      "tipo": "lista",
+      "contexto": "Renovação da aliança após leitura da Lei",
+      "governador": {"nome": "Neemias", "pai": "Hacalias"},
+      "sacerdotes": [
+        "Seraías", "Azarias", "Jeremias", "Pasur", "Amarias", "Malquias",
+        "Hatus", "Sebanias", "Maluque", "Harim", "Meremote", "Obadias",
+        "Daniel", "Ginetom", "Baruque", "Mesulão", "Abias", "Miamim",
+        "Maazias", "Bilgai", "Semaías"
+      ],
+      "levitas": [
+        "Jesua, filho de Azanias", "Binui (dos filhos de Henadade)", "Cadmiel",
+        "Sebanias", "Hodias", "Quelita", "Pelaías", "Hanã", "Mica",
+        "Reobe", "Hasabias", "Zacur", "Serebias", "Sebanias", "Hodias",
+        "Bani", "Beninu"
+      ],
+      "chefes_do_povo": [
+        "Parós", "Paate-Moabe", "Elão", "Zatu", "Bani", "Buni",
+        "Azgade", "Bebai", "Adonias", "Bigvai", "Adim", "Ater",
+        "Ezequias", "Azur", "Hodias", "Hasum", "Bezai", "Harife",
+        "Anatote", "Nebai", "Magpias", "Mesulão", "Hezir", "Mesezabel",
+        "Zadoque", "Jadua", "Pelatias", "Hanã", "Anaías", "Oséias",
+        "Hananias", "Hassube", "Haloés", "Pilá", "Sobeque", "Reum",
+        "Hasabná", "Maaseías", "Aías", "Hanã", "Anã", "Maluc",
+        "Harim", "Baaná"
+      ]
+    },
+    {
+      "id": "ne_11_1-24",
+      "titulo": "Habitantes de Jerusalém",
+      "referencia": "Ne 11:1-24",
+      "tipo": "lista",
+      "contexto": "Repovoamento de Jerusalém",
+      "judeus": [
+        {
+          "nome": "Ataías",
+          "linhagem": "Uzias > Zacarias > Amarias > Sefatias > Maalalel, dos filhos de Perez",
+          "total_perez": 468
+        },
+        {
+          "nome": "Maaseías",
+          "linhagem": "Baruque > Col-Hozé > Hazaías > Adaías > Joiaribe > Zacarias, dos silonitas"
+        }
+      ],
+      "benjamitas": [
+        {
+          "nome": "Salu",
+          "linhagem": "Mesulão > Joede > Pedaías > Colaías > Maaseías > Itiel > Jesaías"
+        },
+        {"nome": "Gabai"},
+        {"nome": "Salai"}
+      ],
+      "total_benjamitas": 928,
+      "superintendente_benjamitas": {"nome": "Joel", "pai": "Zicri"},
+      "segundo_superintendente": {"nome": "Judá", "pai": "Hassenua"},
+      "sacerdotes": [
+        {"nome": "Jedaías", "pai": "Joiaribe"},
+        {"nome": "Jaquim"},
+        {
+          "nome": "Seraías",
+          "linhagem": "Hilquias > Mesulão > Zadoque > Meraiote > Aitube",
+          "titulo": "Maioral da casa de Deus"
+        }
+      ],
+      "total_sacerdotes_servico": 822,
+      "outros_sacerdotes": [
+        {"nome": "Adaías", "linhagem": "Jeroão > Pelaías > Ansi > Zacarias > Pasur > Malquias", "total": 242},
+        {"nome": "Amassai", "linhagem": "Azareel > Aazai > Mesilemote > Imer", "total": 128}
+      ],
+      "superintendente_sacerdotes": {"nome": "Zabdiel", "pai": "Gedolim"},
+      "levitas": [
+        {"nome": "Semaías", "linhagem": "Hassube > Azricão > Hasabias > Buni"},
+        {"nome": "Sabetai"},
+        {"nome": "Jozabade", "nota": "Superintendentes das obras exteriores"},
+        {"nome": "Matanias", "linhagem": "Mica > Zabdi > Asafe", "funcao": "Dirigia o louvor na oração"},
+        {"nome": "Bacbuquias", "nota": "Segundo entre seus irmãos"},
+        {"nome": "Abda", "linhagem": "Samua > Galal > Jedutum"}
+      ],
+      "total_levitas": 284,
+      "porteiros": [
+        {"nome": "Acube"},
+        {"nome": "Talmom"}
+      ],
+      "total_porteiros": 172,
+      "superintendente_levitas": {"nome": "Uzi", "linhagem": "Bani > Hasabias > Matanias > Mica, dos filhos de Asafe"},
+      "nota": "Havia ordem do rei sobre os cantores para cada dia"
+    },
+    {
+      "id": "ne_11_25-36",
+      "titulo": "Aldeias de Judá e Benjamim",
+      "referencia": "Ne 11:25-36",
+      "tipo": "lista_territorial",
+      "aldeias_juda": [
+        "Quiriate-Arba", "Dibom", "Jecabzeel", "Jesua", "Molada", "Bete-Pelete",
+        "Hazar-Sual", "Berseba", "Ziclague", "Meconá", "En-Rimom", "Zorá",
+        "Jarmute", "Zanoa", "Adulão", "Laquis", "Azeca"
+      ],
+      "aldeias_benjamim": [
+        "Geba", "Micmás", "Aija", "Betel", "Anatote", "Nobe", "Ananias",
+        "Hazor", "Ramá", "Gitaim", "Hadide", "Zeboim", "Nebalate", "Lode", "Ono"
+      ],
+      "nota": "Algumas divisões dos levitas de Judá foram anexadas a Benjamim"
+    },
+    {
+      "id": "ne_12_1-26",
+      "titulo": "Sacerdotes e levitas que retornaram",
+      "referencia": "Ne 12:1-26",
+      "tipo": "lista",
+      "sacerdotes_com_zorobabel": [
+        "Seraías", "Jeremias", "Esdras", "Amarias", "Maluque", "Hatus",
+        "Secanias", "Reum", "Meremote", "Ido", "Ginetoi", "Abias",
+        "Miamim", "Maadias", "Bilga", "Semaías", "Joiaribe", "Jedaías",
+        "Salu", "Amoque", "Hilquias", "Jedaías"
+      ],
+      "levitas_com_zorobabel": [
+        {"nome": "Jesua"},
+        {"nome": "Binui"},
+        {"nome": "Cadmiel"},
+        {"nome": "Serebias"},
+        {"nome": "Judá"},
+        {"nome": "Matanias", "nota": "Dirigia os cânticos de louvor"}
+      ],
+      "sumos_sacerdotes": {
+        "linhagem": [
+          {"nome": "Jesua", "filho": "Joiaquim"},
+          {"nome": "Joiaquim", "filho": "Eliasibe"},
+          {"nome": "Eliasibe", "filho": "Joiada"},
+          {"nome": "Joiada", "filho": "Jônatas"},
+          {"nome": "Jônatas", "filho": "Jadua"}
+        ]
+      },
+      "chefes_sacerdotais_joiaquim": [
+        {"familia": "Seraías", "chefe": "Meraías"},
+        {"familia": "Jeremias", "chefe": "Hananias"},
+        {"familia": "Esdras", "chefe": "Mesulão"},
+        {"familia": "Amarias", "chefe": "Joanã"},
+        {"familia": "Meluqui", "chefe": "Jônatas"},
+        {"familia": "Sebanias", "chefe": "José"},
+        {"familia": "Harim", "chefe": "Adna"},
+        {"familia": "Meraiote", "chefe": "Helcai"},
+        {"familia": "Ido", "chefe": "Zacarias"},
+        {"familia": "Ginetom", "chefe": "Mesulão"},
+        {"familia": "Abias", "chefe": "Zicri"},
+        {"familia": "Miniamim", "chefe": "..."},
+        {"familia": "Moadias", "chefe": "Piltai"},
+        {"familia": "Bilga", "chefe": "Samua"},
+        {"familia": "Semaías", "chefe": "Jônatas"},
+        {"familia": "Joiaribe", "chefe": "Matenai"},
+        {"familia": "Jedaías", "chefe": "Uzi"},
+        {"familia": "Salai", "chefe": "Calai"},
+        {"familia": "Amoque", "chefe": "Éber"},
+        {"familia": "Hilquias", "chefe": "Hasabias"},
+        {"familia": "Jedaías", "chefe": "Netanel"}
+      ],
+      "chefes_levitas_eliasibe": [
+        "Hasabias", "Serebias", "Jesua, filho de Cadmiel"
+      ],
+      "porteiros": ["Matanias", "Bacbuquias", "Obadias", "Mesulão", "Talmom", "Acube"]
+    },
+    {
+      "id": "ne_12_27-43",
+      "titulo": "Dedicação do muro",
+      "referencia": "Ne 12:27-43",
+      "tipo": "lista",
+      "contexto": "Cerimônia de dedicação do muro",
+      "procissao_sul": {
+        "lider": "Esdras",
+        "participantes": [
+          "Hosaías", "Metade dos príncipes de Judá",
+          "Azarias", "Esdras", "Mesulão", "Judá", "Benjamim", "Semaías", "Jeremias"
+        ],
+        "sacerdotes_com_trombetas": [
+          "Zacarias, filho de Jônatas, filho de Semaías, filho de Matanias, filho de Micaías, filho de Zacur, filho de Asafe"
+        ],
+        "irmaos_zacarias": ["Semaías", "Azareel", "Milalai", "Gilalai", "Maai", "Netanel", "Judá", "Hanani"]
+      },
+      "procissao_norte": {
+        "lider": "Neemias",
+        "participantes": ["Metade do povo", "Metade dos oficiais"]
+      }
+    }
+  ]
+}

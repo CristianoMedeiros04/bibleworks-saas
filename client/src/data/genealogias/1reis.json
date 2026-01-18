@@ -1,0 +1,135 @@
+{
+  "livro": "1 Reis",
+  "genealogias": [
+    {
+      "id": "1rs_4_1-19",
+      "titulo": "Filhos de Salomão - oficiais e governadores",
+      "referencia": "1Rs 4:1-19",
+      "tipo": "lista_administrativa",
+      "nota": "Oficiais e governadores do reino de Salomão",
+      "arvore": {
+        "nome": "Salomão",
+        "sexo": "M",
+        "pai": "Davi",
+        "mae": "Bate-Seba",
+        "nota": "Rei de todo Israel"
+      },
+      "oficiais_principais": [
+        {
+          "nome": "Azarias",
+          "pai": "Zadoque",
+          "cargo": "Sacerdote"
+        },
+        {
+          "nome": "Eliorefe",
+          "pai": "Sisa",
+          "cargo": "Secretário"
+        },
+        {
+          "nome": "Aías",
+          "pai": "Sisa",
+          "cargo": "Secretário"
+        },
+        {
+          "nome": "Josafá",
+          "pai": "Ailude",
+          "cargo": "Cronista"
+        },
+        {
+          "nome": "Benaia",
+          "pai": "Joiada",
+          "cargo": "Comandante do exército"
+        },
+        {
+          "nome": "Zadoque",
+          "cargo": "Sacerdote"
+        },
+        {
+          "nome": "Abiatar",
+          "cargo": "Sacerdote"
+        },
+        {
+          "nome": "Azarias",
+          "pai": "Natã",
+          "cargo": "Chefe dos governadores"
+        },
+        {
+          "nome": "Zabude",
+          "pai": "Natã",
+          "cargo": "Sacerdote, amigo do rei"
+        },
+        {
+          "nome": "Aisar",
+          "cargo": "Mordomo"
+        },
+        {
+          "nome": "Adoniram",
+          "pai": "Abda",
+          "cargo": "Superintendente dos trabalhadores forçados"
+        }
+      ],
+      "governadores_provinciais": [
+        {
+          "nome": "Ben-Hur",
+          "regiao": "Região montanhosa de Efraim"
+        },
+        {
+          "nome": "Ben-Dequer",
+          "regiao": "Macaz, Saalbim, Bete-Semes, Elom-Bete-Hanã"
+        },
+        {
+          "nome": "Ben-Hesede",
+          "regiao": "Arubote (Socó e toda a terra de Héfer)"
+        },
+        {
+          "nome": "Ben-Abinadabe",
+          "regiao": "Toda a região de Dor",
+          "esposa": "Tafate, filha de Salomão"
+        },
+        {
+          "nome": "Baaná",
+          "pai": "Ailude",
+          "regiao": "Taanaque, Megido, toda Bete-Seã até Abel-Meolá e além de Jocmeã"
+        },
+        {
+          "nome": "Ben-Geber",
+          "regiao": "Ramote-Gileade (vilas de Jair e região de Argobe em Basã - 60 cidades)"
+        },
+        {
+          "nome": "Ainadabe",
+          "pai": "Ido",
+          "regiao": "Maanaim"
+        },
+        {
+          "nome": "Aimaás",
+          "regiao": "Naftali",
+          "esposa": "Basemate, filha de Salomão"
+        },
+        {
+          "nome": "Baaná",
+          "pai": "Husai",
+          "regiao": "Aser e Alote"
+        },
+        {
+          "nome": "Josafá",
+          "pai": "Paruá",
+          "regiao": "Issacar"
+        },
+        {
+          "nome": "Simei",
+          "pai": "Elá",
+          "regiao": "Benjamim"
+        },
+        {
+          "nome": "Geber",
+          "pai": "Uri",
+          "regiao": "Terra de Gileade (terra de Siom, rei dos amorreus, e de Ogue, rei de Basã)"
+        }
+      ],
+      "filhas_de_salomao_mencionadas": [
+        {"nome": "Tafate", "esposo": "Ben-Abinadabe"},
+        {"nome": "Basemate", "esposo": "Aimaás"}
+      ]
+    }
+  ]
+}

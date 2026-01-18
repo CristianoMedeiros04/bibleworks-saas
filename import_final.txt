@@ -1,0 +1,11 @@
+Processing tagnt_mat_jhn.txt...
+Found 66931 data lines
+Extracted 66931 word records
+Processing tagnt_act_rev.txt...
+Found 74789 data lines
+Extracted 74789 word records
+Importing 141720 records...
+Inserted: 141720, Skipped (duplicates): 0
+✓ Total Greek words in database: 141720
+✓ Total Hebrew words in database: 76484
+✓ Import completed successfully!

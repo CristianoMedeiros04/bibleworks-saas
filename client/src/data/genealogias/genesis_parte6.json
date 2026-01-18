@@ -1,0 +1,148 @@
+{
+  "livro": "Gênesis",
+  "genealogias": [
+    {
+      "id": "gn_36_1-43",
+      "titulo": "Genealogia de Esaú/Edom",
+      "referencia": "Gn 36:1-43",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Esaú/Edom",
+        "sexo": "M",
+        "pai": "Isaque",
+        "mae": "Rebeca",
+        "esposas": [
+          {"nome": "Ada", "pai": "Elom, o heteu"},
+          {"nome": "Oolibama", "pai": "Aná", "avo": "Zibeão, o heveu"},
+          {"nome": "Basemate", "pai": "Ismael", "nota": "Irmã de Nebaiote"}
+        ],
+        "filhos": [
+          {
+            "nome": "Elifaz",
+            "sexo": "M",
+            "mae": "Ada",
+            "concubina": "Timna",
+            "filhos": [
+              {"nome": "Temã", "sexo": "M"},
+              {"nome": "Omar", "sexo": "M"},
+              {"nome": "Zefô", "sexo": "M"},
+              {"nome": "Gaetã", "sexo": "M"},
+              {"nome": "Quenaz", "sexo": "M"},
+              {"nome": "Amaleque", "sexo": "M", "mae": "Timna (concubina)"}
+            ]
+          },
+          {
+            "nome": "Reuel",
+            "sexo": "M",
+            "mae": "Basemate",
+            "filhos": [
+              {"nome": "Naate", "sexo": "M"},
+              {"nome": "Zerá", "sexo": "M"},
+              {"nome": "Samá", "sexo": "M"},
+              {"nome": "Mizá", "sexo": "M"}
+            ]
+          },
+          {"nome": "Jeús", "sexo": "M", "mae": "Oolibama"},
+          {"nome": "Jalão", "sexo": "M", "mae": "Oolibama"},
+          {"nome": "Corá", "sexo": "M", "mae": "Oolibama"}
+        ]
+      },
+      "chefes_de_edom": [
+        {"nome": "Temã", "descendente_de": "Elifaz"},
+        {"nome": "Omar", "descendente_de": "Elifaz"},
+        {"nome": "Zefô", "descendente_de": "Elifaz"},
+        {"nome": "Quenaz", "descendente_de": "Elifaz"},
+        {"nome": "Corá", "descendente_de": "Elifaz"},
+        {"nome": "Gaetã", "descendente_de": "Elifaz"},
+        {"nome": "Amaleque", "descendente_de": "Elifaz"},
+        {"nome": "Naate", "descendente_de": "Reuel"},
+        {"nome": "Zerá", "descendente_de": "Reuel"},
+        {"nome": "Samá", "descendente_de": "Reuel"},
+        {"nome": "Mizá", "descendente_de": "Reuel"},
+        {"nome": "Jeús", "descendente_de": "Oolibama"},
+        {"nome": "Jalão", "descendente_de": "Oolibama"},
+        {"nome": "Corá", "descendente_de": "Oolibama"}
+      ],
+      "filhos_de_seir_horeu": {
+        "nome": "Seir",
+        "sexo": "M",
+        "nota": "Habitantes originais da terra de Edom",
+        "filhos": [
+          {
+            "nome": "Lotã",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Hori", "sexo": "M"},
+              {"nome": "Hemã", "sexo": "M"}
+            ],
+            "irma": "Timna"
+          },
+          {
+            "nome": "Sobal",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Alvã", "sexo": "M"},
+              {"nome": "Manaate", "sexo": "M"},
+              {"nome": "Ebal", "sexo": "M"},
+              {"nome": "Sefô", "sexo": "M"},
+              {"nome": "Onã", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Zibeão",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Aiá", "sexo": "M"},
+              {"nome": "Aná", "sexo": "M", "nota": "Achou as fontes termais no deserto"}
+            ]
+          },
+          {
+            "nome": "Aná",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Disom", "sexo": "M"},
+              {"nome": "Oolibama", "sexo": "F"}
+            ]
+          },
+          {
+            "nome": "Disom",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Hendã", "sexo": "M"},
+              {"nome": "Esbã", "sexo": "M"},
+              {"nome": "Itrã", "sexo": "M"},
+              {"nome": "Querã", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Eser",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Bilã", "sexo": "M"},
+              {"nome": "Zaavã", "sexo": "M"},
+              {"nome": "Acã", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Disã",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Uz", "sexo": "M"},
+              {"nome": "Arã", "sexo": "M"}
+            ]
+          }
+        ]
+      },
+      "reis_de_edom": [
+        {"nome": "Belá", "pai": "Beor", "cidade": "Dinabá"},
+        {"nome": "Jobabe", "pai": "Zerá", "cidade": "Bozra"},
+        {"nome": "Husã", "terra": "Terra dos temanitas"},
+        {"nome": "Hadade", "pai": "Bedade", "cidade": "Avite", "nota": "Derrotou os midianitas no campo de Moabe"},
+        {"nome": "Samlá", "cidade": "Masreca"},
+        {"nome": "Saul", "cidade": "Reobote junto ao rio"},
+        {"nome": "Baal-Hanã", "pai": "Acbor"},
+        {"nome": "Hadar", "cidade": "Paú", "esposa": "Meetabel", "sogro": "Matrede", "sogra": "Me-Zaabe"}
+      ]
+    }
+  ]
+}

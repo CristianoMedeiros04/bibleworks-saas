@@ -1,0 +1,115 @@
+{
+  "livro": "Gênesis",
+  "genealogias": [
+    {
+      "id": "gn_29-30_35",
+      "titulo": "Filhos de Jacó",
+      "referencia": "Gn 29:31-30:24; 35:16-26",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Jacó/Israel",
+        "sexo": "M",
+        "esposas": ["Lia", "Raquel"],
+        "concubinas": ["Bila (serva de Raquel)", "Zilpa (serva de Lia)"],
+        "filhos": [
+          {
+            "nome": "Rúben",
+            "sexo": "M",
+            "mae": "Lia",
+            "ordem": 1,
+            "nota": "Primogênito de Jacó"
+          },
+          {
+            "nome": "Simeão",
+            "sexo": "M",
+            "mae": "Lia",
+            "ordem": 2
+          },
+          {
+            "nome": "Levi",
+            "sexo": "M",
+            "mae": "Lia",
+            "ordem": 3,
+            "nota": "Ancestral da tribo sacerdotal"
+          },
+          {
+            "nome": "Judá",
+            "sexo": "M",
+            "mae": "Lia",
+            "ordem": 4,
+            "nota": "Ancestral da linhagem real e de Jesus"
+          },
+          {
+            "nome": "Dã",
+            "sexo": "M",
+            "mae": "Bila",
+            "ordem": 5
+          },
+          {
+            "nome": "Naftali",
+            "sexo": "M",
+            "mae": "Bila",
+            "ordem": 6
+          },
+          {
+            "nome": "Gade",
+            "sexo": "M",
+            "mae": "Zilpa",
+            "ordem": 7
+          },
+          {
+            "nome": "Aser",
+            "sexo": "M",
+            "mae": "Zilpa",
+            "ordem": 8
+          },
+          {
+            "nome": "Issacar",
+            "sexo": "M",
+            "mae": "Lia",
+            "ordem": 9
+          },
+          {
+            "nome": "Zebulom",
+            "sexo": "M",
+            "mae": "Lia",
+            "ordem": 10
+          },
+          {
+            "nome": "Diná",
+            "sexo": "F",
+            "mae": "Lia",
+            "nota": "Única filha mencionada"
+          },
+          {
+            "nome": "José",
+            "sexo": "M",
+            "mae": "Raquel",
+            "ordem": 11,
+            "nota": "Filho amado de Jacó; vendido ao Egito",
+            "esposa": "Asenate (filha de Potífera, sacerdote de Om)",
+            "filhos": [
+              {
+                "nome": "Manassés",
+                "sexo": "M",
+                "nota": "Primogênito de José"
+              },
+              {
+                "nome": "Efraim",
+                "sexo": "M",
+                "nota": "Abençoado por Jacó com a mão direita"
+              }
+            ]
+          },
+          {
+            "nome": "Benjamim",
+            "sexo": "M",
+            "mae": "Raquel",
+            "ordem": 12,
+            "nota": "Raquel morreu ao dar à luz; ela o chamou Benoni, mas Jacó o chamou Benjamim"
+          }
+        ]
+      }
+    }
+  ]
+}

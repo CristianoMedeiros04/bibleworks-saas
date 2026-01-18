@@ -1,0 +1,475 @@
+{
+  "livro": "1 Crônicas",
+  "capitulo": 2,
+  "genealogias": [
+    {
+      "id": "1cr_2_1-2",
+      "titulo": "Filhos de Israel/Jacó",
+      "referencia": "1Cr 2:1-2",
+      "tipo": "lista",
+      "arvore": {
+        "nome": "Israel",
+        "sexo": "M",
+        "filhos": [
+          {"nome": "Rúben", "sexo": "M"},
+          {"nome": "Simeão", "sexo": "M"},
+          {"nome": "Levi", "sexo": "M"},
+          {"nome": "Judá", "sexo": "M"},
+          {"nome": "Issacar", "sexo": "M"},
+          {"nome": "Zebulom", "sexo": "M"},
+          {"nome": "Dã", "sexo": "M"},
+          {"nome": "José", "sexo": "M"},
+          {"nome": "Benjamim", "sexo": "M"},
+          {"nome": "Naftali", "sexo": "M"},
+          {"nome": "Gade", "sexo": "M"},
+          {"nome": "Aser", "sexo": "M"}
+        ]
+      }
+    },
+    {
+      "id": "1cr_2_3-12",
+      "titulo": "Descendentes de Judá por Tamar",
+      "referencia": "1Cr 2:3-12",
+      "tipo": "linear",
+      "arvore": {
+        "nome": "Judá",
+        "sexo": "M",
+        "esposa": "Sua, a cananeia",
+        "filhos": [
+          {"nome": "Er", "sexo": "M", "nota": "Mau aos olhos do Senhor, que o matou"},
+          {"nome": "Onã", "sexo": "M"},
+          {"nome": "Selá", "sexo": "M"},
+          {
+            "nome": "Perez",
+            "sexo": "M",
+            "mae": "Tamar",
+            "filhos": [
+              {
+                "nome": "Hezrom",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Rão",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Aminadabe",
+                        "sexo": "M",
+                        "filhos": [
+                          {
+                            "nome": "Naassom",
+                            "sexo": "M",
+                            "nota": "Príncipe dos filhos de Judá",
+                            "filhos": [
+                              {
+                                "nome": "Salma",
+                                "sexo": "M",
+                                "filhos": [
+                                  {
+                                    "nome": "Boaz",
+                                    "sexo": "M",
+                                    "filhos": [
+                                      {
+                                        "nome": "Obede",
+                                        "sexo": "M",
+                                        "filhos": [
+                                          {
+                                            "nome": "Jessé",
+                                            "sexo": "M"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"nome": "Hamul", "sexo": "M"}
+            ]
+          },
+          {"nome": "Zerá", "sexo": "M", "mae": "Tamar", "filhos": [
+            {"nome": "Zinri", "sexo": "M"},
+            {"nome": "Etã", "sexo": "M"},
+            {"nome": "Hemã", "sexo": "M"},
+            {"nome": "Calcol", "sexo": "M"},
+            {"nome": "Dara", "sexo": "M"}
+          ]}
+        ]
+      }
+    },
+    {
+      "id": "1cr_2_13-17",
+      "titulo": "Filhos de Jessé",
+      "referencia": "1Cr 2:13-17",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Jessé",
+        "sexo": "M",
+        "filhos": [
+          {"nome": "Eliabe", "sexo": "M", "nota": "Primogênito"},
+          {"nome": "Abinadabe", "sexo": "M", "ordem": 2},
+          {"nome": "Siméia", "sexo": "M", "ordem": 3},
+          {"nome": "Netanel", "sexo": "M", "ordem": 4},
+          {"nome": "Radai", "sexo": "M", "ordem": 5},
+          {"nome": "Ozém", "sexo": "M", "ordem": 6},
+          {"nome": "Davi", "sexo": "M", "ordem": 7, "nota": "Rei de Israel"},
+          {
+            "nome": "Zeruia",
+            "sexo": "F",
+            "nota": "Irmã",
+            "filhos": [
+              {"nome": "Abisai", "sexo": "M"},
+              {"nome": "Joabe", "sexo": "M"},
+              {"nome": "Asael", "sexo": "M"}
+            ]
+          },
+          {
+            "nome": "Abigail",
+            "sexo": "F",
+            "nota": "Irmã",
+            "esposo": "Jéter, o ismaelita",
+            "filhos": [
+              {"nome": "Amasa", "sexo": "M"}
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1cr_2_18-20",
+      "titulo": "Descendentes de Calebe, filho de Hezrom",
+      "referencia": "1Cr 2:18-20",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Calebe",
+        "sexo": "M",
+        "pai": "Hezrom",
+        "esposa": "Azuba",
+        "segunda_esposa": "Efrate",
+        "filhos": [
+          {"nome": "Jeriot", "sexo": "F", "mae": "Azuba"},
+          {"nome": "Jeser", "sexo": "M", "mae": "Azuba"},
+          {"nome": "Sobabe", "sexo": "M", "mae": "Azuba"},
+          {"nome": "Ardom", "sexo": "M", "mae": "Azuba"},
+          {
+            "nome": "Hur",
+            "sexo": "M",
+            "mae": "Efrate",
+            "filhos": [
+              {
+                "nome": "Uri",
+                "sexo": "M",
+                "filhos": [
+                  {"nome": "Bezalel", "sexo": "M", "nota": "Artífice do tabernáculo"}
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1cr_2_21-24",
+      "titulo": "Descendentes de Hezrom pela filha de Maquir",
+      "referencia": "1Cr 2:21-24",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Hezrom",
+        "sexo": "M",
+        "esposa": "Filha de Maquir, pai de Gileade",
+        "nota": "Casou-se com ela aos 60 anos",
+        "filhos": [
+          {
+            "nome": "Segube",
+            "sexo": "M",
+            "filhos": [
+              {
+                "nome": "Jair",
+                "sexo": "M",
+                "nota": "Tinha 23 cidades na terra de Gileade"
+              }
+            ]
+          }
+        ]
+      },
+      "nota_adicional": "Após a morte de Hezrom em Calebe-Efrata, Abia, sua esposa, deu-lhe Asur, pai de Tecoa"
+    },
+    {
+      "id": "1cr_2_25-33",
+      "titulo": "Descendentes de Jerameel",
+      "referencia": "1Cr 2:25-33",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Jerameel",
+        "sexo": "M",
+        "pai": "Hezrom",
+        "nota": "Primogênito de Hezrom",
+        "esposa": "Atara",
+        "filhos": [
+          {"nome": "Rão", "sexo": "M", "nota": "Primogênito"},
+          {"nome": "Buna", "sexo": "M"},
+          {"nome": "Orém", "sexo": "M"},
+          {"nome": "Ozém", "sexo": "M"},
+          {"nome": "Aías", "sexo": "M"},
+          {
+            "nome": "Onã",
+            "sexo": "M",
+            "mae": "Atara",
+            "filhos": [
+              {"nome": "Samai", "sexo": "M", "filhos": [
+                {"nome": "Nadabe", "sexo": "M"},
+                {"nome": "Abisur", "sexo": "M", "esposa": "Abiail", "filhos": [
+                  {"nome": "Abã", "sexo": "M"},
+                  {"nome": "Molide", "sexo": "M"}
+                ]}
+              ]},
+              {"nome": "Jada", "sexo": "M", "filhos": [
+                {"nome": "Jéter", "sexo": "M", "nota": "Morreu sem filhos"},
+                {"nome": "Jônatas", "sexo": "M", "filhos": [
+                  {"nome": "Pelete", "sexo": "M"},
+                  {"nome": "Zaza", "sexo": "M"}
+                ]}
+              ]}
+            ]
+          }
+        ]
+      },
+      "nota_nadabe": "Nadabe e Abisur eram filhos de Samai. Nadabe teve filhos: Selede e Apaim. Selede morreu sem filhos."
+    },
+    {
+      "id": "1cr_2_34-41",
+      "titulo": "Descendentes de Sesã",
+      "referencia": "1Cr 2:34-41",
+      "tipo": "linear",
+      "arvore": {
+        "nome": "Sesã",
+        "sexo": "M",
+        "nota": "Não teve filhos, apenas filhas. Deu sua filha a Jarha, seu servo egípcio",
+        "filhos": [
+          {
+            "nome": "Atai",
+            "sexo": "M",
+            "pai": "Jarha (servo egípcio)",
+            "filhos": [
+              {
+                "nome": "Natã",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Zabade",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Eflal",
+                        "sexo": "M",
+                        "filhos": [
+                          {
+                            "nome": "Obede",
+                            "sexo": "M",
+                            "filhos": [
+                              {
+                                "nome": "Jeú",
+                                "sexo": "M",
+                                "filhos": [
+                                  {
+                                    "nome": "Azarias",
+                                    "sexo": "M",
+                                    "filhos": [
+                                      {
+                                        "nome": "Helez",
+                                        "sexo": "M",
+                                        "filhos": [
+                                          {
+                                            "nome": "Eleasá",
+                                            "sexo": "M",
+                                            "filhos": [
+                                              {
+                                                "nome": "Sismai",
+                                                "sexo": "M",
+                                                "filhos": [
+                                                  {
+                                                    "nome": "Salum",
+                                                    "sexo": "M",
+                                                    "filhos": [
+                                                      {
+                                                        "nome": "Jecamias",
+                                                        "sexo": "M",
+                                                        "filhos": [
+                                                          {"nome": "Elisama", "sexo": "M"}
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1cr_2_42-49",
+      "titulo": "Outro ramo de Calebe",
+      "referencia": "1Cr 2:42-49",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Calebe",
+        "sexo": "M",
+        "pai": "Hezrom",
+        "nota": "Irmão de Jerameel",
+        "filhos": [
+          {
+            "nome": "Mesa",
+            "sexo": "M",
+            "nota": "Primogênito, pai de Zife",
+            "filhos": [
+              {"nome": "Zife", "sexo": "M"},
+              {"nome": "Maressa", "sexo": "M", "nota": "Pai de Hebrom"}
+            ]
+          },
+          {
+            "nome": "Hebrom",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Corá", "sexo": "M"},
+              {"nome": "Tapua", "sexo": "M"},
+              {"nome": "Requém", "sexo": "M"},
+              {"nome": "Sema", "sexo": "M"}
+            ]
+          }
+        ]
+      },
+      "outros_descendentes": {
+        "sema": {
+          "nome": "Sema",
+          "filhos": [
+            {
+              "nome": "Raão",
+              "filhos": [{"nome": "Jorqueão", "filhos": [{"nome": "Samai"}]}]
+            }
+          ]
+        },
+        "samai": {
+          "nome": "Samai",
+          "filhos": [{"nome": "Maom", "nota": "Pai de Bete-Zur"}]
+        },
+        "efa_concubina": {
+          "nome": "Efá",
+          "relacao": "Concubina de Calebe",
+          "filhos": [
+            {"nome": "Harã", "sexo": "M"},
+            {"nome": "Mosa", "sexo": "M"},
+            {"nome": "Gazez", "sexo": "M"}
+          ]
+        },
+        "hara": {
+          "nome": "Harã",
+          "filhos": [{"nome": "Gazez", "sexo": "M"}]
+        },
+        "jadai": {
+          "nome": "Jadai",
+          "filhos": [
+            {"nome": "Regém", "sexo": "M"},
+            {"nome": "Jotão", "sexo": "M"},
+            {"nome": "Gesã", "sexo": "M"},
+            {"nome": "Pelete", "sexo": "M"},
+            {"nome": "Efá", "sexo": "M"},
+            {"nome": "Saafe", "sexo": "M"}
+          ]
+        },
+        "maaca_concubina": {
+          "nome": "Maaca",
+          "relacao": "Concubina de Calebe",
+          "filhos": [
+            {"nome": "Seber", "sexo": "M"},
+            {"nome": "Tiraná", "sexo": "M"},
+            {"nome": "Saafe", "sexo": "M", "nota": "Pai de Madmana"},
+            {"nome": "Seva", "sexo": "M", "nota": "Pai de Macbena e de Gibeá"}
+          ]
+        },
+        "filha_calebe": {
+          "nome": "Acsa",
+          "sexo": "F",
+          "nota": "Filha de Calebe"
+        }
+      }
+    },
+    {
+      "id": "1cr_2_50-55",
+      "titulo": "Descendentes de Calebe, filho de Hur",
+      "referencia": "1Cr 2:50-55",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Hur",
+        "sexo": "M",
+        "pai": "Calebe",
+        "mae": "Efrata",
+        "nota": "Primogênito de Efrata",
+        "filhos": [
+          {
+            "nome": "Sobal",
+            "sexo": "M",
+            "nota": "Pai de Quiriate-Jearim",
+            "filhos": [
+              {"nome": "Haroé", "sexo": "M"},
+              {"nome": "Metade dos manatitas", "tipo": "grupo"}
+            ]
+          },
+          {
+            "nome": "Salma",
+            "sexo": "M",
+            "nota": "Pai de Belém",
+            "filhos": [
+              {"nome": "Netofatitas", "tipo": "grupo"},
+              {"nome": "Atarote-Bete-Joabe", "tipo": "grupo"},
+              {"nome": "Metade dos manatitas", "tipo": "grupo"},
+              {"nome": "Zoritas", "tipo": "grupo"}
+            ]
+          },
+          {
+            "nome": "Harefe",
+            "sexo": "M",
+            "nota": "Pai de Bete-Gader"
+          }
+        ]
+      },
+      "familias_quiriate_jearim": [
+        {"nome": "Itritas"},
+        {"nome": "Putitas"},
+        {"nome": "Sumatitas"},
+        {"nome": "Misraítas"},
+        {"nome": "Zoratitas"},
+        {"nome": "Estaolitas"}
+      ],
+      "familias_escribas_jabez": [
+        {"nome": "Tiratitas"},
+        {"nome": "Simeatitas"},
+        {"nome": "Sucatitas"},
+        {"nota": "Estes são os queneus que vieram de Hamate, pai da casa de Recabe"}
+      ]
+    }
+  ]
+}

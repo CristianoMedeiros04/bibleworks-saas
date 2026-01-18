@@ -1,0 +1,121 @@
+{
+  "livro": "Josué",
+  "genealogias": [
+    {
+      "id": "js_13-21",
+      "titulo": "Lista das cidades e territórios por tribos",
+      "referencia": "Js 13-21",
+      "tipo": "distribuicao_territorial",
+      "nota": "Distribuição da terra de Canaã entre as tribos de Israel",
+      "tribos": [
+        {
+          "tribo": "Rúben",
+          "referencia": "Js 13:15-23",
+          "regiao": "Leste do Jordão",
+          "cidades_principais": ["Aroer", "Medeba", "Hesbom", "Dibon", "Bamote-Baal", "Bete-Baal-Meom", "Jaza", "Quedemote", "Mefaate", "Quiriataim", "Sibma", "Zerete-Saar", "Bete-Peor", "Pisga", "Bete-Jesimote"]
+        },
+        {
+          "tribo": "Gade",
+          "referencia": "Js 13:24-28",
+          "regiao": "Leste do Jordão",
+          "cidades_principais": ["Jazer", "Todas as cidades de Gileade", "Metade da terra dos amonitas até Aroer", "Ramate-Mispa", "Betonim", "Maanaim", "Debir", "Heshbon", "Ramate-Gilead", "Sucote", "Zafom", "Bete-Harã", "Bete-Ninra", "Sucote", "Zafom"]
+        },
+        {
+          "tribo": "Meia tribo de Manassés (Leste)",
+          "referencia": "Js 13:29-31",
+          "regiao": "Leste do Jordão",
+          "cidades_principais": ["Maanaim", "Todo o Basã", "Reino de Ogue", "Todas as vilas de Jair (60 cidades)", "Metade de Gileade", "Astarote", "Edrei"]
+        },
+        {
+          "tribo": "Judá",
+          "referencia": "Js 15:1-63",
+          "regiao": "Sul de Canaã",
+          "cidades_principais": ["Hebrom", "Debir", "Quiriate-Sefer", "Quiriate-Arba", "Jerusalém (não conquistada)", "Bete-Semes", "Timna", "Ecrom", "Asdode", "Gaza"],
+          "nota": "Calebe recebeu Hebrom como herança"
+        },
+        {
+          "tribo": "Efraim",
+          "referencia": "Js 16:5-10",
+          "regiao": "Centro de Canaã",
+          "cidades_principais": ["Atarote-Adar", "Bete-Horom", "Gezer", "Siquém"]
+        },
+        {
+          "tribo": "Meia tribo de Manassés (Oeste)",
+          "referencia": "Js 17:1-13",
+          "regiao": "Centro de Canaã",
+          "cidades_principais": ["Bete-Seã", "Ibleã", "Dor", "En-Dor", "Taanaque", "Megido"],
+          "nota": "Filhas de Zelofeade receberam herança: Maalá, Noa, Hogla, Milca e Tirza"
+        },
+        {
+          "tribo": "Benjamim",
+          "referencia": "Js 18:11-28",
+          "regiao": "Entre Judá e Efraim",
+          "cidades_principais": ["Jericó", "Betél", "Luz", "Atarot", "Ofra", "Quefar-Amonai", "Ofni", "Geba", "Ramá", "Beerote", "Mispa", "Quefira", "Moza", "Requém", "Irpeel", "Tarala", "Zela", "Elefe", "Jebus (Jerusalém)", "Gibeá", "Quiriate"]
+        },
+        {
+          "tribo": "Simeão",
+          "referencia": "Js 19:1-9",
+          "regiao": "Dentro do território de Judá",
+          "cidades_principais": ["Berseba", "Seba", "Molada", "Hazar-Sual", "Balá", "Ezem", "Eltolad", "Betul", "Horma", "Ziclague", "Bete-Marcabote", "Hazar-Susa", "Bete-Lebaote", "Saruém", "Aim", "Rimom", "Éter", "Asã"]
+        },
+        {
+          "tribo": "Zebulom",
+          "referencia": "Js 19:10-16",
+          "regiao": "Norte de Canaã",
+          "cidades_principais": ["Saride", "Maralá", "Daberate", "Jafia", "Gate-Hefer", "Itá-Cazim", "Rimom", "Neá", "Catatá", "Naalal", "Sinrom", "Idalá", "Belém"]
+        },
+        {
+          "tribo": "Issacar",
+          "referencia": "Js 19:17-23",
+          "regiao": "Norte de Canaã",
+          "cidades_principais": ["Jezreel", "Quesulote", "Suném", "Hafaraim", "Siom", "Anarate", "Rabite", "Quisiom", "Ebes", "Remete", "En-Ganim", "En-Hadá", "Bete-Pazez"]
+        },
+        {
+          "tribo": "Aser",
+          "referencia": "Js 19:24-31",
+          "regiao": "Costa noroeste",
+          "cidades_principais": ["Helcate", "Hali", "Beten", "Acsafe", "Alameleque", "Amade", "Misal", "Carmelo", "Sior-Libnate", "Bete-Dagom", "Zebulom", "Vale de Iftá-El", "Cabul", "Ebrom", "Reobe", "Hamom", "Caná", "Sidom", "Ramá", "Tiro", "Hosa", "Aczibe", "Uma", "Afeque", "Reobe"]
+        },
+        {
+          "tribo": "Naftali",
+          "referencia": "Js 19:32-39",
+          "regiao": "Norte de Canaã",
+          "cidades_principais": ["Helefe", "Zaananim", "Adami-Nequebe", "Jabneel", "Lacum", "Jordão", "Aznote-Tabor", "Hucode", "Zidim", "Zer", "Hamate", "Racate", "Quinerete", "Adamá", "Ramá", "Hazor", "Quedes", "Edrei", "En-Hazor", "Irom", "Migdal-El", "Horém", "Bete-Anate", "Bete-Semes"]
+        },
+        {
+          "tribo": "Dã",
+          "referencia": "Js 19:40-48",
+          "regiao": "Oeste de Canaã (depois migrou para o norte)",
+          "cidades_principais": ["Zorá", "Estaol", "Ir-Semes", "Saalabim", "Aijalom", "Itlá", "Elom", "Timnatá", "Ecrom", "Elteque", "Gibetom", "Baalate", "Jeúde", "Bene-Beraque", "Gate-Rimom", "Me-Jarcom", "Racom", "Lesém/Dã"]
+        }
+      ],
+      "cidades_leviticas": {
+        "referencia": "Js 21:1-42",
+        "total": 48,
+        "distribuicao": [
+          {
+            "familia": "Coatitas (descendentes de Arão)",
+            "total_cidades": 13,
+            "tribos_origem": ["Judá", "Simeão", "Benjamim"]
+          },
+          {
+            "familia": "Coatitas (demais)",
+            "total_cidades": 10,
+            "tribos_origem": ["Efraim", "Dã", "Meia tribo de Manassés"]
+          },
+          {
+            "familia": "Gersonitas",
+            "total_cidades": 13,
+            "tribos_origem": ["Issacar", "Aser", "Naftali", "Meia tribo de Manassés em Basã"]
+          },
+          {
+            "familia": "Meraritas",
+            "total_cidades": 12,
+            "tribos_origem": ["Rúben", "Gade", "Zebulom"]
+          }
+        ],
+        "cidades_refúgio": ["Quedes", "Siquém", "Quiriate-Arba (Hebrom)", "Bezer", "Ramote", "Golã"]
+      }
+    }
+  ]
+}

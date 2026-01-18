@@ -1,0 +1,235 @@
+{
+  "livro": "1 Crônicas",
+  "capitulo": 3,
+  "genealogias": [
+    {
+      "id": "1cr_3_1-9",
+      "titulo": "Filhos de Davi",
+      "referencia": "1Cr 3:1-9",
+      "tipo": "segmentada",
+      "arvore": {
+        "nome": "Davi",
+        "sexo": "M",
+        "filhos_em_hebrom": [
+          {"nome": "Amnom", "sexo": "M", "mae": "Ainoã, a jezreelita", "ordem": 1, "nota": "Primogênito"},
+          {"nome": "Daniel", "sexo": "M", "mae": "Abigail, a carmelita", "ordem": 2},
+          {"nome": "Absalão", "sexo": "M", "mae": "Maaca, filha de Talmai, rei de Gesur", "ordem": 3},
+          {"nome": "Adonias", "sexo": "M", "mae": "Hagite", "ordem": 4},
+          {"nome": "Sefatias", "sexo": "M", "mae": "Abital", "ordem": 5},
+          {"nome": "Itreão", "sexo": "M", "mae": "Eglá, sua mulher", "ordem": 6}
+        ],
+        "periodo_hebrom": "7 anos e 6 meses",
+        "filhos_em_jerusalem": [
+          {"nome": "Siméia", "sexo": "M", "mae": "Bate-Sua (Bate-Seba), filha de Amiel"},
+          {"nome": "Sobabe", "sexo": "M", "mae": "Bate-Sua"},
+          {"nome": "Natã", "sexo": "M", "mae": "Bate-Sua"},
+          {"nome": "Salomão", "sexo": "M", "mae": "Bate-Sua", "nota": "Sucessor de Davi"},
+          {"nome": "Ibar", "sexo": "M"},
+          {"nome": "Elisama", "sexo": "M"},
+          {"nome": "Elifelete", "sexo": "M"},
+          {"nome": "Nogá", "sexo": "M"},
+          {"nome": "Nefegue", "sexo": "M"},
+          {"nome": "Jafia", "sexo": "M"},
+          {"nome": "Elisama", "sexo": "M"},
+          {"nome": "Eliada", "sexo": "M"},
+          {"nome": "Elifelete", "sexo": "M"}
+        ],
+        "periodo_jerusalem": "33 anos",
+        "filhos_concubinas": "Além destes, os filhos das concubinas",
+        "filha": {"nome": "Tamar", "sexo": "F", "nota": "Irmã deles"}
+      }
+    },
+    {
+      "id": "1cr_3_10-16",
+      "titulo": "Linhagem de Davi até Zedequias",
+      "referencia": "1Cr 3:10-16",
+      "tipo": "linear",
+      "nota": "Reis de Judá",
+      "arvore": {
+        "nome": "Salomão",
+        "sexo": "M",
+        "filhos": [
+          {
+            "nome": "Roboão",
+            "sexo": "M",
+            "nota": "Primeiro rei de Judá após divisão",
+            "filhos": [
+              {
+                "nome": "Abias",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Asa",
+                    "sexo": "M",
+                    "filhos": [
+                      {
+                        "nome": "Josafá",
+                        "sexo": "M",
+                        "filhos": [
+                          {
+                            "nome": "Jorão",
+                            "sexo": "M",
+                            "filhos": [
+                              {
+                                "nome": "Acazias",
+                                "sexo": "M",
+                                "filhos": [
+                                  {
+                                    "nome": "Joás",
+                                    "sexo": "M",
+                                    "filhos": [
+                                      {
+                                        "nome": "Amazias",
+                                        "sexo": "M",
+                                        "filhos": [
+                                          {
+                                            "nome": "Azarias/Uzias",
+                                            "sexo": "M",
+                                            "filhos": [
+                                              {
+                                                "nome": "Jotão",
+                                                "sexo": "M",
+                                                "filhos": [
+                                                  {
+                                                    "nome": "Acaz",
+                                                    "sexo": "M",
+                                                    "filhos": [
+                                                      {
+                                                        "nome": "Ezequias",
+                                                        "sexo": "M",
+                                                        "filhos": [
+                                                          {
+                                                            "nome": "Manassés",
+                                                            "sexo": "M",
+                                                            "filhos": [
+                                                              {
+                                                                "nome": "Amom",
+                                                                "sexo": "M",
+                                                                "filhos": [
+                                                                  {
+                                                                    "nome": "Josias",
+                                                                    "sexo": "M",
+                                                                    "filhos": [
+                                                                      {"nome": "Joanã", "sexo": "M", "nota": "Primogênito"},
+                                                                      {"nome": "Jeoaquim", "sexo": "M", "ordem": 2},
+                                                                      {"nome": "Zedequias", "sexo": "M", "ordem": 3},
+                                                                      {"nome": "Salum", "sexo": "M", "ordem": 4}
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "filhos_jeoaquim": [
+        {"nome": "Jeconias/Joaquim", "sexo": "M", "nota": "Levado cativo para Babilônia"},
+        {"nome": "Zedequias", "sexo": "M", "nota": "Último rei de Judá"}
+      ]
+    },
+    {
+      "id": "1cr_3_17-24",
+      "titulo": "Descendentes de Jeconias",
+      "referencia": "1Cr 3:17-24",
+      "tipo": "segmentada",
+      "nota": "Linhagem pós-exílica",
+      "arvore": {
+        "nome": "Jeconias",
+        "sexo": "M",
+        "nota": "O cativo",
+        "filhos": [
+          {"nome": "Assir", "sexo": "M"},
+          {
+            "nome": "Sealtiel",
+            "sexo": "M",
+            "filhos": [
+              {"nome": "Malquirão", "sexo": "M"},
+              {
+                "nome": "Pedaías",
+                "sexo": "M",
+                "filhos": [
+                  {
+                    "nome": "Zorobabel",
+                    "sexo": "M",
+                    "nota": "Governador de Judá no retorno do exílio",
+                    "filhos": [
+                      {"nome": "Mesulão", "sexo": "M"},
+                      {"nome": "Hananias", "sexo": "M", "filhos": [
+                        {"nome": "Pelatias", "sexo": "M"},
+                        {"nome": "Jesaías", "sexo": "M", "filhos": [
+                          {"nome": "Refaías", "sexo": "M", "filhos": [
+                            {"nome": "Arnã", "sexo": "M", "filhos": [
+                              {"nome": "Obadias", "sexo": "M", "filhos": [
+                                {"nome": "Secanias", "sexo": "M", "filhos": [
+                                  {"nome": "Semaías", "sexo": "M", "filhos": [
+                                    {"nome": "Nearias", "sexo": "M", "filhos": [
+                                      {"nome": "Elioenai", "sexo": "M", "filhos": [
+                                        {"nome": "Hodavias", "sexo": "M"},
+                                        {"nome": "Eliasibe", "sexo": "M"},
+                                        {"nome": "Pelaías", "sexo": "M"},
+                                        {"nome": "Acube", "sexo": "M"},
+                                        {"nome": "Joanã", "sexo": "M"},
+                                        {"nome": "Delaías", "sexo": "M"},
+                                        {"nome": "Anani", "sexo": "M"}
+                                      ]},
+                                      {"nome": "Ezequias", "sexo": "M"},
+                                      {"nome": "Azricão", "sexo": "M"}
+                                    ]},
+                                    {"nome": "Hatús", "sexo": "M"},
+                                    {"nome": "Igal", "sexo": "M"},
+                                    {"nome": "Barias", "sexo": "M"},
+                                    {"nome": "Nearias", "sexo": "M"},
+                                    {"nome": "Safate", "sexo": "M"}
+                                  ]}
+                                ]}
+                              ]}
+                            ]}
+                          ]}
+                        ]}
+                      ]},
+                      {"nome": "Selomite", "sexo": "F", "nota": "Irmã deles"},
+                      {"nome": "Hasubá", "sexo": "M"},
+                      {"nome": "Oel", "sexo": "M"},
+                      {"nome": "Berequias", "sexo": "M"},
+                      {"nome": "Hasadias", "sexo": "M"},
+                      {"nome": "Jusabe-Hesede", "sexo": "M"}
+                    ]
+                  },
+                  {"nome": "Simei", "sexo": "M"}
+                ]
+              },
+              {"nome": "Senazar", "sexo": "M"},
+              {"nome": "Jecamias", "sexo": "M"},
+              {"nome": "Hosama", "sexo": "M"},
+              {"nome": "Nedabias", "sexo": "M"}
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
